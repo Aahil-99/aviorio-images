@@ -1,5 +1,5 @@
 {
- "product": "solar-spotlight-outdoor-inspect",
+ "product": "solar-spotlight-outdoor",
  "product_id": "gid://shopify/Product/9438634148092",
  "status": "ACTIVE",
  "mode": "process",
@@ -7,12 +7,14 @@
   {
    "id": "gid://shopify/ProductVariant/51003717648636",
    "title": "Solar",
-   "media_id": "gid://shopify/MediaImage/39901170794748"
+   "media_id": "gid://shopify/MediaImage/39901170794748",
+   "key": "m08"
   },
   {
    "id": "gid://shopify/ProductVariant/51003717812476",
    "title": "Hardwired",
-   "media_id": "gid://shopify/MediaImage/39901170991356"
+   "media_id": "gid://shopify/MediaImage/39901170991356",
+   "key": "m10"
   }
  ],
  "images": [
@@ -20,101 +22,98 @@
    "key": "m01",
    "media_id": "gid://shopify/MediaImage/39901170729212",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-spotlight-for-trees-warm-eco-friendly-outdoor-garden-lighting.jpg?v=1787373584",
-   "position": 1,
-   "role": "inspect",
+   "position": 2,
+   "role": "lit",
    "action": "keep",
-   "alt": "inspect",
-   "output": "01-inspect-m01.jpg"
+   "review": true,
+   "call": "ask S2",
+   "alt": "Solar spotlight on its stake lighting a tree trunk warm white in an autumn garden at dusk"
   },
   {
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/39901170761980",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-235199.jpg?v=1787373585",
-   "position": 2,
-   "role": "inspect",
-   "action": "keep",
-   "alt": "inspect",
-   "output": "02-inspect-m02.jpg"
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "review": true,
+   "call": "cut H1"
   },
   {
    "key": "m03",
    "media_id": "gid://shopify/MediaImage/39901170794748",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-767185.jpg?v=1787373584",
-   "position": 3,
-   "role": "inspect",
-   "action": "keep",
-   "alt": "inspect",
-   "output": "03-inspect-m03.jpg"
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "review": true,
+   "call": "cut H4 H1"
   },
   {
    "key": "m04",
    "media_id": "gid://shopify/MediaImage/39901170827516",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-205762.jpg?v=1787373584",
-   "position": 4,
-   "role": "inspect",
-   "action": "keep",
-   "alt": "inspect",
-   "output": "04-inspect-m04.jpg"
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "review": true,
+   "call": "cut H1 H2"
   },
   {
    "key": "m05",
    "media_id": "gid://shopify/MediaImage/39901170860284",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-300071.jpg?v=1787373584",
-   "position": 5,
-   "role": "inspect",
+   "position": 3,
+   "role": "unlit",
    "action": "keep",
-   "alt": "inspect",
-   "output": "05-inspect-m05.jpg"
+   "review": true,
+   "call": "ask S2",
+   "alt": "Solar spotlight with its panel tilted up, staked among rocks under a conifer in evening light"
   },
   {
    "key": "m06",
    "media_id": "gid://shopify/MediaImage/39901170893052",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-846434.jpg?v=1787373585",
-   "position": 6,
-   "role": "inspect",
-   "action": "keep",
-   "alt": "inspect",
-   "output": "06-inspect-m06.jpg"
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "review": true,
+   "call": "cut H1 H2"
   },
   {
    "key": "m07",
    "media_id": "gid://shopify/MediaImage/39901170925820",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-240943.jpg?v=1787373584",
-   "position": 7,
-   "role": "inspect",
-   "action": "keep",
-   "alt": "inspect",
-   "output": "07-inspect-m07.jpg"
+   "position": 0,
+   "role": "hero",
+   "action": "cut"
   },
   {
    "key": "m08",
    "media_id": "gid://shopify/MediaImage/39901170958588",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-184254.jpg?v=1787373584",
-   "position": 8,
-   "role": "inspect",
+   "position": 1,
+   "role": "hero",
    "action": "keep",
-   "alt": "inspect",
-   "output": "08-inspect-m08.jpg"
+   "alt": "Solar spotlight lit warm white with its solar panel above the adjustable head, on a ground stake, on white"
   },
   {
    "key": "m09",
    "media_id": "gid://shopify/MediaImage/39901171024124",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/C_608c8f55-dbc1-496f-b7e8-1602b6ffc674.jpg?v=1787373584",
-   "position": 9,
-   "role": "inspect",
+   "position": 4,
+   "role": "dimensions",
    "action": "keep",
-   "alt": "inspect",
-   "output": "09-inspect-m09.jpg"
+   "alt": "Size drawing for the solar and hardwired spotlights: 2.4 in head, 9.6 in and 7.8 in tall"
   },
   {
    "key": "m10",
    "media_id": "gid://shopify/MediaImage/39901170991356",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-101414.jpg?v=1787373584",
-   "position": 10,
-   "role": "inspect",
+   "position": 5,
+   "role": "finish",
    "action": "keep",
-   "alt": "inspect",
-   "output": "10-inspect-m10.jpg"
+   "alt": "Hardwired version of the spotlight in grey aluminium on a ground stake, no solar panel, on white"
   }
  ]
 }
