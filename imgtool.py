@@ -3,7 +3,7 @@
   imgtool.py audit   SRC OUT               metrics + near-duplicate groups + numbered contact sheet
   imgtool.py process plan.json SRC OUT     run each image's action, write final files + preview.jpg
                                            + review_grid.jpg of every image marked "review": true
-Actions: keep | cut | studio | upscale | detext | detext+upscale
+Actions: keep | cut | studio | studio_brand | upscale | detext, joined with + (e.g. detext+upscale)
 Models (all commercial-use licenses): BiRefNet-general via rembg (MIT), Real-ESRGAN x2plus and x4plus (BSD-3),
 LaMa big-lama (Apache-2.0), RapidOCR (Apache-2.0)."""
 import sys, os, json, time, glob, urllib.request
@@ -171,7 +171,9 @@ def process(plan_path, src, out):
             elif step == 'studio_brand': res = studio(res, (242, 236, 226), (214, 199, 178))  # Aviorio cream backdrop
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
-        name = f"{it['position']:02d}-{it['role']}-{it['key']}.jpg"
+            elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
+        role = '-'.join(str(it.get('role', 'image')).lower().split())
+        name = f"{it['position']:02d}-{role}-{it['key']}.jpg"
         res.save(os.path.join(out, name), quality=92); it['output'] = name
         pairs.append((it['position'], im, res, f"{it['position']}. {it['role']}: {act}")); print(name, act, res.size, round(time.time() - t, 1), 's')
         if 'upscale' in act or 'sharpen' in act: zoom(im, res, os.path.join(out, f"zoom-{it['position']:02d}-{it['key']}.jpg"), it['key'])
