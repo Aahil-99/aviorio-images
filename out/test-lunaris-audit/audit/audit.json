@@ -5,6 +5,7 @@
   "h": 800,
   "sharpness": 719,
   "white_border": 0.04,
+  "blown": 0.0,
   "text_boxes": 0,
   "text": "",
   "dup_group": 0
@@ -15,6 +16,7 @@
   "h": 800,
   "sharpness": 81,
   "white_border": 0.0,
+  "blown": 0.05,
   "text_boxes": 0,
   "text": "",
   "dup_group": 1
@@ -25,6 +27,7 @@
   "h": 800,
   "sharpness": 708,
   "white_border": 0.0,
+  "blown": 0.0,
   "text_boxes": 1,
   "text": "C",
   "dup_group": 2
@@ -35,6 +38,7 @@
   "h": 800,
   "sharpness": 459,
   "white_border": 0.0,
+  "blown": 0.0,
   "text_boxes": 0,
   "text": "",
   "dup_group": 3
@@ -45,6 +49,7 @@
   "h": 800,
   "sharpness": 149,
   "white_border": 0.0,
+  "blown": 0.0,
   "text_boxes": 0,
   "text": "",
   "dup_group": 4
@@ -55,6 +60,7 @@
   "h": 480,
   "sharpness": 865,
   "white_border": 0.0,
+  "blown": 0.01,
   "text_boxes": 3,
   "text": "DERVOLLMOND | 360\u00b0 | DrehbarerLampenschirm",
   "dup_group": 5
@@ -65,6 +71,7 @@
   "h": 750,
   "sharpness": 283,
   "white_border": 1.0,
+  "blown": 0.0,
   "text_boxes": 0,
   "text": "",
   "dup_group": 6
@@ -75,6 +82,7 @@
   "h": 800,
   "sharpness": 738,
   "white_border": 1.0,
+  "blown": 0.0,
   "text_boxes": 0,
   "text": "",
   "dup_group": 7
@@ -85,6 +93,7 @@
   "h": 700,
   "sharpness": 294,
   "white_border": 1.0,
+  "blown": 0.01,
   "text_boxes": 0,
   "text": "",
   "dup_group": 6
@@ -95,6 +104,7 @@
   "h": 700,
   "sharpness": 480,
   "white_border": 1.0,
+  "blown": 0.01,
   "text_boxes": 0,
   "text": "",
   "dup_group": 7
@@ -105,6 +115,7 @@
   "h": 700,
   "sharpness": 344,
   "white_border": 1.0,
+  "blown": 0.0,
   "text_boxes": 0,
   "text": "",
   "dup_group": 6
