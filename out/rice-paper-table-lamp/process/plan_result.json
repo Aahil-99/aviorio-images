@@ -1,0 +1,118 @@
+{
+ "product": "rice-paper-table-lamp",
+ "product_id": "gid://shopify/Product/9405213540604",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702705996028",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_4e0a797a-d680-43c8-93df-f510dadf0c25.jpg?v=1785082304",
+   "position": 2,
+   "role": "lit",
+   "action": "detext+upscale",
+   "review": true,
+   "call": "keep",
+   "alt": "Rice paper table lamp glowing warm on a wooden dresser beside dried flowers and books",
+   "text_boxes": [
+    [
+     595,
+     668,
+     790,
+     704
+    ]
+   ],
+   "output": "02-lit-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702706028796",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/mnAkJapanse-Rijstpapier-Lantaarn-Led-Tafellamp-Woonkamer-Slaapkamer-Bed-Studie-Hotel-Homestay-Art-Creatieve-Decor-Statief-Vloerlamp.jpg?v=1785082304",
+   "position": 5,
+   "role": "lit",
+   "action": "upscale",
+   "review": true,
+   "call": "keep",
+   "alt": "Rice paper lamp lit on a dark wooden block beside a bed in a blue-grey bedroom",
+   "output": "05-lit-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702706061564",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/vdwTJapanse-Rijstpapier-Lantaarn-Led-Tafellamp-Woonkamer-Slaapkamer-Bed-Studie-Hotel-Homestay-Art-Creatieve-Decor-Statief-Vloerlamp.jpg?v=1785082304",
+   "position": 6,
+   "role": "unlit",
+   "action": "upscale",
+   "review": true,
+   "call": "keep",
+   "alt": "Rice paper lamp switched off on a white desk beside a book, showing the paper ribs and wire tripod",
+   "output": "06-unlit-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702706094332",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ygYyJapanse-Rijstpapier-Lantaarn-Led-Tafellamp-Woonkamer-Slaapkamer-Bed-Studie-Hotel-Homestay-Art-Creatieve-Decor-Statief-Vloerlamp.jpg?v=1785082304",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "review": true,
+   "call": "keep",
+   "alt": "Rice paper lamp lit on a rattan side table next to a cream sofa",
+   "output": "03-in-room-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702706127100",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/D2H9Japanse-Rijstpapier-Lantaarn-Led-Tafellamp-Woonkamer-Slaapkamer-Bed-Studie-Hotel-Homestay-Art-Creatieve-Decor-Statief-Vloerlamp.jpg?v=1785082304",
+   "position": 7,
+   "role": "unlit",
+   "action": "upscale",
+   "review": true,
+   "call": "ask H3",
+   "alt": "Rice paper lamp switched off on a light wood shelf beside an olive plant",
+   "output": "07-unlit-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702706159868",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/qsEQJapanse-Rijstpapier-Lantaarn-Led-Tafellamp-Woonkamer-Slaapkamer-Bed-Studie-Hotel-Homestay-Art-Creatieve-Decor-Statief-Vloerlamp_98b2539a-ff71-4f2a-bb88-c26df1ca533f.jpg?v=1785082305",
+   "position": 4,
+   "role": "in-room",
+   "action": "upscale",
+   "review": true,
+   "call": "keep",
+   "alt": "Rice paper lamp glowing on a wooden floor in a bedroom corner beside a vase of branches",
+   "output": "04-in-room-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702706192636",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/LtRLJapanse-Rijstpapier-Lantaarn-Led-Tafellamp-Woonkamer-Slaapkamer-Bed-Studie-Hotel-Homestay-Art-Creatieve-Decor-Statief-Vloerlamp.jpg?v=1785082305",
+   "position": 8,
+   "role": "unlit",
+   "action": "upscale",
+   "review": true,
+   "call": "keep",
+   "alt": "Rice paper lamp switched off on a rug in sunlight in front of sheer curtains",
+   "output": "08-unlit-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702706225404",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/wW1lJapanse-Rijstpapier-Lantaarn-Led-Tafellamp-Woonkamer-Slaapkamer-Bed-Studie-Hotel-Homestay-Art-Creatieve-Decor-Statief-Vloerlamp.jpg?v=1785082305",
+   "position": 1,
+   "role": "hero",
+   "action": "studio_brand+upscale",
+   "alt": "Rice paper table lamp lit warm white on its black wire tripod, on a cream backdrop",
+   "output": "01-hero-m08.jpg"
+  }
+ ]
+}
