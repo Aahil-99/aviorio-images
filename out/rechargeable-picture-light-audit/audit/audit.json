@@ -1,0 +1,112 @@
+[
+ {
+  "key": "m01",
+  "w": 1500,
+  "h": 1482,
+  "sharpness": 685,
+  "white_border": 0.63,
+  "blown": 0.01,
+  "text_boxes": 3,
+  "text": "ON | Color | OFF",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1500,
+  "h": 1252,
+  "sharpness": 1783,
+  "white_border": 0.66,
+  "blown": 0.01,
+  "text_boxes": 9,
+  "text": "001 | JMace | Jo.ce | elp | Eell | elp | H | 4H | 3H",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1121,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 9,
+  "text": "Full Coverage Your Art | Perfect Attractive Light for Your Picture | 100% | Coverage | VS | 20% | 40% | Coverage | Coverage",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1491,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 15,
+  "text": "LED Wireless Elegant Picture Light | Brighten elevateyour display,Decor Your Home | 1.57in | 16in | 1.57in | 5.9in | 5.5in | Adjustable | Strong | Easy Install ",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1234,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 7,
+  "text": "USB Recharge & Magnetic | 13~60h | Runtime | 4800mAh | Mini Brightness | 5h | Fast Recharge",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1831,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 9,
+  "text": "Wireless Remote Control | Remote operation within 16 FT | \u9ad8 | Home | Decor | Timer Setting | Memory Mode | Modern Home | WallDecor",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 811,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 5,
+  "text": "3 Color Temperatures | Light guide your emotions and experiences | 2700K | 4500K | 6500K",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1307,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 5,
+  "text": "Perfect for Wall Art | Multi-Size Picture | 12x16inch | 17x20 inch | 18x24inch",
+  "dup_group": 7
+ },
+ {
+  "key": "m09",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1145,
+  "white_border": 0.0,
+  "blown": 0.03,
+  "text_boxes": 9,
+  "text": "Wireless Remote Control | Remote operation within 16 ft | ON | \u6f14 | Color | OFF | 15min | 30min | 60min",
+  "dup_group": 8
+ },
+ {
+  "key": "m10",
+  "w": 1381,
+  "h": 1500,
+  "sharpness": 740,
+  "white_border": 0.71,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 9
+ }
+]

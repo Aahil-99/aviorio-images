@@ -1,0 +1,46 @@
+[
+ {
+  "key": "m01",
+  "w": 1800,
+  "h": 1800,
+  "sharpness": 391,
+  "white_border": 0.0,
+  "blown": 0.06,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1800,
+  "h": 1800,
+  "sharpness": 423,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1682,
+  "h": 1682,
+  "sharpness": 803,
+  "white_border": 1.0,
+  "blown": 0.06,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1800,
+  "h": 1705,
+  "sharpness": 983,
+  "white_border": 1.0,
+  "blown": 0.07,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 3
+ }
+]

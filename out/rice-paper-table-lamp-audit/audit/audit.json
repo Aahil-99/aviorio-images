@@ -1,0 +1,90 @@
+[
+ {
+  "key": "m01",
+  "w": 800,
+  "h": 800,
+  "sharpness": 319,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "\u8001\u8fce\u897f\u732e",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 790,
+  "h": 790,
+  "sharpness": 267,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 800,
+  "h": 800,
+  "sharpness": 1270,
+  "white_border": 0.04,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 800,
+  "h": 800,
+  "sharpness": 1855,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "SIMPLE",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 800,
+  "h": 800,
+  "sharpness": 993,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "vitra.",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 800,
+  "h": 800,
+  "sharpness": 1344,
+  "white_border": 0.03,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 800,
+  "h": 800,
+  "sharpness": 1964,
+  "white_border": 0.02,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 800,
+  "h": 800,
+  "sharpness": 150,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 7
+ }
+]
