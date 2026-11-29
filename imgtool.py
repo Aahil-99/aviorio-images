@@ -133,6 +133,8 @@ def detext(im, boxes=None):
         b = np.array(box, np.int32); cx, cy = b[:, 0].mean(), b[:, 1].mean()
         if boxes and not any(x0 <= cx <= x1 and y0 <= cy <= y1 for x0, y0, x1, y1 in boxes): continue
         cv2.fillPoly(mask, [b], 255); print('  removing text:', txt)
+    for x0, y0, x1, y1 in (boxes or []):  # faint watermarks OCR misses: clear the whole marked box
+        if not mask[y0:y1, x0:x1].any(): mask[y0:y1, x0:x1] = 255; print('  removing marked box', [x0, y0, x1, y1])
     if not mask.any(): return im
     mask = cv2.dilate(mask, np.ones((9, 9), np.uint8))
     _lama = _lama or torch.jit.load(model(LAMA), map_location='cpu').eval()
