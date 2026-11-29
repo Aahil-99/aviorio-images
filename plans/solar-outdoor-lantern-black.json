@@ -78,7 +78,7 @@
    "key": "m04",
    "media_id": "gid://shopify/MediaImage/46209725726972",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/15_76635284-03a7-470c-af8d-bea684c7e260.jpg?v=1790560714",
-   "position": 15,
+   "position": 16,
    "role": "lifestyle",
    "action": "upscale",
    "alt": "Solar lanterns glowing along a resort pool deck at night beside woven loungers and umbrellas",
@@ -127,7 +127,7 @@
    "key": "m09",
    "media_id": "gid://shopify/MediaImage/46209725890812",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/20_b738e289-4f9e-462e-a81e-1b1f75017a54.jpg?v=1790560714",
-   "position": 14,
+   "position": 15,
    "role": "lifestyle",
    "action": "upscale",
    "alt": "Black solar lanterns lining a paved courtyard walkway with umbrellas and city buildings in daylight",
@@ -181,11 +181,12 @@
    "key": "m14",
    "media_id": "gid://shopify/MediaImage/46209726054652",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/04_198a7205-b3ac-4d9c-bd54-8ec906bad405.jpg?v=1790560714",
-   "position": 0,
+   "position": 14,
    "role": "lifestyle",
-   "action": "cut",
+   "action": "upscale",
    "review": true,
-   "call": "cut H3 real candles"
+   "call": "keep",
+   "alt": "Three black solar lanterns of different sizes on a grey wooden deck beside a white outdoor sofa, seen from above"
   },
   {
    "key": "m15",
