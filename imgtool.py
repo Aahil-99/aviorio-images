@@ -160,34 +160,6 @@ def zoom(before, after, path, key):
     d.text((S + 20, 14), f"{key} after ({after.width}px), same spot", fill='black', font=F)
     sheet.paste(a, (10, 50)); sheet.paste(b, (S + 20, 50)); sheet.save(path, quality=90)
 
-# Aviorio brand palette, from the live theme (Aviorio V2) settings: accent 1, accent 2, background.
-BRAND = {'espresso': '422D23', 'bronze': '9A7646', 'cream': 'F2ECE2'}
-INDOOR_STYLE = (' The room must clearly show the Aviorio brand palette: walls painted deep espresso brown (#422D23),'
-                ' or warm cream (#F2ECE2) walls with espresso wood paneling; espresso and cream furniture and textiles;'
-                ' brushed bronze (#9A7646) accents such as a side table, picture frames or a vase. Warm, cozy, upscale,'
-                ' soft warm evening light, photorealistic interior design photography.')
-
-NO_EXTRA = (' The scene must not contain any other lamp, light fixture, pole, stand or copy of the product,'
-            ' so the real product is the only one in the picture.')
-def photoroom(path, it):
-    """Paid option ($0.10 per image on Photoroom's Plus plan, free and watermarked with a sandbox_ key).
-    Runs only when a plan asks for it and the repo secret PHOTOROOM_API_KEY is set. Never called by default."""
-    import requests, io
-    key = os.environ.get('PHOTOROOM_API_KEY', '')
-    if not key: raise SystemExit('PHOTOROOM_API_KEY repo secret is not set')
-    if it.get('sandbox_only') and not key.startswith('sandbox_'): raise SystemExit('Plan is marked sandbox_only but the saved key is a live (paid) key, so nothing was sent')
-    data = {'outputSize': it.get('size', '2000x2000'), 'padding': str(it.get('padding', 0.3 if it.get('prompt') else 0.1)),
-            'lighting.mode': it.get('lighting', 'ai.auto'), 'shadow.mode': it.get('shadow', 'ai.soft')}
-    # Brand rule: indoor products get the espresso and cream palette in the scene; outdoor scenes stay natural.
-    indoor = it.get('setting', 'indoor') == 'indoor'
-    if it.get('prompt'): data['background.prompt'] = it['prompt'] + (INDOOR_STYLE if indoor else '') + NO_EXTRA
-    else: data['background.color'] = it.get('bg', BRAND['cream'] if indoor else 'F7F7F7')
-    r = requests.post('https://image-api.photoroom.com/v2/edit', headers={'x-api-key': key},
-                      files={'imageFile': open(path, 'rb')}, data=data, timeout=180)
-    if r.status_code != 200: raise SystemExit(f'Photoroom error {r.status_code}: {r.text[:300]}')
-    print('  photoroom', 'sandbox (watermarked)' if key.startswith('sandbox_') else 'live ($0.10)')
-    return Image.open(io.BytesIO(r.content)).convert('RGB')
-
 def process(plan_path, src, out):
     plan = json.load(open(plan_path)); os.makedirs(out, exist_ok=True); pairs = []
     for it in plan['images']:
@@ -197,7 +169,6 @@ def process(plan_path, src, out):
         for step in act.split('+'):
             if step == 'studio': res = studio(res)
             elif step == 'studio_brand': res = studio(res, (242, 236, 226), (214, 199, 178))  # Aviorio cream backdrop
-            elif step == 'photoroom': res = photoroom(f, it)
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
         name = f"{it['position']:02d}-{it['role']}-{it['key']}.jpg"
