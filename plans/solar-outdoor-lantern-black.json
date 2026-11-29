@@ -1,5 +1,5 @@
 {
- "product": "solar-outdoor-lantern-black-inspect",
+ "product": "solar-outdoor-lantern-black",
  "product_id": "gid://shopify/Product/15397204001020",
  "status": "ACTIVE",
  "mode": "process",
@@ -7,32 +7,38 @@
   {
    "id": "gid://shopify/ProductVariant/67594479108348",
    "title": "Petite / Warm Glow (3000K)",
-   "media_id": "gid://shopify/MediaImage/46209726218492"
+   "media_id": "gid://shopify/MediaImage/46209726218492",
+   "key": "m06"
   },
   {
    "id": "gid://shopify/ProductVariant/67594479141116",
    "title": "Petite / 3-Tone, Remote",
-   "media_id": "gid://shopify/MediaImage/46209726185724"
+   "media_id": "gid://shopify/MediaImage/46209726185724",
+   "key": "m06"
   },
   {
    "id": "gid://shopify/ProductVariant/67594479173884",
    "title": "Classic / Warm Glow (3000K)",
-   "media_id": "gid://shopify/MediaImage/46209725661436"
+   "media_id": "gid://shopify/MediaImage/46209725661436",
+   "key": "m07"
   },
   {
    "id": "gid://shopify/ProductVariant/67594479206652",
    "title": "Classic / 3-Tone, Remote",
-   "media_id": "gid://shopify/MediaImage/46209725628668"
+   "media_id": "gid://shopify/MediaImage/46209725628668",
+   "key": "m07"
   },
   {
    "id": "gid://shopify/ProductVariant/67594479239420",
    "title": "Grand / Warm Glow (3000K)",
-   "media_id": "gid://shopify/MediaImage/46209726284028"
+   "media_id": "gid://shopify/MediaImage/46209726284028",
+   "key": "m08"
   },
   {
    "id": "gid://shopify/ProductVariant/67594479272188",
    "title": "Grand / 3-Tone, Remote",
-   "media_id": "gid://shopify/MediaImage/46209726284028"
+   "media_id": "gid://shopify/MediaImage/46209726284028",
+   "key": "m08"
   }
  ],
  "images": [
@@ -40,190 +46,218 @@
    "key": "m01",
    "media_id": "gid://shopify/MediaImage/46209725628668",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/14_3047f7cb-8eaa-4111-8b7c-9f9905676d02.jpg?v=1790560714",
-   "position": 1,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "review": true,
+   "call": "cut H3 wood lining"
   },
   {
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/46209725661436",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/17_62da7337-7af3-4c03-9560-8e1daa9f7bfb.jpg?v=1790560715",
-   "position": 2,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "review": true,
+   "call": "cut H3 wood lining"
   },
   {
    "key": "m03",
    "media_id": "gid://shopify/MediaImage/46209725694204",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/12_04aa0617-e846-4946-8b2d-07b893159971.jpg?v=1790560714",
-   "position": 3,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 5,
+   "role": "lit",
+   "action": "upscale",
+   "alt": "Tall and short solar lanterns lit warm white on concrete beside tall grass and a boulder",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m04",
    "media_id": "gid://shopify/MediaImage/46209725726972",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/15_76635284-03a7-470c-af8d-bea684c7e260.jpg?v=1790560714",
-   "position": 4,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 13,
+   "role": "lifestyle",
+   "action": "upscale",
+   "alt": "Solar lanterns glowing along a resort pool deck at night beside woven loungers and umbrellas",
+   "review": true,
+   "call": "ask H3 grey finish?"
   },
   {
    "key": "m05",
    "media_id": "gid://shopify/MediaImage/46209725759740",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/06_5372eb31-ef9b-43ca-9668-e6d34f833436.jpg?v=1790560714",
-   "position": 5,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 7,
+   "role": "detail",
+   "action": "upscale",
+   "alt": "Close-up of the Petite solar lantern on grass showing the rounded black frame and frosted column",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m06",
    "media_id": "gid://shopify/MediaImage/46209725792508",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/SKU-01-_-30CM_2b61a35f-3bb0-4a49-9398-1b15d44fdfdc.jpg?v=1790560714",
-   "position": 6,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 8,
+   "role": "size",
+   "action": "upscale",
+   "alt": "Solar outdoor lantern in the Petite 11.8 in size, matte black frame, on white"
   },
   {
    "key": "m07",
    "media_id": "gid://shopify/MediaImage/46209725825276",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/SKU-02-_-42CM.jpg?v=1790560714",
-   "position": 7,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "alt": "Solar outdoor lantern in the Classic 16.5 in size, matte black aluminum frame and frosted column, on white"
   },
   {
    "key": "m08",
    "media_id": "gid://shopify/MediaImage/46209725858044",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/SKU-03-_-60CM_cd9b9d28-f59d-45c9-b165-70276c963e6a.jpg?v=1790560714",
-   "position": 8,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 9,
+   "role": "size",
+   "action": "upscale",
+   "alt": "Solar outdoor lantern in the Grand 23.6 in size, tall matte black frame, on white"
   },
   {
    "key": "m09",
    "media_id": "gid://shopify/MediaImage/46209725890812",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/20_b738e289-4f9e-462e-a81e-1b1f75017a54.jpg?v=1790560714",
-   "position": 9,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 12,
+   "role": "lifestyle",
+   "action": "upscale",
+   "alt": "Black solar lanterns lining a paved courtyard walkway with umbrellas and city buildings in daylight",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m10",
    "media_id": "gid://shopify/MediaImage/46209725923580",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23_c477fc83-6360-40bc-9dfd-138a47faf6cf.jpg?v=1790560714",
-   "position": 10,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 6,
+   "role": "unlit",
+   "action": "upscale",
+   "alt": "Grand solar lantern unlit on a lawn, showing the black frame and clear glass around the column",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m11",
    "media_id": "gid://shopify/MediaImage/46209725956348",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/24_f33b5070-0633-407b-b663-6c155d7d39f3.jpg?v=1790560714",
-   "position": 11,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 4,
+   "role": "in-setting",
+   "action": "upscale",
+   "alt": "Three sizes of the solar lantern unlit in a row along stepping stones beside a pool",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m12",
    "media_id": "gid://shopify/MediaImage/46209725989116",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/02_df398ea0-68f5-4228-ae9f-b2fb1c5bbae9.jpg?v=1790560714",
-   "position": 12,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 0,
+   "role": "lifestyle",
+   "action": "cut",
+   "review": true,
+   "call": "cut H3 white frames"
   },
   {
    "key": "m13",
    "media_id": "gid://shopify/MediaImage/46209726021884",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03_3caafef1-9a38-48f9-a2c5-10fb6716bfa3.jpg?v=1790560714",
-   "position": 13,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 3,
+   "role": "in-setting",
+   "action": "upscale",
+   "alt": "Two black solar lanterns glowing warm white on a stone path beside a flowering garden bed at night",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m14",
    "media_id": "gid://shopify/MediaImage/46209726054652",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/04_198a7205-b3ac-4d9c-bd54-8ec906bad405.jpg?v=1790560714",
-   "position": 14,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 0,
+   "role": "lifestyle",
+   "action": "cut",
+   "review": true,
+   "call": "cut H3 real candles"
   },
   {
    "key": "m15",
    "media_id": "gid://shopify/MediaImage/46209726087420",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/05_673e109d-c472-471c-8276-2d5dd432a6bd.jpg?v=1790560714",
-   "position": 15,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 0,
+   "role": "lifestyle",
+   "action": "cut",
+   "review": true,
+   "call": "cut H3 S4 white frames"
   },
   {
    "key": "m16",
    "media_id": "gid://shopify/MediaImage/46209726120188",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/04_260f89a3-5e88-4b78-906c-161dbf8201d3.jpg?v=1790560714",
-   "position": 16,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 0,
+   "role": "lifestyle",
+   "action": "cut",
+   "review": true,
+   "call": "cut H3 wood lining"
   },
   {
    "key": "m17",
    "media_id": "gid://shopify/MediaImage/46209726152956",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/11_2136739e-5599-4876-924e-44cbd8d509c2.jpg?v=1790560714",
-   "position": 17,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 2,
+   "role": "lit",
+   "action": "upscale",
+   "alt": "Three solar outdoor lanterns in different sizes lit warm white beside hydrangeas on a garden path at dusk",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m18",
    "media_id": "gid://shopify/MediaImage/46209726185724",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01_3302e0e7-cef4-4a65-9076-335f710cafea.jpg?v=1790560714",
-   "position": 18,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 10,
+   "role": "lifestyle",
+   "action": "upscale",
+   "alt": "Two solar lanterns lit warm white on a patterned tile patio beside white garden chairs at dusk",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m19",
    "media_id": "gid://shopify/MediaImage/46209726218492",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/18_d2cd6fc7-ea3c-4a81-9ed7-8e660175135d.jpg?v=1790560714",
-   "position": 19,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 11,
+   "role": "lifestyle",
+   "action": "upscale",
+   "alt": "Two solar lanterns lit warm white on white garden steps beside purple hydrangeas",
+   "review": true,
+   "call": "keep"
   },
   {
    "key": "m20",
    "media_id": "gid://shopify/MediaImage/46209726251260",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/21_1a09277e-f0c3-460d-9880-3e2f1662f680.jpg?v=1790560714",
-   "position": 20,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "review": true,
+   "call": "cut H2 H3 floats, wood"
   },
   {
    "key": "m21",
    "media_id": "gid://shopify/MediaImage/46209726284028",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/08_ff18cc69-085c-460b-9ca9-1e519937a0f0.jpg?v=1790560714",
-   "position": 21,
-   "role": "inspect",
-   "action": "keep",
-   "alt": ""
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "review": true,
+   "call": "cut H6 rain overlay"
   }
  ]
 }
