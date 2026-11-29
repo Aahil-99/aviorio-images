@@ -1,0 +1,110 @@
+{
+ "product": "rechargeable-picture-light-inspect",
+ "product_id": "gid://shopify/Product/15397193974012",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594438410492",
+   "title": "Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/46209607237884"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594438476028",
+   "title": "Matte Black",
+   "media_id": "gid://shopify/MediaImage/46863808102652"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209607237884",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_056c1e74-becc-4bb6-8bd8-bf2bdfd8bd1e.jpg?v=1790559889",
+   "position": 1,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46863808102652",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/89c25f95-0aa4-486d-8d20-5ac30702a6cc.jpg?v=1795288178",
+   "position": 2,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209607368956",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_d36e99de-9dda-470c-a509-3e6ea8e191ea.jpg?v=1790559889",
+   "position": 3,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209607401724",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_f287d61f-1134-4175-997f-be38a48e06e6.jpg?v=1790559889",
+   "position": 4,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209607434492",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_d74e3e88-bb2a-4e35-b9a5-ddb314e4a231.jpg?v=1790559889",
+   "position": 5,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209607467260",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_1ce0bb44-aeed-41bf-a6c6-86e4d33cc50b.jpg?v=1790559889",
+   "position": 6,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209607500028",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_4c2c3438-e1f2-41bf-b443-9b9dd1499f58.jpg?v=1790559889",
+   "position": 7,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209607532796",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/7_520d0d71-e113-4e7a-ab65-9df816c70765.jpg?v=1790559889",
+   "position": 8,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209607565564",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_66d8455f-d490-4b01-b71e-10f01efbf059.jpg?v=1790559889",
+   "position": 9,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46209607303420",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/61TOCY_MKDL._AC_SL1500.jpg?v=1790559889",
+   "position": 10,
+   "role": "inspect",
+   "action": "keep",
+   "alt": "inspect"
+  }
+ ]
+}
