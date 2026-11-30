@@ -2,7 +2,7 @@
   imgtool.py fetch   plan.json SRC         download every image in the plan
   imgtool.py audit   SRC OUT               metrics + near-duplicate groups + numbered contact sheet
   imgtool.py process plan.json SRC OUT     run each image's action, write final files + preview.jpg
-                                           + review_grid.jpg of every image marked "review": true
+                                           + review_grid.jpg of every image with its call (mode "grid" makes only that)
 Actions: keep | cut | studio | studio_brand | upscale | detext, joined with + (e.g. detext+upscale)
 Models (all commercial-use licenses): BiRefNet-general via rembg (MIT), Real-ESRGAN x2plus and x4plus (BSD-3),
 LaMa big-lama (Apache-2.0), RapidOCR (Apache-2.0)."""
@@ -206,9 +206,9 @@ def process(plan_path, src, out):
     review_grid(plan, src, out)
 
 def review_grid(plan, src, out):
-    # numbered grid of every scene photo (review: true), with the skill's own call under each,
-    # so Aahil can answer in one line, e.g. "cut 2, keep 5"
-    items = [it for it in plan['images'] if it.get('review')]
+    # numbered grid of EVERY photo in store order, with the skill's call under each, so Aahil sees
+    # them all and can answer in one line, e.g. "cut 2, keep 5" (Aahil, Nov 30: show me all the images)
+    items = [it for it in plan['images'] if not it.get('crop')]
     if not items: return
     T, cols = 380, 4; F = font(30); f2 = font(20)
     rows = (len(items) + cols - 1) // cols
@@ -219,12 +219,18 @@ def review_grid(plan, src, out):
         im = Image.open(p[0]).convert('RGB'); im.thumbnail((T, T))
         x = 16 + (n % cols) * (T + 16); y = 16 + (n // cols) * (T + 90)
         sheet.paste(im, (x + (T - im.width) // 2, y + (T - im.height) // 2))
-        call = it.get('call', 'keep'); col = (40, 120, 60) if call.startswith('keep') else (200, 30, 30) if call.startswith('cut') else (180, 120, 0)
+        act = it.get('action', 'keep'); role = str(it.get('role', ''))
+        call = it.get('call') or (('cut ' + str(it.get('why', role))) if act == 'cut' else ('keep ' + role + (' sharpen' if 'upscale' in act else '')))
+        col = (40, 120, 60) if call.startswith('keep') else (200, 30, 30) if call.startswith('cut') else (180, 120, 0)
         d.text((x, y + T + 6), str(n + 1), fill=(66, 45, 35), font=F)
         d.text((x + 50, y + T + 12), call[:34], fill=col, font=f2)
         it['review_no'] = n + 1
     sheet.save(os.path.join(out, 'review_grid.jpg'), quality=85)
     json.dump(plan, open(os.path.join(out, 'plan_result.json'), 'w'), indent=1)
+
+def grid(plan_path, src, out):
+    """Only the review grid, no processing: fast way to show Aahil every photo with its call."""
+    os.makedirs(out, exist_ok=True); review_grid(json.load(open(plan_path)), src, out)
 
 def fetch(plan_path, src):
     os.makedirs(src, exist_ok=True)
@@ -236,4 +242,4 @@ def fetch(plan_path, src):
 if __name__ == '__main__':
     cmd = sys.argv[1]
     {'audit': lambda: audit(sys.argv[2], sys.argv[3]), 'process': lambda: process(*sys.argv[2:5]),
-     'fetch': lambda: fetch(sys.argv[2], sys.argv[3])}[cmd]()
+     'fetch': lambda: fetch(sys.argv[2], sys.argv[3]), 'grid': lambda: grid(*sys.argv[2:5])}[cmd]()

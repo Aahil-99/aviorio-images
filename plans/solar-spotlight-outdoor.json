@@ -86,7 +86,8 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-240943.jpg?v=1787373584",
    "position": 0,
    "role": "hero",
-   "action": "cut"
+   "action": "cut",
+   "call": "cut copy of 8"
   },
   {
    "key": "m08",

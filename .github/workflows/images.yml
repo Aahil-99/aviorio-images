@@ -38,7 +38,7 @@ jobs:
             H=$(basename "$P" .json); MODE=$(python -c "import json,sys;print(json.load(open(sys.argv[1])).get('mode','process'))" "$P")
             OUT="out/$H/$MODE"; rm -rf "$OUT" "src/$H"; mkdir -p "$OUT"
             if python imgtool.py fetch "$P" "src/$H" && \
-               if [ "$MODE" = audit ]; then python imgtool.py audit "src/$H" "$OUT"; else python imgtool.py process "$P" "src/$H" "$OUT"; fi
+               if [ "$MODE" = audit ]; then python imgtool.py audit "src/$H" "$OUT"; elif [ "$MODE" = grid ]; then python imgtool.py grid "$P" "src/$H" "$OUT"; else python imgtool.py process "$P" "src/$H" "$OUT"; fi
             then echo ok > "$OUT/status.txt"
             else echo failed > "$OUT/status.txt"; FAILED=1; fi
             OUTS="$OUTS $OUT"; mkdir -p "$RUNNER_TEMP/res/$OUT"; cp -r "$OUT/." "$RUNNER_TEMP/res/$OUT/"
