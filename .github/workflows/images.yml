@@ -9,11 +9,11 @@ on:
       plan: {description: 'Path of a plan file, e.g. plans/led-corner-floor-lamp.json', required: true}
 permissions:
   contents: write
-concurrency: {group: images, cancel-in-progress: false}
+concurrency: {group: "images-${{ github.run_id }}", cancel-in-progress: false}  # parallel runs; the save step retries on top of main
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
         with: {fetch-depth: 2}
