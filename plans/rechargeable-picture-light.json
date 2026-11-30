@@ -25,16 +25,18 @@
    "position": 1,
    "role": "hero",
    "action": "keep",
-   "alt": "Rechargeable picture light in brushed gold on white with its remote, USB-C cable and three light colours"
+   "alt": "Rechargeable picture light in brushed gold on white with its remote, USB-C cable and three light colours",
+   "call": "keep (yours)"
   },
   {
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/46863808102652",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/89c25f95-0aa4-486d-8d20-5ac30702a6cc.jpg?v=1795288178",
-   "position": 9,
+   "position": 7,
    "role": "finish",
    "action": "keep",
-   "alt": "Rechargeable picture light in matte black on white, shown over three framed prints with its remote"
+   "alt": "Rechargeable picture light in matte black on white, shown over three framed prints with its remote",
+   "call": "keep (yours)"
   },
   {
    "key": "m03",
@@ -44,7 +46,7 @@
    "role": "in-room",
    "action": "keep",
    "review": true,
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Brushed gold picture light lighting a large colourful wave painting on a living room wall"
   },
   {
@@ -54,7 +56,8 @@
    "position": 4,
    "role": "dimensions",
    "action": "keep",
-   "alt": "Size chart for the picture light: 16 in bar, 5.9 in arm and 5.5 in wall plate, with install steps"
+   "alt": "Size chart for the picture light: 16 in bar, 5.9 in arm and 5.5 in wall plate, with install steps",
+   "call": "keep (yours)"
   },
   {
    "key": "m05",
@@ -64,18 +67,18 @@
    "role": "feature",
    "action": "keep",
    "review": true,
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Picture light bar charging by USB on a sideboard below its magnetic wall mount and four framed prints"
   },
   {
    "key": "m06",
    "media_id": "gid://shopify/MediaImage/46209607467260",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_1ce0bb44-aeed-41bf-a6c6-86e4d33cc50b.jpg?v=1790559889",
-   "position": 7,
+   "position": 0,
    "role": "feature",
-   "action": "keep",
+   "action": "cut",
    "review": true,
-   "call": "ask S2",
+   "call": "cut AI hand (yours)",
    "alt": "Hand holding the remote for two gold picture lights over framed prints on a staircase wall"
   },
   {
@@ -86,7 +89,7 @@
    "role": "lit",
    "action": "keep",
    "review": true,
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Gold picture light lighting a flower painting in a living room, with 2700K, 4500K and 6500K light colours"
   },
   {
@@ -97,28 +100,29 @@
    "role": "in-room",
    "action": "keep",
    "review": true,
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Gold picture lights over framed art on a fireplace mantel and a dining wall, with three picture sizes"
   },
   {
    "key": "m09",
    "media_id": "gid://shopify/MediaImage/46209607565564",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_66d8455f-d490-4b01-b71e-10f01efbf059.jpg?v=1790559889",
-   "position": 8,
+   "position": 0,
    "role": "feature",
-   "action": "keep",
+   "action": "cut",
    "review": true,
-   "call": "ask S2 S5",
+   "call": "cut AI hand (yours)",
    "alt": "Remote for two gold picture lights over a gallery of prints in a dining room decorated for Christmas"
   },
   {
    "key": "m10",
    "media_id": "gid://shopify/MediaImage/46209607303420",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/61TOCY_MKDL._AC_SL1500.jpg?v=1790559889",
-   "position": 10,
+   "position": 8,
    "role": "finish",
    "action": "keep",
-   "alt": "Matte black picture light on white with its remote, USB-C cable and three light colours"
+   "alt": "Matte black picture light on white with its remote, USB-C cable and three light colours",
+   "call": "keep (yours)"
   }
  ]
 }
