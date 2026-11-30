@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/9405212918012",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "nov30-batch2-fix1",
+ "rerun": "nov30-batch2-fix2",
  "variants": [
   {
    "id": "gid://shopify/ProductVariant/50652467790076",
@@ -71,9 +71,9 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03_5da9d997-6e1c-4ba1-a024-f0f41b1e3a18.jpg?v=1785082290",
    "position": 5,
    "role": "dimensions",
-   "action": "upscale+cream_white",
+   "action": "upscale",
    "call": "keep",
-   "alt": "Size chart for the candle warmer lamp, 12.99 in tall and 6.69 in wide, on a cream backdrop",
+   "alt": "Size chart for the candle warmer lamp, 12.99 in tall and 6.69 in wide",
    "output": "05-dimensions-m08.jpg",
    "review_no": 5
   },
