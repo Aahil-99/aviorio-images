@@ -109,6 +109,9 @@ def studio(im, top=(250, 249, 247), bottom=(232, 229, 225)):
     reg = bg[y:y + cut.height, x:x + cut.width]; px = np.asarray(cut)[:, :, :3].astype(float)
     lum = px.mean(2, keepdims=True); w = np.clip((lum - 228) / 14, 0, 1) * .95  # clear glass shows the backdrop, not the old white
     px = px * (1 - w) + px * (reg / 255.0) * w
+    solid = Image.fromarray((a > .98).astype('uint8') * 255).filter(ImageFilter.MinFilter(7))
+    rim = (a > 0) & (np.asarray(solid) == 0)  # a 3 px band along the outline
+    px[rim] = np.minimum(px[rim], reg[rim] * .85)  # no light speckle left from the old white background
     bg[y:y + cut.height, x:x + cut.width] = reg * (1 - a[:, :, None]) + px * a[:, :, None]
     return Image.fromarray(np.clip(bg, 0, 255).astype('uint8'))
 
