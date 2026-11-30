@@ -1,0 +1,123 @@
+{
+ "product": "glass-dome-table-lamp-gold-grid",
+ "product_id": "gid://shopify/Product/15397203017980",
+ "status": "ACTIVE",
+ "mode": "grid",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594474717436",
+   "title": "Smoky Gray / Cool White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714389244",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474750204",
+   "title": "Smoky Gray / Warm White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714389244",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474782972",
+   "title": "Amber / Cool White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714422012",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474815740",
+   "title": "Amber / Warm White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714422012",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474848508",
+   "title": "Clear / Cool White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714454780",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474881276",
+   "title": "Clear / Warm White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714454780",
+   "key": "m03"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209714389244",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Aurelia_Stained_Glass_Table_Lamp_Smokey_Gray.png?v=1790560644",
+   "position": 5,
+   "role": "finish",
+   "action": "upscale",
+   "call": "ask: looks AI-made, Smoky Gray",
+   "alt": "Glass dome table lamp with a smoky gray dome and gold stem, lit, on a light shelf",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209714422012",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Aurelia_Stained_Glass_Table_Lamp_Amber.png?v=1790560644",
+   "position": 6,
+   "role": "finish",
+   "action": "upscale",
+   "call": "ask: looks AI-made, Amber",
+   "alt": "Glass dome table lamp with an amber dome and gold stem, lit, on a wooden shelf",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209714454780",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Aurelia_Stained_Glass_Table_Lamp_Transparent.png?v=1790560644",
+   "position": 7,
+   "role": "finish",
+   "action": "upscale",
+   "call": "ask: looks AI-made, Clear",
+   "alt": "Glass dome table lamp with a clear dome and gold stem, lit, on a wooden shelf",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209714487548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/AureliaStainedGlassTableLamp_GoldIronBaseonbedsidetabletransparent.png?v=1790560644",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "ask: looks AI-made",
+   "alt": "Clear glass dome lamp on a gold side table beside a cream daybed and a plant",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209714520316",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/AureliaStainedGlassTableLamp_GoldIronBaseonhallwaytable.png?v=1790560645",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "ask: looks AI-made",
+   "alt": "Amber and smoky gray glass dome lamps lit on a marble console with books",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209714553084",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/AureliaStainedGlassTableLamp_GoldIronBaseonbedsidetable.png?v=1790560644",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "ask: looks AI-made, main",
+   "alt": "Amber glass dome table lamp lit warm on a bedside table next to a leather headboard",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209714585852",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Aurelia_Stained_Glass_Table_Lamp_Gold_Iron_Base_on_table.png?v=1790560645",
+   "position": 4,
+   "role": "lit",
+   "action": "upscale",
+   "call": "ask: looks AI-made",
+   "alt": "Clear glass dome table lamp glowing warm on a dark side table beside a sofa",
+   "review_no": 7
+  }
+ ]
+}
