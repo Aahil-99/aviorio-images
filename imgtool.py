@@ -92,13 +92,23 @@ def studio(im, top=(250, 249, 247), bottom=(232, 229, 225)):
     r = np.sqrt(((xx - SIZE / 2) / (SIZE * .75)) ** 2 + ((yy - SIZE * .42) / (SIZE * .75)) ** 2)
     bg = bg * (1 - 0.06 * np.clip(r, 0, 1)[:, :, None])
     x = (SIZE - cut.width) // 2; y = int(SIZE * 0.88) - cut.height
-    a = np.asarray(cut)[:, :, 3] / 255.0; rows = np.where(a.max(1) > .5)[0]; base = y + rows.max()
-    cols = np.where(a[rows.max() - int(cut.height * .08):rows.max()].max(0) > .5)[0]; c0, c1 = x + cols.min(), x + cols.max()
-    ell = np.clip(1 - (((xx - (c0 + c1) / 2) / ((c1 - c0) / 2 + 30)) ** 2 + ((yy - base - 6) / 22) ** 2), 0, 1)
-    ell = np.asarray(Image.fromarray((ell * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(22))) / 255.0
-    bg = bg * (1 - np.clip(.5 * ell, 0, .5))[:, :, None]
-    reg = bg[y:y + cut.height, x:x + cut.width]
-    bg[y:y + cut.height, x:x + cut.width] = reg * (1 - a[:, :, None]) + np.asarray(cut)[:, :, :3] * a[:, :, None]
+    a = np.asarray(cut)[:, :, 3] / 255.0; low = np.full(cut.width, -1)
+    for j in range(cut.width):
+        r = np.where(a[:, j] > .5)[0]
+        if len(r): low[j] = r.max()
+    keep = low >= low.max() - cut.height * .10  # only the parts that rest on the floor cast a contact shadow
+    def floor_shadow(h, blur, k):
+        m = np.zeros((SIZE, SIZE))
+        for j in np.where(keep & (low >= 0))[0]:
+            y0 = y + low[j] - 2; m[max(y0, 0):min(y0 + h, SIZE), x + j] = 1
+        m = np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(blur))) / 255.0
+        return np.clip(k * m / max(m.max(), 1e-6), 0, k)
+    sh = 1 - (1 - floor_shadow(6, 5, .55)) * (1 - floor_shadow(28, 30, .30))  # tight contact line plus a soft spread
+    bg = bg * (1 - sh)[:, :, None]
+    reg = bg[y:y + cut.height, x:x + cut.width]; px = np.asarray(cut)[:, :, :3].astype(float)
+    lum = px.mean(2, keepdims=True); w = np.clip((lum - 222) / 18, 0, 1) * .85  # clear glass shows the backdrop, not the old white
+    px = px * (1 - w) + px * (reg / 255.0) * w
+    bg[y:y + cut.height, x:x + cut.width] = reg * (1 - a[:, :, None]) + px * a[:, :, None]
     return Image.fromarray(np.clip(bg, 0, 255).astype('uint8'))
 
 _esr = {}
