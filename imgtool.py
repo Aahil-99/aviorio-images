@@ -135,23 +135,22 @@ def cream(im, product=True):
     if product is True:
         w = w * (1 - a[:, :, None])
     elif product == 'white':
-        # A white or pale product on a white backdrop (towel warmer, white rug): protect every object the mask finds,
-        # widened a little so the soft edge stays white, and recolour only light areas joined to the image edge
-        # (Aahil, Nov 30: cream on white products too, without tinting the product).
+        # A white or pale product on a white backdrop (towel warmer, white rug): never recolour inside the product mask,
+        # recolour a thin ring around it only where it is still the old pure background (so no white halo),
+        # and recolour only light areas joined to the image edge (Aahil, Nov 30: cream on white products too, without tinting the product).
         import cv2
-        objs = (a > 0.35).astype(np.uint8)
-        n, lab, stats, _ = cv2.connectedComponentsWithStats(objs, connectivity=8)
-        prod = np.zeros_like(objs)
-        for i in range(1, n):
-            if stats[i, cv2.CC_STAT_AREA] > 0.002 * H * W: prod[lab == i] = 1
+        core = (a > 0.5).astype(np.uint8)
         k = max(5, min(H, W) // 150) | 1
-        prod = cv2.dilate(prod, np.ones((k, k), np.uint8)).astype(float)
-        w = w * (1 - prod[:, :, None])
+        zone = cv2.dilate(core, np.ones((k, k), np.uint8))
+        near = np.clip((lum[:, :, 0] - (ref.mean() - 14)) / 8, 0, 1)
+        allow = np.where(core > 0, 0.0, np.where(zone > 0, near, 1.0))
+        allow = cv2.GaussianBlur(allow, (0, 0), 0.8 * max(1, min(H, W) / 800)) * (1 - core)
+        w = w * allow[:, :, None]
         bg = (w[:, :, 0] > 0.5).astype(np.uint8)
         n, lab = cv2.connectedComponents(bg, connectivity=4)
         edge = np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))
-        keep = cv2.dilate(np.isin(lab, edge[edge > 0]).astype(np.uint8), np.ones((5, 5), np.uint8))
-        keep = cv2.GaussianBlur(keep.astype(float), (0, 0), 1.5)
+        keep = cv2.dilate(np.isin(lab, edge[edge > 0]).astype(np.uint8), np.ones((3, 3), np.uint8))
+        keep = cv2.GaussianBlur(keep.astype(float), (0, 0), 1.0)
         w = w * keep[:, :, None]
     elif product == 'chart':
         # A size chart that shows a real product photo: recolour only the background, never the product's own white or light parts
