@@ -1,0 +1,170 @@
+{
+ "product": "plug-in-glass-pendant-wood-stem",
+ "product_id": "gid://shopify/Product/15398649299196",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "nov30-batch2",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67602253807868",
+   "title": "Amber",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67602253840636",
+   "title": "Opal White",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67602253873404",
+   "title": "Ruby Red",
+   "key": "m12"
+  }
+ ],
+ "images": [
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46223868231932",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_208.jpg?v=1790627392",
+   "position": 1,
+   "role": "hero",
+   "action": "cream",
+   "call": "keep, main",
+   "alt": "Amber glass pendant light lit warm on a turned wood stem, on a cream backdrop",
+   "output": "01-hero-m08.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46223867871484",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_4.jpg?v=1790627391",
+   "position": 2,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Amber glass pendant on a wood stem hanging beside a rattan screen and white curtain",
+   "output": "02-in-setting-m03.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46223867904252",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayo_Plug_In_Pendant_Lamp_2.jpg?v=1790627392",
+   "position": 3,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Amber glass pendant on a wood stem hanging in front of a dark green wall",
+   "output": "03-in-setting-m04.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46649125732604",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/0a04be60-8aa6-4cf2-b55f-8997a3776b8f_trans.jpg?v=1793908422",
+   "position": 4,
+   "role": "dimensions",
+   "action": "upscale+cream_chart",
+   "call": "keep, only white lamp photo, low res",
+   "alt": "Size chart for the white glass pendant, 27 cm wide and 24 cm tall on a 2 m cable",
+   "output": "04-dimensions-m02.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46223868199164",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_207.jpg?v=1790627392",
+   "position": 5,
+   "role": "unlit",
+   "action": "cream",
+   "call": "keep",
+   "alt": "Amber glass pendant switched off on its turned wood stem, on a cream backdrop",
+   "output": "05-unlit-m01.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46223868264700",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_210.jpg?v=1790627392",
+   "position": 6,
+   "role": "lit",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Close-up of the lit amber glass shade glowing under the wood stem",
+   "output": "06-lit-m09.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46223868035324",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_19.jpg?v=1790627392",
+   "position": 7,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Close-up of the turned wood stem and brass fitting above the amber glass",
+   "output": "07-detail-m05.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46223868068092",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_20.jpg?v=1790627391",
+   "position": 8,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Lit amber shade from below showing the soft glow from the open base",
+   "output": "08-detail-m06.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46223868166396",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_11.jpg?v=1790627392",
+   "position": 9,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Amber glass shade and wood stem seen from above against a rattan panel",
+   "output": "09-detail-m07.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/46223868363004",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/brown.webp?v=1790627392",
+   "position": 10,
+   "role": "finish",
+   "action": "upscale+cream",
+   "call": "keep",
+   "alt": "Amber glass shade on its own, on a cream backdrop",
+   "output": "10-finish-m11.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46223868330236",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_10125_800x_ee3b2cc9-ec24-4647-adb3-5469bd680299.webp?v=1790627392",
+   "position": 11,
+   "role": "finish",
+   "action": "upscale+cream_white",
+   "call": "keep",
+   "alt": "Opal white glass shade on its own, on a cream backdrop",
+   "output": "11-finish-m10.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/46223868297468",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_10124_800x_7498af96-abc6-4c1d-9a8b-9f4219307e30.webp?v=1790627391",
+   "position": 12,
+   "role": "finish",
+   "action": "upscale+cream",
+   "call": "keep, only Ruby Red photo",
+   "alt": "Ruby red glass shade on its own, on a cream backdrop",
+   "output": "12-finish-m12.jpg",
+   "review_no": 12
+  }
+ ]
+}
