@@ -87,8 +87,13 @@
    "action": "keep",
    "call": "keep both sizes",
    "alt": "Two wood frame wall clocks in different sizes hung on a grey wall above a desk",
-   "output": "03-size-option-m05.jpg",
-   "review_no": 5
+   "crop": [
+    246,
+    0,
+    1420,
+    1174
+   ],
+   "output": "03-size-option-m05.jpg"
   },
   {
    "key": "m06",
@@ -96,11 +101,16 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr4.jpg?v=1785082202",
    "position": 4,
    "role": "in-setting",
-   "action": "keep",
+   "action": "upscale",
    "call": "keep",
    "alt": "Wood frame wall clock hung on a grey wall next to a pinned photo",
-   "output": "04-in-setting-m06.jpg",
-   "review_no": 6
+   "crop": [
+    64,
+    0,
+    904,
+    840
+   ],
+   "output": "04-in-setting-m06.jpg"
   },
   {
    "key": "m07",
@@ -111,8 +121,13 @@
    "action": "keep",
    "call": "keep detail",
    "alt": "Close-up of the clock wood rim and clear numerals on the lower half of the dial",
-   "output": "07-detail-m07.jpg",
-   "review_no": 7
+   "crop": [
+    246,
+    0,
+    1314,
+    1068
+   ],
+   "output": "07-detail-m07.jpg"
   },
   {
    "key": "m08",
@@ -122,7 +137,7 @@
    "role": "hero",
    "action": "cut",
    "call": "cut copy of 1",
-   "review_no": 8
+   "review_no": 5
   },
   {
    "key": "m09",
@@ -134,8 +149,8 @@
    "call": "keep creme",
    "alt": "Cream frame silent wall clock with wood hands on a light wall",
    "output": "08-finish-m09.jpg",
-   "review_no": 9
+   "review_no": 6
   }
  ],
- "rerun": "nov30-aahil-calls"
+ "rerun": "nov30-square-crops"
 }
