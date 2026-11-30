@@ -81,7 +81,7 @@ def audit(src, out):
 
 # ---------- actions ----------
 _rembg = None
-def studio(im, top=(250, 249, 247), bottom=(232, 229, 225)):
+def studio(im, top=(250, 249, 247), bottom=(232, 229, 225), lit=False):
     global _rembg
     from rembg import remove, new_session
     _rembg = _rembg or new_session('birefnet-general')
@@ -107,7 +107,7 @@ def studio(im, top=(250, 249, 247), bottom=(232, 229, 225)):
     sh = 1 - (1 - floor_shadow(6, 5, .55)) * (1 - floor_shadow(28, 30, .30))  # tight contact line plus a soft spread
     bg = bg * (1 - sh)[:, :, None]
     reg = bg[y:y + cut.height, x:x + cut.width]; px = np.asarray(cut)[:, :, :3].astype(float)
-    lum = px.mean(2, keepdims=True); w = np.clip((lum - 228) / 14, 0, 1) * .95  # clear glass shows the backdrop, not the old white
+    lum = px.mean(2, keepdims=True); w = np.clip((lum - 228) / 14, 0, 1) * (0 if lit else .95)  # clear glass shows the backdrop, not the old white. A lit shade keeps its own glow
     px = px * (1 - w) + px * (reg / 255.0) * w
     solid = Image.fromarray((a > .98).astype('uint8') * 255).filter(ImageFilter.MinFilter(7))
     rim = (a > 0) & (np.asarray(solid) == 0)  # a 3 px band along the outline
@@ -184,7 +184,7 @@ def process(plan_path, src, out):
         t = time.time(); im = load(f); res = im
         for step in act.split('+'):
             if step == 'studio': res = studio(res)
-            elif step == 'studio_brand': res = studio(res, (242, 236, 226), (214, 199, 178))  # Aviorio cream backdrop
+            elif step == 'studio_brand': res = studio(res, (242, 236, 226), (214, 199, 178), it.get('lit', False))  # Aviorio cream backdrop
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
             elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
