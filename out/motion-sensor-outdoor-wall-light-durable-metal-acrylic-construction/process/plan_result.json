@@ -1,0 +1,111 @@
+{
+ "product": "motion-sensor-outdoor-wall-light-durable-metal-acrylic-construction",
+ "product_id": "gid://shopify/Product/9410332557564",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "nov30-batch2",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50738054594812",
+   "title": "Matte Black / Warm Glow (3000K) / Motion Sensing",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50738054627580",
+   "title": "Matte Black / Warm Glow (3000K) / Always On",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50738054660348",
+   "title": "Matte Black / Daylight White (6500K) / Motion Sensing",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50738054693116",
+   "title": "Matte Black / Daylight White (6500K) / Always On",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50738054725884",
+   "title": "Bronze Brown / Warm Glow (3000K) / Motion Sensing",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50738054758652",
+   "title": "Bronze Brown / Warm Glow (3000K) / Always On",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50738054791420",
+   "title": "Bronze Brown / Daylight White (6500K) / Motion Sensing",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50738054824188",
+   "title": "Bronze Brown / Daylight White (6500K) / Always On",
+   "key": "m02"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39735260348668",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_e2237861-5fcd-4d53-ac8f-5691bca9099f.webp?v=1785365126",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main",
+   "alt": "Matte black motion sensor wall light lit warm on a textured stone wall beside a plant",
+   "output": "01-hero-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39735260381436",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_27bc6725-105a-41ef-9628-ba334b32a30e.webp?v=1785365127",
+   "position": 2,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Black curved outdoor wall light lit warm on a pale wall beside a gated entrance with palms",
+   "output": "02-in-setting-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39735260446972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_5cccd76a-e3c4-42ef-8c32-ae28d9368bec.webp?v=1785365126",
+   "position": 3,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Two curved outdoor wall lights on either side of a modern glass front entrance",
+   "output": "03-in-setting-m04.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39735260414204",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_591a9fbe-7088-485e-be05-40bb54ed9685.webp?v=1785365126",
+   "position": 4,
+   "role": "lit",
+   "action": "keep",
+   "call": "ask S2, warm wall glow looks even, light may be pasted on",
+   "alt": "Curved LED wall light lit warm on a red brick wall at night beside a street",
+   "output": "04-lit-m03.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39735260479740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/9_1bae90d4-25bc-4824-bdbd-51b9a10b848a.webp?v=1785365126",
+   "position": 5,
+   "role": "feature",
+   "action": "keep",
+   "call": "keep, motion sensor graphic",
+   "alt": "Close-up of the lit curved wall light with motion sensor waves showing detection",
+   "output": "05-feature-m05.jpg",
+   "review_no": 5
+  }
+ ]
+}
