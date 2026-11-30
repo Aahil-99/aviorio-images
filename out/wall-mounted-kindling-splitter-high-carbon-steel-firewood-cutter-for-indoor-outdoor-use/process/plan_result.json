@@ -1,0 +1,96 @@
+{
+ "product": "wall-mounted-kindling-splitter-high-carbon-steel-firewood-cutter-for-indoor-outdoor-use",
+ "product_id": "gid://shopify/Product/9408924385532",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50733823492348",
+   "title": "Default",
+   "media_id": "gid://shopify/MediaImage/39723211129084",
+   "key": "m05"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39723210932476",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_0.webp?v=1785281959",
+   "position": 0,
+   "role": "hero",
+   "action": "cut",
+   "call": "cut copy of 6 + inset",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39723210965244",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_1.webp?v=1785281959",
+   "position": 4,
+   "role": "angle",
+   "action": "cream",
+   "call": "keep lever raised",
+   "alt": "Kindling splitter with its lever raised, seen from the side, on a cream backdrop",
+   "output": "04-angle-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39723210998012",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_2.webp?v=1785281960",
+   "position": 2,
+   "role": "in-use",
+   "action": "keep",
+   "call": "keep in use, real photo",
+   "alt": "Hand pulling the lever of the kindling splitter fixed to a wooden post to split a log",
+   "output": "02-in-use-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39723211030780",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_3.webp?v=1785281959",
+   "position": 5,
+   "role": "angle",
+   "action": "cream_chart",
+   "call": "ask inset photo",
+   "alt": "Kindling splitter seen from above, with a photo of split firewood logs in the corner",
+   "output": "05-angle-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39723211063548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_4.webp?v=1785281959",
+   "position": 1,
+   "role": "hero",
+   "action": "cream",
+   "call": "keep, main + in the box",
+   "alt": "Black high carbon steel kindling splitter with its nails, washers and ring on a cream backdrop",
+   "output": "01-hero-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39723211096316",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_5.webp?v=1785281959",
+   "position": 3,
+   "role": "feature",
+   "action": "cream_chart",
+   "call": "keep how it works",
+   "alt": "How the lever kindling splitter works, with it splitting wood on a post",
+   "output": "03-feature-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39723211129084",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_6.webp?v=1785281959",
+   "position": 0,
+   "role": "hero",
+   "action": "cut",
+   "call": "cut copy of 5",
+   "review_no": 7
+  }
+ ]
+}
