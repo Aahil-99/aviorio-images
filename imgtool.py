@@ -92,6 +92,7 @@ def studio(im, top=(250, 249, 247), bottom=(232, 229, 225)):
     r = np.sqrt(((xx - SIZE / 2) / (SIZE * .75)) ** 2 + ((yy - SIZE * .42) / (SIZE * .75)) ** 2)
     bg = bg * (1 - 0.06 * np.clip(r, 0, 1)[:, :, None])
     x = (SIZE - cut.width) // 2; y = int(SIZE * 0.88) - cut.height
+    cut.putalpha(cut.getchannel('A').filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(.6)))  # trims the light halo the old background leaves
     a = np.asarray(cut)[:, :, 3] / 255.0; low = np.full(cut.width, -1)
     for j in range(cut.width):
         r = np.where(a[:, j] > .5)[0]
@@ -106,7 +107,7 @@ def studio(im, top=(250, 249, 247), bottom=(232, 229, 225)):
     sh = 1 - (1 - floor_shadow(6, 5, .55)) * (1 - floor_shadow(28, 30, .30))  # tight contact line plus a soft spread
     bg = bg * (1 - sh)[:, :, None]
     reg = bg[y:y + cut.height, x:x + cut.width]; px = np.asarray(cut)[:, :, :3].astype(float)
-    lum = px.mean(2, keepdims=True); w = np.clip((lum - 222) / 18, 0, 1) * .85  # clear glass shows the backdrop, not the old white
+    lum = px.mean(2, keepdims=True); w = np.clip((lum - 228) / 14, 0, 1) * .95  # clear glass shows the backdrop, not the old white
     px = px * (1 - w) + px * (reg / 255.0) * w
     bg[y:y + cut.height, x:x + cut.width] = reg * (1 - a[:, :, None]) + px * a[:, :, None]
     return Image.fromarray(np.clip(bg, 0, 255).astype('uint8'))
