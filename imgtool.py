@@ -181,19 +181,19 @@ def process(plan_path, src, out):
     for it in plan['images']:
         act = it['action']; f = find(src, it['key'])
         if act == 'cut' or not f: continue
-        t = time.time(); im = load(f)
+        print('start', it['key'], act, flush=True); t = time.time(); im = load(f)
         if it.get('crop'): im = im.crop(tuple(it['crop']))  # one product cut from a group photo, in source pixels, before any upscale
         res = im
         for step in act.split('+'):
             if step == 'studio': res = studio(res)
-            elif step == 'studio_brand': res = studio(res, (242, 236, 226), (214, 199, 178), it.get('lit', False))  # Aviorio cream backdrop
+            elif step == 'studio_brand': res = studio(res, (243, 235, 219), (218, 201, 173), it.get("lit", False))  # Aviorio cream backdrop, warmed slightly on Aahil's ask (Nov 30)
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
             elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
         role = '-'.join(str(it.get('role', 'image')).lower().split())
         name = f"{it['position']:02d}-{role}-{it['key']}.jpg"
         res.save(os.path.join(out, name), quality=92); it['output'] = name
-        pairs.append((it['position'], im, res, f"{it['position']}. {it['role']}: {act}")); print(name, act, res.size, round(time.time() - t, 1), 's')
+        pairs.append((it['position'], im, res, f"{it['position']}. {it['role']}: {act}")); print(name, act, res.size, round(time.time() - t, 1), 's', flush=True)
         if 'upscale' in act or 'sharpen' in act: zoom(im, res, os.path.join(out, f"zoom-{it['position']:02d}-{it['key']}.jpg"), it['key'])
     json.dump(plan, open(os.path.join(out, 'plan_result.json'), 'w'), indent=1)
     R = 420; F = font(22); pairs.sort(key=lambda p: p[0]); pairs = [p[1:] for p in pairs]
@@ -231,7 +231,7 @@ def fetch(plan_path, src):
     for it in json.load(open(plan_path))['images']:
         ext = '.png' if '.png' in it['url'].split('?')[0].lower() else '.jpg'
         req = urllib.request.Request(it['url'], headers={'User-Agent': 'Mozilla/5.0'})
-        open(os.path.join(src, it['key'] + ext), 'wb').write(urllib.request.urlopen(req).read())
+        open(os.path.join(src, it['key'] + ext), 'wb').write(urllib.request.urlopen(req, timeout=60).read()); print('fetched', it['key'], flush=True)
 
 if __name__ == '__main__':
     cmd = sys.argv[1]
