@@ -1,0 +1,156 @@
+[
+ {
+  "key": "m01",
+  "w": 1500,
+  "h": 1500,
+  "sharpness": 920,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 7,
+  "text": "ON | OFF | \u4e00 | 50% | 100% | 15MIN | 30MIN",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 868,
+  "white_border": 0.01,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "2Light +1Control | ON",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1150,
+  "h": 1500,
+  "sharpness": 391,
+  "white_border": 0.0,
+  "blown": 0.03,
+  "text_boxes": 8,
+  "text": "Long-Lasting Rechargeable | Built-in2000mAh | hlarge capacity battery, standby time >20 hours | Adapter | Computer | Powerbank | Red Light:Charging | Green Ligh",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1150,
+  "h": 1500,
+  "sharpness": 666,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 22,
+  "text": "Touch Control Smart Dimming | Remote | Touch | Brightness | 3Color | 4Timer | Type-C | Control | Control | Ajustable | Temperatures | Function | Charging Port |",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 1500,
+  "h": 1500,
+  "sharpness": 658,
+  "white_border": 0.06,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "ON | OF",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1500,
+  "h": 1500,
+  "sharpness": 399,
+  "white_border": 0.07,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "ON",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 1150,
+  "h": 1500,
+  "sharpness": 742,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 1500,
+  "h": 1500,
+  "sharpness": 625,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 6,
+  "text": "ON | OFF | 50% | 100% | 15MIN | 30MI",
+  "dup_group": 7
+ },
+ {
+  "key": "m09",
+  "w": 1150,
+  "h": 1500,
+  "sharpness": 1075,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 11,
+  "text": "3 Color Temperatures | Cool White | Natural White | Warm White | 6000K | 4500K | 3000K | \u00ae | Brightness Dimmable | 100% | 10%",
+  "dup_group": 8
+ },
+ {
+  "key": "m10",
+  "w": 1500,
+  "h": 1500,
+  "sharpness": 920,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 7,
+  "text": "ON | OFF | \u4e00 | 50% | 100% | 15MIN | 30MIN",
+  "dup_group": 0
+ },
+ {
+  "key": "m11",
+  "w": 1150,
+  "h": 1500,
+  "sharpness": 442,
+  "white_border": 0.0,
+  "blown": 0.05,
+  "text_boxes": 10,
+  "text": "Adjustable Strong Magnetic Suction | 360\u00b0adjustable | anglecanbeadjusted theangleyouwant | 360\u00b0 | 360\u00b0 | Two Ways to Install | Fixthe3Madhesive | Fixmagnetizati",
+  "dup_group": 10
+ },
+ {
+  "key": "m12",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 868,
+  "white_border": 0.01,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "2Light +1Control | ON",
+  "dup_group": 1
+ },
+ {
+  "key": "m13",
+  "w": 1500,
+  "h": 1500,
+  "sharpness": 658,
+  "white_border": 0.06,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "ON | OF",
+  "dup_group": 4
+ },
+ {
+  "key": "m14",
+  "w": 1500,
+  "h": 1500,
+  "sharpness": 625,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 6,
+  "text": "ON | OFF | 50% | 100% | 15MIN | 30MI",
+  "dup_group": 7
+ }
+]

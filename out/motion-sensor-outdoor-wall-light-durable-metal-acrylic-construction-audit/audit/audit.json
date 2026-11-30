@@ -1,0 +1,57 @@
+[
+ {
+  "key": "m01",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 680,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 1938,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "901",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 2161,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 1150,
+  "white_border": 0.57,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 186,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "\u5fc3",
+  "dup_group": 4
+ }
+]

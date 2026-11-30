@@ -1,0 +1,178 @@
+[
+ {
+  "key": "m01",
+  "w": 800,
+  "h": 800,
+  "sharpness": 1548,
+  "white_border": 0.0,
+  "blown": 0.09,
+  "text_boxes": 5,
+  "text": "LOVEEVERY | MOMENT | 300g/10.60 | XYMAO5/31ONV3INS | ONLYBELONGSTOYOU",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 666,
+  "h": 666,
+  "sharpness": 599,
+  "white_border": 0.42,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 573,
+  "h": 573,
+  "sharpness": 133,
+  "white_border": 0.02,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 600,
+  "h": 600,
+  "sharpness": 59,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "ON",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 800,
+  "h": 800,
+  "sharpness": 194,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 800,
+  "h": 800,
+  "sharpness": 107,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 790,
+  "h": 790,
+  "sharpness": 801,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 4,
+  "text": "LOVEEVERY | MOMENT | /10.4ot | LALRIOCS",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 790,
+  "h": 790,
+  "sharpness": 483,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 5,
+  "text": "3.94\" | 7.09\" | 12.99\" | 5.12\" | 6.69\"",
+  "dup_group": 4
+ },
+ {
+  "key": "m09",
+  "w": 790,
+  "h": 790,
+  "sharpness": 668,
+  "white_border": 0.02,
+  "blown": 0.0,
+  "text_boxes": 6,
+  "text": "LOVEEVERY | MOMENT | 300g/10.60z | AMAOS/N1S | KINEOIKE | \u5168\u77e52\u4e2a\u6015\u5fd8\u4eba\u7684\u5bb8",
+  "dup_group": 8
+ },
+ {
+  "key": "m10",
+  "w": 653,
+  "h": 653,
+  "sharpness": 530,
+  "white_border": 0.03,
+  "blown": 0.0,
+  "text_boxes": 5,
+  "text": "LOVEEVERY | MOMENT | 100g/10.60 | SKENTEOCANDLE/S0TWA | ONLYBELONGSTOYOU",
+  "dup_group": 9
+ },
+ {
+  "key": "m11",
+  "w": 600,
+  "h": 600,
+  "sharpness": 563,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 10
+ },
+ {
+  "key": "m12",
+  "w": 656,
+  "h": 656,
+  "sharpness": 350,
+  "white_border": 0.05,
+  "blown": 0.0,
+  "text_boxes": 4,
+  "text": "LOVEEVERY | MOMENT | 300g/10.60 | CENTEDCANDLE/SOYWAR",
+  "dup_group": 11
+ },
+ {
+  "key": "m13",
+  "w": 694,
+  "h": 694,
+  "sharpness": 123,
+  "white_border": 0.0,
+  "blown": 0.08,
+  "text_boxes": 1,
+  "text": "\u53e3",
+  "dup_group": 12
+ },
+ {
+  "key": "m14",
+  "w": 694,
+  "h": 694,
+  "sharpness": 1244,
+  "white_border": 0.34,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 13
+ },
+ {
+  "key": "m15",
+  "w": 691,
+  "h": 691,
+  "sharpness": 830,
+  "white_border": 0.15,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "BLUEMOUNTA",
+  "dup_group": 14
+ },
+ {
+  "key": "m16",
+  "w": 713,
+  "h": 713,
+  "sharpness": 475,
+  "white_border": 0.0,
+  "blown": 0.06,
+  "text_boxes": 5,
+  "text": "LOVEEVERY | MOMENT | HENTIDCANOUE/SO | 00/10.50 | ONLONGST0O",
+  "dup_group": 15
+ }
+]

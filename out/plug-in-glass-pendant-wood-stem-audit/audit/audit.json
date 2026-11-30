@@ -1,0 +1,134 @@
+[
+ {
+  "key": "m01",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 56,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 481,
+  "h": 481,
+  "sharpness": 695,
+  "white_border": 0.94,
+  "blown": 0.01,
+  "text_boxes": 8,
+  "text": "Full-spectrum eye-care light source | 2m adjusta- | blesuspens- | ioncable | 24cm | 27cm | Factofyswitch | Wall-mounted",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1600,
+  "h": 1600,
+  "sharpness": 259,
+  "white_border": 0.0,
+  "blown": 0.05,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1500,
+  "h": 1500,
+  "sharpness": 69,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 1,
+  "text": "WWHIETE",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 1488,
+  "h": 1482,
+  "sharpness": 93,
+  "white_border": 0.0,
+  "blown": 0.18,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1492,
+  "h": 1482,
+  "sharpness": 39,
+  "white_border": 0.0,
+  "blown": 0.28,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 1398,
+  "h": 1398,
+  "sharpness": 128,
+  "white_border": 0.0,
+  "blown": 0.23,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 41,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m09",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 17,
+  "white_border": 0.01,
+  "blown": 0.2,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 8
+ },
+ {
+  "key": "m10",
+  "w": 800,
+  "h": 800,
+  "sharpness": 8,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 9
+ },
+ {
+  "key": "m11",
+  "w": 800,
+  "h": 800,
+  "sharpness": 31,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 9
+ },
+ {
+  "key": "m12",
+  "w": 800,
+  "h": 800,
+  "sharpness": 49,
+  "white_border": 1.0,
+  "blown": 0.06,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 9
+ }
+]
