@@ -1,0 +1,79 @@
+[
+ {
+  "key": "m01",
+  "w": 1601,
+  "h": 1601,
+  "sharpness": 423,
+  "white_border": 0.52,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1601,
+  "h": 1601,
+  "sharpness": 283,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1601,
+  "h": 1601,
+  "sharpness": 212,
+  "white_border": 0.03,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1601,
+  "h": 1601,
+  "sharpness": 578,
+  "white_border": 0.79,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 1601,
+  "h": 1601,
+  "sharpness": 464,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "a",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1601,
+  "h": 1601,
+  "sharpness": 2063,
+  "white_border": 0.79,
+  "blown": 0.0,
+  "text_boxes": 6,
+  "text": "Lever Type Wood Cutting | You can easily split wood, more | laborsaving | All you need to do is lift the blade, | then place the wood on top and | pull the blad",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 1601,
+  "h": 1601,
+  "sharpness": 469,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "a",
+  "dup_group": 4
+ }
+]

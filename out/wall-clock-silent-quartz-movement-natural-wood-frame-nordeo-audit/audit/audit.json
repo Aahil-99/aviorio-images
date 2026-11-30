@@ -1,0 +1,101 @@
+[
+ {
+  "key": "m01",
+  "w": 1600,
+  "h": 1600,
+  "sharpness": 544,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 13,
+  "text": "12 | 11 | 1 | 10 | 2 | 9 | 3 | 8 | h | MADE BY MJK | 7 | 5 | 6",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1024,
+  "h": 1024,
+  "sharpness": 296,
+  "white_border": 0.1,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1600,
+  "h": 1600,
+  "sharpness": 526,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 13,
+  "text": "12 | 1  | 11 | 10 | 3 | 9 | H | 8 | 5 | PLAI | 7 | BO | 6",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1600,
+  "h": 1600,
+  "sharpness": 416,
+  "white_border": 0.15,
+  "blown": 0.0,
+  "text_boxes": 5,
+  "text": "10 | 2 | m | 8 | PMADE BYMJK",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 1580,
+  "h": 1174,
+  "sharpness": 756,
+  "white_border": 0.01,
+  "blown": 0.0,
+  "text_boxes": 16,
+  "text": "12 | 10 | 9 | 3 | 8 | 5 | 6 | 12 | 11 | 10 | 2 | 9 | 3 | 8 | 5 | 6",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1144,
+  "h": 840,
+  "sharpness": 626,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 13,
+  "text": "12 | 11 | L | 10 | 2 | 9 | 3 | 8 | h | 7 | 5 | 6 | HAVEFUN",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 1580,
+  "h": 1068,
+  "sharpness": 595,
+  "white_border": 0.01,
+  "blown": 0.0,
+  "text_boxes": 6,
+  "text": "9 | 8 | ? | PMADEBYMJK | 7 | 6",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 1600,
+  "h": 1600,
+  "sharpness": 544,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 13,
+  "text": "12 | 11 | 1 | 10 | 2 | 9 | 3 | 8 | h | MADE BY MJK | 7 | 5 | 6",
+  "dup_group": 0
+ },
+ {
+  "key": "m09",
+  "w": 1600,
+  "h": 1600,
+  "sharpness": 550,
+  "white_border": 0.16,
+  "blown": 0.0,
+  "text_boxes": 12,
+  "text": "12 | 11 | 1 | 10 | 2 | 9 | 3 | 8 | h | 7 | 5 | 6",
+  "dup_group": 8
+ }
+]
