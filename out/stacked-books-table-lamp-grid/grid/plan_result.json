@@ -1,0 +1,61 @@
+{
+ "product": "stacked-books-table-lamp",
+ "product_id": "gid://shopify/Product/9405207904508",
+ "status": "ACTIVE",
+ "mode": "grid",
+ "variants": [],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702682075388",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-539_6cd0dfdb-0bd0-4c72-ac50-c21bfb209263.webp?v=1785082200",
+   "position": 2,
+   "role": "lit",
+   "action": "keep",
+   "review": true,
+   "call": "keep",
+   "alt": "Stacked books table lamp lit with a warm glow on a wooden bedside table beside reading glasses",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702682108156",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-855_bc81a467-2d6a-4ffb-b06f-08bb7c5ab8ce.webp?v=1785082200",
+   "position": 3,
+   "role": "unlit",
+   "action": "detext",
+   "review": true,
+   "call": "keep",
+   "alt": "Stacked books lamp switched off on a bedside table, showing blue, yellow and red glass-look panels",
+   "text_boxes": [
+    [
+     1400,
+     1680,
+     1715,
+     1780
+    ]
+   ],
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702682140924",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-350_862b0ce1-f0fb-4c0e-8902-e0523a7a2dd5.webp?v=1785082201",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "alt": "Stacked books table lamp of four colourful glass-look books with dark lead lines, on white",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702682173692",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-983_6b2f86c1-7dbd-4e85-b741-ec5557f6c35a.webp?v=1785082200",
+   "position": 4,
+   "role": "angle",
+   "action": "keep",
+   "alt": "Stacked books table lamp seen from the other side, showing the yellow, blue and red book spines",
+   "review_no": 4
+  }
+ ]
+}

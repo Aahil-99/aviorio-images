@@ -94,7 +94,9 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/outdoor-waterproof-solar-spot-light-landscape-lighting-for-courtyard-garden-lawn-240943.jpg?v=1787373584",
    "position": 0,
    "role": "hero",
-   "action": "cut"
+   "action": "cut",
+   "call": "cut copy of 8",
+   "review_no": 7
   },
   {
    "key": "m08",
@@ -104,7 +106,8 @@
    "role": "hero",
    "action": "keep",
    "alt": "Solar spotlight lit warm white with its solar panel above the adjustable head, on a ground stake, on white",
-   "output": "01-hero-m08.jpg"
+   "output": "01-hero-m08.jpg",
+   "review_no": 8
   },
   {
    "key": "m09",
@@ -114,7 +117,8 @@
    "role": "dimensions",
    "action": "keep",
    "alt": "Size drawing for the solar and hardwired spotlights: 2.4 in head, 9.6 in and 7.8 in tall",
-   "output": "04-dimensions-m09.jpg"
+   "output": "04-dimensions-m09.jpg",
+   "review_no": 9
   },
   {
    "key": "m10",
@@ -124,7 +128,8 @@
    "role": "finish",
    "action": "keep",
    "alt": "Hardwired version of the spotlight in grey aluminium on a ground stake, no solar panel, on white",
-   "output": "05-finish-m10.jpg"
+   "output": "05-finish-m10.jpg",
+   "review_no": 10
   }
  ]
 }
