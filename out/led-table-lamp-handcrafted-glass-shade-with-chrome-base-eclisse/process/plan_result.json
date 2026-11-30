@@ -34,12 +34,11 @@
    "key": "m01",
    "media_id": "gid://shopify/MediaImage/39702689480956",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/LPh3Seac7f74ad93e4e1681370e112b5994ccv_f3bc4362-ebaa-4a44-9eb9-582a6a69a9e5.jpg?v=1785082227",
-   "position": 7,
+   "position": 0,
    "role": "in-room",
-   "action": "upscale",
-   "call": "ask: shade looks red, not Amber Glow",
+   "action": "cut",
+   "call": "cut (yours): red, no red variant",
    "alt": "Retro mushroom table lamp with a red-orange gloss shade on a wooden dresser beside dried flowers",
-   "output": "07-in-room-m01.jpg",
    "review_no": 1
   },
   {
@@ -49,7 +48,7 @@
    "position": 2,
    "role": "in-room",
    "action": "upscale",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Blush Rose and Honey Yellow mushroom lamps on a glass bedside table and a white bed",
    "output": "02-in-room-m02.jpg",
    "review_no": 2
@@ -61,7 +60,7 @@
    "position": 4,
    "role": "finish",
    "action": "upscale",
-   "call": "keep Opal White",
+   "call": "keep Opal White (yours)",
    "alt": "Opal White retro mushroom lamp with a chrome base on a wooden dresser",
    "output": "04-finish-m03.jpg",
    "review_no": 3
@@ -73,7 +72,7 @@
    "position": 1,
    "role": "hero",
    "action": "upscale",
-   "call": "keep main, Amber Glow",
+   "call": "keep main, Amber Glow (yours)",
    "alt": "Amber Glow retro mushroom table lamp with a high-gloss shade and chrome base on a wooden dresser",
    "output": "01-hero-m04.jpg",
    "review_no": 4
@@ -85,7 +84,7 @@
    "position": 5,
    "role": "finish",
    "action": "upscale",
-   "call": "keep Honey Yellow",
+   "call": "keep Honey Yellow (yours)",
    "alt": "Honey Yellow retro mushroom lamp with a chrome base on a wooden dresser",
    "output": "05-finish-m05.jpg",
    "review_no": 5
@@ -97,7 +96,7 @@
    "position": 6,
    "role": "finish",
    "action": "upscale",
-   "call": "keep Blush Rose",
+   "call": "keep Blush Rose (yours)",
    "alt": "Blush Rose retro mushroom lamp with a chrome base on a wooden dresser",
    "output": "06-finish-m06.jpg",
    "review_no": 6
@@ -169,7 +168,7 @@
    "position": 3,
    "role": "dimensions",
    "action": "upscale+cream_flat",
-   "call": "keep size chart",
+   "call": "keep size chart (yours)",
    "alt": "Size chart for the retro mushroom lamp: 22 cm wide and 29 cm tall",
    "output": "03-dimensions-m13.jpg",
    "review_no": 13

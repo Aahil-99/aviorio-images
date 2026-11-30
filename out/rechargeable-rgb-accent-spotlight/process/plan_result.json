@@ -37,7 +37,7 @@
    "position": 1,
    "role": "hero",
    "action": "upscale+cream",
-   "call": "keep main, Brushed Gold",
+   "call": "keep main, Brushed Gold (yours)",
    "alt": "Brushed gold wireless accent spotlight with its remote and USB-C cable on a cream backdrop",
    "output": "01-hero-m01.jpg",
    "review_no": 1
@@ -46,12 +46,11 @@
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/46209616085244",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_ec12a9b1-3f7c-459f-b42d-4dea454abfb6.jpg?v=1790559960",
-   "position": 12,
+   "position": 0,
    "role": "angle",
-   "action": "upscale+cream",
-   "call": "ask: shows 2 lights, box has 1",
+   "action": "cut",
+   "call": "cut (yours): 2 lights, no pair variant",
    "alt": "Two brushed gold wireless accent spotlights angled side by side with remotes",
-   "output": "12-angle-m02.jpg",
    "review_no": 2
   },
   {
@@ -71,7 +70,7 @@
    "position": 9,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "keep Satin White",
+   "call": "keep Satin White (yours)",
    "alt": "Satin white wireless accent spotlight with its remote and USB-C cable on a cream backdrop",
    "output": "09-finish-m04.jpg",
    "review_no": 4
@@ -80,12 +79,11 @@
    "key": "m05",
    "media_id": "gid://shopify/MediaImage/46209616183548",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/11_c261b40b-14d9-49f3-9966-d9a39bd39f30.jpg?v=1790559960",
-   "position": 13,
+   "position": 0,
    "role": "angle",
-   "action": "upscale+cream",
-   "call": "ask: shows 2 lights, box has 1",
+   "action": "cut",
+   "call": "cut (yours): 2 lights, no pair variant",
    "alt": "Two satin white wireless accent spotlights angled side by side with remotes",
-   "output": "13-angle-m05.jpg",
    "review_no": 5
   },
   {
@@ -105,7 +103,7 @@
    "position": 10,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "keep Matte Black",
+   "call": "keep Matte Black (yours)",
    "alt": "Matte black wireless accent spotlight with its remote and USB-C cable on a cream backdrop",
    "output": "10-finish-m07.jpg",
    "review_no": 7
@@ -114,12 +112,11 @@
    "key": "m08",
    "media_id": "gid://shopify/MediaImage/46209616281852",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/71sJX_LdEVL._AC_SL1500.jpg?v=1790559960",
-   "position": 14,
+   "position": 0,
    "role": "light colour",
-   "action": "upscale+cream",
-   "call": "ask: shows 2 lights, box has 1",
+   "action": "cut",
+   "call": "cut (yours): 2 lights, no pair variant",
    "alt": "Two matte black accent spotlights with warm, neutral and cool white light colours",
-   "output": "14-light-colour-m08.jpg",
    "review_no": 8
   },
   {
@@ -139,7 +136,7 @@
    "position": 11,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "ask: only RGB photo, says EZVALO",
+   "call": "keep (yours): RGB variant photo",
    "alt": "Color-changing RGB accent spotlight in black with its colour remote and red, green and blue light",
    "output": "11-finish-m10.jpg",
    "review_no": 10
@@ -151,7 +148,7 @@
    "position": 7,
    "role": "feature",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Battery chart for the brushed gold accent spotlight: 5500 mAh, 24 to 150 hours, 3 to 4 hour charge",
    "output": "07-feature-m11.jpg",
    "review_no": 11
@@ -163,7 +160,7 @@
    "position": 6,
    "role": "feature",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Accent spotlights lighting framed portraits, with stepless dimming and three colour temperatures",
    "output": "06-feature-m12.jpg",
    "review_no": 12
@@ -175,7 +172,7 @@
    "position": 2,
    "role": "lit",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Accent spotlights lighting three framed paintings, with the remote buttons for on, dimming and timer",
    "output": "02-lit-m13.jpg",
    "review_no": 13
@@ -187,7 +184,7 @@
    "position": 5,
    "role": "feature",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Beam chart for the accent spotlight at 20, 40 and 60 inches from the wall",
    "output": "05-feature-m14.jpg",
    "review_no": 14
@@ -199,7 +196,7 @@
    "position": 4,
    "role": "dimensions",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Size chart for the brushed gold accent spotlight: 3.66 in base, 2.64 in head",
    "output": "04-dimensions-m15.jpg",
    "review_no": 15
@@ -211,7 +208,7 @@
    "position": 8,
    "role": "feature",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Runtime chart for the accent spotlight: 150 hours low, 75 hours medium, 24 hours high",
    "output": "08-feature-m16.jpg",
    "review_no": 16
@@ -223,7 +220,7 @@
    "position": 3,
    "role": "install",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Brushed gold accent spotlight on its magnetic mount, fixed with tape or a screw",
    "output": "03-install-m17.jpg",
    "review_no": 17

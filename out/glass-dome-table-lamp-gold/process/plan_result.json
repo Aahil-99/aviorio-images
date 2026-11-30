@@ -49,7 +49,7 @@
    "position": 5,
    "role": "finish",
    "action": "upscale",
-   "call": "ask: looks AI-made, Smoky Gray",
+   "call": "keep (yours): looks well made",
    "alt": "Glass dome table lamp with a smoky gray dome and gold stem, lit, on a light shelf",
    "output": "05-finish-m01.jpg",
    "review_no": 1
@@ -61,7 +61,7 @@
    "position": 6,
    "role": "finish",
    "action": "upscale",
-   "call": "ask: looks AI-made, Amber",
+   "call": "keep (yours): looks well made",
    "alt": "Glass dome table lamp with an amber dome and gold stem, lit, on a wooden shelf",
    "output": "06-finish-m02.jpg",
    "review_no": 2
@@ -73,7 +73,7 @@
    "position": 7,
    "role": "finish",
    "action": "upscale",
-   "call": "ask: looks AI-made, Clear",
+   "call": "keep (yours): looks well made",
    "alt": "Glass dome table lamp with a clear dome and gold stem, lit, on a wooden shelf",
    "output": "07-finish-m03.jpg",
    "review_no": 3
@@ -85,7 +85,7 @@
    "position": 2,
    "role": "in-room",
    "action": "upscale",
-   "call": "ask: looks AI-made",
+   "call": "keep (yours): looks well made",
    "alt": "Clear glass dome lamp on a gold side table beside a cream daybed and a plant",
    "output": "02-in-room-m04.jpg",
    "review_no": 4
@@ -97,7 +97,7 @@
    "position": 3,
    "role": "in-room",
    "action": "upscale",
-   "call": "ask: looks AI-made",
+   "call": "keep (yours): looks well made",
    "alt": "Amber and smoky gray glass dome lamps lit on a marble console with books",
    "output": "03-in-room-m05.jpg",
    "review_no": 5
@@ -109,7 +109,7 @@
    "position": 1,
    "role": "hero",
    "action": "upscale",
-   "call": "ask: looks AI-made, main",
+   "call": "keep (yours): looks well made",
    "alt": "Amber glass dome table lamp lit warm on a bedside table next to a leather headboard",
    "output": "01-hero-m06.jpg",
    "review_no": 6
@@ -121,7 +121,7 @@
    "position": 4,
    "role": "lit",
    "action": "upscale",
-   "call": "ask: looks AI-made",
+   "call": "keep (yours): looks well made",
    "alt": "Clear glass dome table lamp glowing warm on a dark side table beside a sofa",
    "output": "04-lit-m07.jpg",
    "review_no": 7
