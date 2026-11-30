@@ -181,7 +181,9 @@ def process(plan_path, src, out):
     for it in plan['images']:
         act = it['action']; f = find(src, it['key'])
         if act == 'cut' or not f: continue
-        t = time.time(); im = load(f); res = im
+        t = time.time(); im = load(f)
+        if it.get('crop'): im = im.crop(tuple(it['crop']))  # one product cut from a group photo, in source pixels, before any upscale
+        res = im
         for step in act.split('+'):
             if step == 'studio': res = studio(res)
             elif step == 'studio_brand': res = studio(res, (242, 236, 226), (214, 199, 178), it.get('lit', False))  # Aviorio cream backdrop

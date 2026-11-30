@@ -6,34 +6,52 @@
  "variants": [],
  "images": [
   {
-   "key": "b-grand",
+   "key": "l1",
    "media_id": "",
-   "url": "https://raw.githubusercontent.com/Aahil-99/aviorio-images/main/tests/lit/b-grand.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/11_2136739e-5599-4876-924e-44cbd8d509c2.jpg?v=1790560714",
+   "crop": [
+    527,
+    121,
+    764,
+    656
+   ],
    "position": 1,
-   "role": "lit cream b-grand",
-   "action": "studio_brand",
-   "alt": "test",
-   "lit": true
+   "role": "lit cream",
+   "action": "upscale+studio_brand",
+   "lit": true,
+   "alt": "test"
   },
   {
-   "key": "c-grand",
+   "key": "l2",
    "media_id": "",
-   "url": "https://raw.githubusercontent.com/Aahil-99/aviorio-images/main/tests/lit/c-grand.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03_3caafef1-9a38-48f9-a2c5-10fb6716bfa3.jpg?v=1790560714",
+   "crop": [
+    135,
+    165,
+    350,
+    640
+   ],
    "position": 2,
-   "role": "lit cream c-grand",
-   "action": "studio_brand",
-   "alt": "test",
-   "lit": true
+   "role": "lit cream",
+   "action": "upscale+studio_brand",
+   "lit": true,
+   "alt": "test"
   },
   {
-   "key": "c-classic",
+   "key": "l3",
    "media_id": "",
-   "url": "https://raw.githubusercontent.com/Aahil-99/aviorio-images/main/tests/lit/c-classic.jpg",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03_3caafef1-9a38-48f9-a2c5-10fb6716bfa3.jpg?v=1790560714",
+   "crop": [
+    390,
+    310,
+    700,
+    730
+   ],
    "position": 3,
-   "role": "lit cream c-classic",
-   "action": "studio_brand",
-   "alt": "test",
-   "lit": true
+   "role": "lit cream",
+   "action": "upscale+studio_brand",
+   "lit": true,
+   "alt": "test"
   }
  ]
 }
