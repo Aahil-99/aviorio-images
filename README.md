@@ -1,6 +1,7 @@
 # aviorio-images
 
 Free image pipeline for Aviorio product photos, used by the aviorio-image-optimizer skill.
+The skill's own text is in `skill/SKILL.md`. `sh skill/sync-check.sh` checks it and the code match the skill's working copy.
 
 - Commit a plan to `plans/<product-handle>.json` and the `images` workflow runs on GitHub's servers.
 - `"mode": "audit"` writes a numbered contact sheet and `audit.json` to `out/<handle>/audit/`.

@@ -1,0 +1,184 @@
+---
+name: aviorio-image-optimizer
+description: Optimizes one Aviorio product's image gallery as the final step of adding a product. Audits every image for free on GitHub, cuts low-quality and fake-looking photos (Aahil confirms every photo in a numbered grid), keeps every good photo, upscales or cleans weak ones, picks a close-up, well-lit real photo as the main photo (or puts a real lit shot on cream when none fits), orders the gallery, writes alt text, shows a before/after, and only after Aahil's yes applies it and sets the product live. Use when Aahil says optimize images, clean up photos, fix the gallery, or finish or launch a product.
+---
+
+# Aviorio image optimizer
+
+Turns one product's gallery into sharp, real-looking photos in the order lamp shoppers decide, at no cost, and changes the store only on Aahil's yes for that product.
+
+## Steps
+```
+- [ ] 1. Pull the product
+- [ ] 2. Audit on GitHub
+- [ ] 3. Grade every image
+- [ ] 4. Write the process plan
+- [ ] 5. Review grid (Aahil sees every photo)
+- [ ] 6. Preview (Aahil approves)
+- [ ] 7. Apply and go live
+- [ ] 8. Report
+```
+
+### 1. Pull the product
+Shopify `graphql_query`: id, handle, title, status, description, variants (id, title, image id), and `media(first: 100)` with `id`, `alt`, `preview.image { url width height }`. Write `plans/<handle>-audit.json`:
+`{"product": "<handle>", "product_id": "gid://...", "status": "DRAFT or ACTIVE", "mode": "audit", "variants": [{"id", "title", "media_id"}], "images": [{"key": "m01", "media_id", "url"}]}` with images in current order. Use the Shopify handle everywhere (plans, `out/`, decisions).
+
+### 2. Audit on GitHub
+Commit the plan to `Aahil-99/aviorio-images` (attach with add_repo, git push). The workflow writes `out/<handle>-audit/audit/` with `contact_sheet.jpg`, `audit.json` and `status.txt`. Wait until a commit "Image results for <your plan commit>" lands (none after about 30 minutes: read the Actions log), then `git pull` and read the files locally (raw links can show an older run for a few minutes).
+- audit.json per image: `w`, `h`, `sharpness`, `white_border`, `blown`, `text_boxes` (a count of text spots), `text`, `dup_group`.
+- `status.txt` says failed: read the Actions job log (usually a dead image link), fix the plan, recommit.
+- Then read `examples/decisions.jsonl` and open a few photos Aahil cut, so your eye matches his.
+
+### 3. Grade every image
+Give each image a role and a grade using **Grading**. Run **Fake-photo check** on every image with a background (anything that isn't plain studio, white or a diagram). Judge at full size by opening its CDN url, never from the contact sheet.
+Good enough: every image has a role, a grade and a call: `keep`, `cut` plus the reason (`cut H2 H6`, `cut copy of 8`, `cut German text`) or `ask` plus codes. Keep calls under 30 characters (the grid cuts longer ones).
+
+### 4. Write the process plan
+Follow **Deciding** and **Alt text**. Copy the audit plan to `plans/<handle>.json`, set `"mode": "process"`, and give every image `position, role, action, alt`. Cut images get `"position": 0`. Each variant gets `"key"`: the image it should point to, chosen by **Variant photo check**. Every image also gets `"call"`, cut ones with their reason, so the grid never shows a bare cut. Positions start at 1 with no gaps. Roles are short words with hyphens (`light-colour`).
+Actions: keep, cut, upscale, detext, studio, studio_brand, cream, cream_flat. `cream` swaps a plain white or grey background for Aviorio cream and keeps the photo itself, its shadow and its light (a BiRefNet mask protects the product). `cream_flat` does the same for a drawing or size chart, with no mask. Neither redraws anything. Join with + and they run left to right. Optional image fields: `"crop": [x0,y0,x1,y1]` cuts one product out of a group photo before any action, in the original's pixels (audit `w`, `h`), and `"lit": true` keeps a lit shade's own glow in `studio_brand` (without it the glow is washed toward the backdrop). Put detext first (`detext+upscale`), since its boxes are in the original's pixels. Any action other than keep or cut makes a new image at `out/<handle>/process/<position>-<role>-<key>.jpg`.
+Commit it and wait for its results commit, as in step 2. Processing is free, so rerun whenever the plan changes. Each image takes 1 to 3 minutes and the log prints `start` and the finished file per image. A run stuck past 20 minutes: `gh api -X POST repos/Aahil-99/aviorio-images/actions/runs/<id>/force-cancel`, then dispatch it again.
+
+### 5. Review grid (checkpoint 1)
+Read `out/<handle>/process/review_grid.jpg`. It shows EVERY photo of the product in store order, numbered, with the call under each (green keep, red cut, amber ask). Never show only the scene photos: Aahil wants to see and decide all of them (Aahil, Nov 30). Grid numbers are `review_no` in `plan_result.json`. Say the count ("All 10 photos, 8 keep, 2 cut"). Then: "Here are all the photos with my call under each. Reply with any you'd change, like cut 2, keep 5." Wait for his reply.
+To show the grid again after a plan change without reprocessing, commit a copy of the plan as `plans/<handle>-grid.json` with `"mode": "grid"`. It writes only `out/<handle>-grid/grid/review_grid.jpg` in under a minute.
+- His reply is final for those photos. "Your calls are fine" decides every keep and cut. "Fine except 3" flips number 3 (if 3 was an ask, ask him which). Any `ask` call still needs his answer, so ask it in one line.
+- A photo he already decided in `examples/decisions.jsonl` (same url) keeps his call. Mark it "(yours, <date>)" in the call.
+- Update the plan and rerun if anything changed.
+- Append one line per newly decided photo to `examples/decisions.jsonl`: `{"date", "product": "<handle>", "key", "url", "aahil": "keep" or "cut", "why"}`. Where he overrode your call, write the rule into the section it belongs to.
+
+### 6. Preview (checkpoint 2)
+Read `preview.jpg` (tall, so read it in parts), `plan_result.json` and the `zoom-` sheets. Check every new image: no cut-off edges, no smeared text, no leftover watermark, main photo centred, upscale not waxy (keep the original if the upscale looks worse). Open every studio shot at 2x around the base and edges: fuzzy means it was stretched, so recrop from the original (see Deciding 5). Fix and rerun any that fail.
+Show Aahil the preview with:
+- one line per change ("6 upscaled 4x from 480 px. 11 cut: German text.")
+- the alt text list
+- the variant table from **Variant photo check** (each option, the photo it opens, and whether it was already right before)
+- essential shots still missing and any variant without a photo of its own finish
+- over about 20 photos, the extras, for him to choose
+- if ACTIVE, that shoppers see it at once. If DRAFT, that it will be published.
+Ask: "Should I apply these to <product> and set it live?"
+
+### 7. Apply and go live (only on his yes for this product)
+Follow **Applying**.
+Good enough: a re-read shows the planned count, order, main photo, alt text and status, and **Variant photo check** passes on the live product. The product is not done until it passes.
+
+### 8. Report
+Tell Aahil images before and after, what changed, which photo each option now opens on, what's still missing, and the product link. Nothing is spent.
+
+## Human checkpoints
+- Step 5: Aahil decides every photo.
+- Step 6: nothing in the store changes until he says yes to that product's preview. His yes covers that product only.
+
+## Hard rules
+- Never ask Aahil for a Shopify token or any key. The pipeline needs none.
+- No cap on photos. Every good photo stays (Aahil).
+- Never cut a good photo because a similar one exists. A duplicate is the same photo resized or recropped. Keep the sharpest copy. The same scene in two light colours is not a duplicate (see S5).
+- No generated scenes, relit photos, painted glow or new angles (Aahil, Nov 29). A real lit photo cut out onto the cream backdrop is fine: its glow is real. If he asks for a lifestyle scene, say generated scenes fail the fake-photo check and look for real photos instead (see More real photos).
+- No promo text, badges or watermarks on the main photo (Google Shopping rejects them).
+- Never point a variant at a photo of another finish. Variants that differ only by size or light mode may all point at the lit cream main photo. If a variant has no photo of its own finish, list it in step 6 and look for one (see More real photos).
+- Never cut an image a variant uses until that variant points at its replacement.
+- Missing essential shots don't block launch unless Aahil says so.
+- Nothing copy-pasted or AI-looking stays in the gallery: a pasted-in hand, person or product makes the product look dropshipped and lowers its perceived value. Real photos only (Aahil, Nov 30). A real hand holding the product is fine.
+- No browser step in this skill. Everything runs in the cloud: GitHub, Shopify and the CJ connector (Aahil, Nov 30).
+
+## Self-improvement
+This skill is never finished. It lives in two places that must always match (Aahil, Nov 30):
+- the working copy, `/mnt/project-files/aviorio-skill-updates/aviorio-image-optimizer/` (SKILL.md, SETUP.md, `scripts/imgtool.py`, `github-repo/`)
+- the GitHub repo `Aahil-99/aviorio-images` (`skill/SKILL.md`, `skill/SETUP.md`, `imgtool.py`, `requirements.txt`, `.github/workflows/images.yml`)
+Every change to the skill text or code is made in both and pushed to GitHub in the same turn, then checked with `cmp` that each pair is identical. Run the sync script `skill/sync-check.sh` in the repo: it prints any file that differs and exits with an error. Never report a skill update as done until it prints "all in sync" and the push has landed.
+- When Aahil corrects a result, write the rule into the step or section it belongs to, marked (Aahil, date).
+- Every grid decision goes to `examples/decisions.jsonl`.
+- After a change, delete any line that no longer changes what the agent does, then send the SKILL.md path to the channel chat so it posts a save card. Aahil saves it himself.
+
+## Routing
+| Step | Section |
+|---|---|
+| 3 | Grading, Fake-photo check |
+| 4 | Deciding, More real photos, Alt text |
+| 4, 6, 7 | Variant photo check |
+| 7 | Applying |
+
+## Variant photo check
+A required check (Aahil, Nov 30). When a shopper picks an option, the gallery jumps to that variant's photo, so every variant must open on a photo of itself. Products with only "Default Title" pass with nothing to do.
+1. Plan (step 4): for each variant, read its option values (colour, finish, version, size, light mode) and give it a `key` whose photo shows that same thing. Black opens on a black photo, Gold on gold, Hardwired on the hardwired version. Size or light-mode variants of one finish may share the lit main photo. Never point a variant at a cut photo, and if he cuts the photo a variant uses, move the variant to the next best photo of the same finish.
+2. Preview (step 6): show one line per variant: option, the grid number and one-line description of its photo, and whether the live product already had it right ("Matte Black: 7, black light on cream. Before: black framed-pictures photo, right finish."). A variant with no photo of its own finish is a gap: say so and look for one (More real photos). Never fill it with another finish.
+3. After applying: re-read `variants(first: 100) { title selectedOptions { name value } media(first: 1) { nodes { id } } }` and match every variant's media id to its planned `key`. Then open each variant's photo and confirm by eye it shows that option. Any mismatch: fix it with detach and append, re-read, and only then report. Say in the report that this check passed.
+
+## Grading
+Roles: hero, lit, unlit, in-setting (a room, porch or garden, for scale), dimensions, specs, detail, angle, feature (sensor, remote, colour modes, solar), light-colour, finish, box, lifestyle.
+- **good**: short side 1,500 px or more, sharp at its size, clean, English or no text.
+- **weak-fixable**: good content but 400 to 1,499 px (upscale helps a slightly soft one too), or a stray watermark at any size. A soft photo of 1,500 px or more can't be fixed: good if still usable, otherwise bad.
+- **bad**: blurry, dark or noisy beyond repair, under about 400 px, foreign-language text, competitor branding, wrong product or variant, specs that contradict the listing, or fails the fake-photo check.
+
+## Fake-photo check
+Supplier scene photos are usually a product render pasted on a stock photo. Polish is not a pass. Compare each one with the cleanest real studio shot and crop the product edges at 2x.
+
+First ask whether the setting fits where the product is used (Aahil, Nov 30). An outdoor solar light belongs in a garden, on a lawn or by a path, and those shots are encouraged. An indoor lamp, like the stained glass book lamp, never belongs in a garden: cut it as H7. A setting that fits is not a reason to cut, so don't call H1 on it unless the light clearly clashes.
+
+Hard, one yes cuts it:
+- H1 Light mismatch: anything lit differently from the scene (daylight plant in a night scene, housing evenly lit in the dark, shadows in different directions).
+- H2 No contact: product or person floats, no bracket or contact shadow, haloed cut-out edges.
+- H3 Not the real product: different colour or finish from the studio shot, missing or extra parts, too small or dark to read. Judge it by the frame's shape and proportions against the real unlit photos. Colour cast from the product's own glow, a dark or grey look from scene lighting, or a top-down angle that makes the frosted column read as a candle are not H3. When only colour or angle makes it look different, call it ask, not cut (Aahil, Nov 29).
+- H4 Painted light: `blown` 0.15 or more, a glow with a hard edge or no source, a light pool that doesn't fall off.
+- H5 AI or editing damage: warped hands or geometry, smeared edges, blocky patches, nonsense text.
+- H6 Overlaid effects: rain, arrows, rings or sparkles on top of the photo.
+- H7 Wrong setting: the scene doesn't fit where the product is used (indoor lamp outdoors, outdoor light on a bedside table).
+
+Soft, two yeses cut it, one means ask:
+- S1 Scale looks off next to doors, people or furniture.
+- S2 Product looks plastic or CGI against a real background.
+- S3 Clearly less detail than the other photos.
+- S4 Stock person who adds nothing about the product.
+- S5 Same scene twice with only the light colour changed, and the product doesn't sell both colours (keep the better one).
+
+Worked examples, Solar Motion Sensor Wall Light, Nov 27 (Aahil's calls). Cut: woman walking under the light (H1 H2), rain over the light (H2 H6), light floating on a wall with charging arrows (H2 H6 S3), tiny dark light with a painted yellow floor glow (H3 H4), orange wall where the housing reads brown (H3 H4), warm close shot with a daylight plant (H1 H4). Kept: garage and grey wall dusk shots, cool-white lit wall with natural fall-off, plain studio shots. I first kept three of these because they looked professional.
+
+Worked examples, Solar Outdoor Lantern, Nov 29 (Aahil's calls). Cut: white-frame lanterns (H3), rain over the lanterns (H6), two lit deck and patio shots whose glow looks AI and pasted in. Kept: a sunset wall shot and a dusk patio shot I first cut as wood-lined (the orange was the glow on black), a top-down deck shot I first cut as real candles (it was the frosted column), and a resort pool shot where grey frames were only the lighting. He cut two lit shots I had kept or cut for the wrong reason because the glow looked AI and pasted in: look hard at how the light falls on the ground and the product edges in every lit scene.
+
+Worked example, Solar Outdoor Lantern, Nov 30 (Aahil's calls). Main photo: three lit lanterns cropped from the two night garden photos and placed on cream. Dusk wall crops failed (frame lost in the dark sky). The first set was fuzzy because it was cropped from the 2x outputs, and redone from the 800 px originals with 4x it was sharp. He picked the one with the strongest glow, and every size variant now points at it.
+
+Worked examples, Nov 30 (Aahil's calls on 4 products). Solar Spotlight: I cut four garden scenes for light mismatch (H1) and he kept three of them. A lit spotlight in a daylight or dusk garden is fine, because that is where it is used. H1 needs a clear clash, like a daylight-bright plant in a night scene. He cut the one that looked pasted in. He called the clean grey studio render "perfect" (I had cut it as a copy of the white one, but the angle differed), so only exact copies are duplicates. Even so he chose garden photo 1 as the main photo, because it shows the product big, in nice light, in a scene that looks real, and the render went second, recoloured to cream. A hardwired variant shown without its solar panel is fine for that variant. Picture Light: he cut both photos of a hand holding the remote, only because the hand looks AI and pasted in. Rice Paper Lamp and Stacked Books Lamp: every photo kept, with photo 1 (the real lit scene) as the main photo on both, not a cream shot.
+
+## Deciding
+1. Keep every good image.
+2. Fix weak-fixable ones: `upscale` (4x under 800 px, 2x up to 1,500 px), `detext`, or both.
+   - `detext` needs `"text_boxes": [[x0,y0,x1,y1]]` measured on the full-size original, each box around the centre of the watermark text. With no boxes it removes every piece of text, product labels included.
+   - A logo with no letters isn't removed. List it for Aahil.
+3. Cut bad images and duplicates.
+4. Cutting can leave a job empty. Still cut, follow the variant rule in Hard rules, and list the gap.
+5. Main photo, in this order of preference (Aahil, Nov 30):
+   - First choice: a real photo that already shows the product well. The lamp fills most of the frame, close up like a hero shot, switched on, in a natural, well-lit scene with a nice background (his example: rice lamp photo 1, the lamp glowing on a wooden dresser). Use it as is. Don't make a cream shot when a photo like this exists.
+   - Second choice: the lamp switched on, on the Aviorio cream backdrop, when no photo passes that test (he chose spotlight garden photo 1 over a studio render he called perfect). Research on Nov 30: top dropship lamp sellers on Google Shopping show the lamp lit on a plain background, so this is the safe fallback.
+   - Use `studio_brand` with `"lit": true` for indoor and outdoor lamps (Aahil approved it on the outdoor lantern). Cream runs (243,235,219) to (218,201,173), warmed on his ask Nov 30. Use plain `studio` (light grey) only if he asks.
+   - No lit studio shot: take the clearest single lit product from a real lit scene photo with `crop` on the original's pixels, then `upscale+studio_brand`. Never crop a processed output from `out/`: it is already enlarged, and the result came out fuzzy (Aahil, Nov 30). Supplier photos are often only 800 px, so the 4x upscale must run on the small crop.
+   - Pick a lamp against a mid-tone background with nothing solid inside its frame. A dark frame against a dark dusk sky lost its edges, and a crop with paving inside the frame kept a slab.
+   - Shopify's Google channel uses each variant's image, so point the size and light-mode variants at this photo. Keep the plain size shots in the gallery.
+   - The warm glow makes the inside of a black frame look bronze. That is the real light, so mention it, don't fix it.
+   - No lit photo at all: unlit `studio_brand`, and list the lit main photo as missing.
+6. Every photo on a plain white or grey background gets `cream` (product shots) or `cream_flat` (drawings, size charts), so the gallery shares the Aviorio cream look (Aahil, Nov 30). Combine with upscale as `upscale+cream`. Only the colour changes: the shadow, the product and the light stay exactly as in the photo, so a good studio shot like the spotlight render keeps everything that made it good. Photos with a coloured or photographic background stay as they are. Say "on a cream backdrop" in the alt text.
+
+7. Essentials for a lamp: hero, lit, unlit, in-setting, dimensions, detail, each finish the variants offer. List any without a good photo. Dimensions come from the supplier, never guessed.
+8. Order: hero, lit in a real setting, in-setting for scale, dimensions, lit vs unlit or light colours, details and finish, angles, features, colour options. Every other good photo follows, similar shots together (Aahil: photos past this order are fine if they are good). Box last.
+
+## More real photos
+When a product has few photos (5 or fewer) or few angles and settings, look for more real photos of the same product (Aahil, Nov 30). Cloud only, never a browser:
+1. CJ connector: `search_products` with the product's name, then `get_product_detail` on each close match. Its `productImageSet`, variant images and the `<img>` links in `description` are the candidates.
+2. View them through GitHub, since CJ's image host is blocked here: write `plans/<handle>-cj-check.json` with `"mode": "grid"`, one image per url with a call naming its source, and commit it. Read `out/<handle>-cj-check/grid/review_grid.jpg`.
+3. Keep only photos of the exact same product (same shapes, colours, lead lines, size) that pass the fake-photo check. Add each as a new plan image with `"media_id": ""`.
+4. Nothing found is fine. Say so in one line.
+
+## Alt text
+One plain sentence per kept photo, 8 to 20 words, under 125 characters, all different.
+- Say what it shows: product name, finish or colour, lit or unlit and the light colour, the setting, the angle or detail.
+- Example: "Solar motion sensor wall light lit cool white on a grey garage wall at dusk".
+- A variant's photo names the variant. A dimensions photo says "Size chart for ... with width, height and depth".
+- Only facts the photo and listing show. No "image of", promo words, prices or keyword lists.
+
+## Applying
+Shopify `graphql_mutation`, in this order:
+1. Add every new image (action other than keep or cut): `productUpdate(product: {id}, media: [{originalSource: "https://raw.githubusercontent.com/Aahil-99/aviorio-images/main/out/<handle>/process/<file>", alt, mediaContentType: IMAGE}])`. Wait until each is READY.
+2. Variants: `productVariantDetachMedia` then `productVariantAppendMedia` so each variant points at the image its `key` names. Re-read each variant's media right away and match it to its `key` before removing anything.
+3. Remove cut images and the originals of new images: `fileUpdate(files: [{id: <media id>, referencesToRemove: [<product id>]}])`. They stay in Shopify Files.
+4. Order: `productReorderMedia` with each photo at plan position minus 1 (0-based, as strings). Wait for its job to finish.
+5. Alt on kept photos: `fileUpdate(files: [{id, alt}])` where it changed.
+6. Re-read media and alt text and confirm. Then run **Variant photo check** step 3 on the live product. Use `mediaUserErrors` on `productReorderMedia` (`userErrors` there is deprecated and refused).
+7. Draft products: read the last aviorio-product-checklist result for this product (don't run it here, and ask Aahil if you can't find one). If it hasn't passed, tell Aahil and stop before going live. If it passed, `productUpdate(product: {id, status: ACTIVE})`, `publishablePublish` to the sales channels his other active products use, and re-read status.
