@@ -1,0 +1,39 @@
+{
+ "product": "lantern-cream-test",
+ "product_id": "gid://shopify/Product/15397204001020",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [],
+ "images": [
+  {
+   "key": "m07",
+   "media_id": "",
+   "url": "https://raw.githubusercontent.com/Aahil-99/aviorio-images/main/out/solar-outdoor-lantern-black/process/01-hero-m07.jpg",
+   "position": 1,
+   "role": "cream Classic",
+   "action": "studio_brand",
+   "alt": "test",
+   "output": "01-cream-classic-m07.jpg"
+  },
+  {
+   "key": "m06",
+   "media_id": "",
+   "url": "https://raw.githubusercontent.com/Aahil-99/aviorio-images/main/out/solar-outdoor-lantern-black/process/09-size-m06.jpg",
+   "position": 2,
+   "role": "cream Petite",
+   "action": "studio_brand",
+   "alt": "test",
+   "output": "02-cream-petite-m06.jpg"
+  },
+  {
+   "key": "m08",
+   "media_id": "",
+   "url": "https://raw.githubusercontent.com/Aahil-99/aviorio-images/main/out/solar-outdoor-lantern-black/process/10-size-m08.jpg",
+   "position": 3,
+   "role": "cream Grand",
+   "action": "studio_brand",
+   "alt": "test",
+   "output": "03-cream-grand-m08.jpg"
+  }
+ ]
+}
