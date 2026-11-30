@@ -1,0 +1,94 @@
+{
+ "product": "towel-warmer-bucket-40l",
+ "product_id": "gid://shopify/Product/15398661685500",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67602281398524",
+   "title": "White",
+   "media_id": "gid://shopify/MediaImage/46223949267196",
+   "key": "m01"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46223949267196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_3.jpg?v=1790627763",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep, main. White, no cream",
+   "alt": "White 40L towel warmer bucket with a wood lid knob beside folded towels on a white backdrop"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46223949299964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_8.jpg?v=1790627763",
+   "position": 0,
+   "role": "lifestyle",
+   "action": "cut",
+   "call": "cut S4 H2 gift collage"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46223949332732",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_7.jpg?v=1790627763",
+   "position": 6,
+   "role": "feature",
+   "action": "upscale",
+   "call": "ask H6 painted heat glow",
+   "alt": "Cutaway of the towel warmer bucket showing its heating core warming the towels inside"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46223949365500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_2.jpg?v=1790627763",
+   "position": 3,
+   "role": "feature",
+   "action": "upscale",
+   "call": "keep controls",
+   "alt": "Digital panel on the white towel warmer with two heat levels, a power button and a timer"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46223949398268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_5.jpg?v=1790627763",
+   "position": 0,
+   "role": "feature",
+   "action": "cut",
+   "call": "cut H6 S4 leaves, model"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46223949431036",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_6.jpg?v=1790627763",
+   "position": 2,
+   "role": "open",
+   "action": "upscale",
+   "call": "keep in use, capacity",
+   "alt": "Towel warmer bucket open with rolled towels inside, next to the robes and blankets it fits"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46223949463804",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_4.jpg?v=1790627763",
+   "position": 5,
+   "role": "detail",
+   "action": "upscale",
+   "call": "keep details",
+   "alt": "Air vents, wood lid handle, stainless steel inner tub and non-slip feet of the towel warmer"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46223949496572",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_1.jpg?v=1790627763",
+   "position": 4,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "keep size chart",
+   "alt": "Size chart for the towel warmer bucket, 26 in tall and 14.5 by 14.5 in"
+  }
+ ]
+}

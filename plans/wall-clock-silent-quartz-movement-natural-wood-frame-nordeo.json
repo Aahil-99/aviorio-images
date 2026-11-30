@@ -1,0 +1,122 @@
+{
+ "product": "wall-clock-silent-quartz-movement-natural-wood-frame-nordeo",
+ "product_id": "gid://shopify/Product/9405207937276",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50652372664572",
+   "title": "25x25cm / Brown",
+   "media_id": "gid://shopify/MediaImage/39702682468604",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652372697340",
+   "title": "25x25cm / Creme",
+   "media_id": "gid://shopify/MediaImage/39702682501372",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652372730108",
+   "title": "30x30cm / Brown",
+   "media_id": "gid://shopify/MediaImage/39702682468604",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652372762876",
+   "title": "30x30cm / Creme",
+   "media_id": "gid://shopify/MediaImage/39702682501372",
+   "key": "m09"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702682239228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr1.jpg?v=1785082202",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main",
+   "alt": "Silent wall clock with a natural wood frame and white numbered dial on a grey wall"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702682271996",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/A_modern_Scandinavian_dining_room_with_light_tones_and_a_wooden_floor__with_a_clock__subject_1__on_t.png?v=1785082202",
+   "position": 0,
+   "role": "in-setting",
+   "action": "cut",
+   "call": "cut generated scene S3"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702682304764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr5.jpg?v=1785082202",
+   "position": 2,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Wood frame wall clock leaning on a white desk beside a potted plant"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702682337532",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr3.jpg?v=1785082202",
+   "position": 5,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep detail",
+   "alt": "Close-up of the wall clock hands and bold numerals on the white dial"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702682370300",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr8.jpg?v=1785082202",
+   "position": 3,
+   "role": "size-option",
+   "action": "keep",
+   "call": "keep both sizes",
+   "alt": "Two wood frame wall clocks in different sizes hung on a grey wall above a desk"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702682403068",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr4.jpg?v=1785082202",
+   "position": 4,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Wood frame wall clock hung on a grey wall next to a pinned photo"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702682435836",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr6.jpg?v=1785082202",
+   "position": 6,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep detail",
+   "alt": "Close-up of the clock wood rim and clear numerals on the lower half of the dial"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702682468604",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr1_567df2bc-0713-4228-ba3e-665c95cfed9e.jpg?v=1785082201",
+   "position": 0,
+   "role": "hero",
+   "action": "cut",
+   "call": "cut copy of 1"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702682501372",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr2.jpg?v=1785082202",
+   "position": 7,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep creme",
+   "alt": "Cream frame silent wall clock with wood hands on a light wall"
+  }
+ ]
+}

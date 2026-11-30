@@ -1,0 +1,128 @@
+{
+ "product": "non-slip-entry-mat-durable-weather-resistant-design-for-indooroutdoor-use-nordicmat",
+ "product_id": "gid://shopify/Product/9399814095100",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50515478937852",
+   "title": "Green / 45 × 75 cm / 18 × 30 in",
+   "media_id": "gid://shopify/MediaImage/39670560620796",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515478970620",
+   "title": "Green / 60 × 90 cm / 24 × 35 in",
+   "media_id": "gid://shopify/MediaImage/39670560620796",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479003388",
+   "title": "Grey / 45 × 75 cm / 18 × 30 in",
+   "media_id": "gid://shopify/MediaImage/39670560719100",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479036156",
+   "title": "Grey / 60 × 90 cm / 24 × 35 in",
+   "media_id": "gid://shopify/MediaImage/39670560719100",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479068924",
+   "title": "Khaki / 45 × 75 cm / 18 × 30 in",
+   "media_id": "gid://shopify/MediaImage/39670560686332",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479101692",
+   "title": "Khaki / 60 × 90 cm / 24 × 35 in",
+   "media_id": "gid://shopify/MediaImage/39670560686332",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479134460",
+   "title": "Blue / 45 × 75 cm / 18 × 30 in",
+   "media_id": "gid://shopify/MediaImage/39670560653564",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479167228",
+   "title": "Blue / 60 × 90 cm / 24 × 35 in",
+   "media_id": "gid://shopify/MediaImage/39670560653564",
+   "key": "m03"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39670560588028",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_1.png?v=1784739230",
+   "position": 1,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep, main",
+   "alt": "Green geometric door mat on a herringbone wood floor inside a white front door"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39670560620796",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_7.png?v=1784739230",
+   "position": 4,
+   "role": "finish",
+   "action": "cream",
+   "call": "keep green",
+   "alt": "Green non-slip door mat with a crossing stripe pattern on a cream backdrop"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39670560653564",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_2.png?v=1784739230",
+   "position": 5,
+   "role": "finish",
+   "action": "cream",
+   "call": "keep blue",
+   "alt": "Blue door mat with a wave line pattern on a cream backdrop"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39670560686332",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_3.png?v=1784739230",
+   "position": 6,
+   "role": "finish",
+   "action": "cream",
+   "call": "keep khaki",
+   "alt": "Khaki door mat with a circle and arch pattern on a cream backdrop"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39670560719100",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_4.png?v=1784739230",
+   "position": 7,
+   "role": "finish",
+   "action": "cream",
+   "call": "keep grey",
+   "alt": "Dark grey door mat with curved stripes on a cream backdrop"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39670560751868",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_5.png?v=1784739230",
+   "position": 2,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep blue in hallway",
+   "alt": "Blue wave pattern door mat in an entryway beside a white front door and a round stool"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39670560784636",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_6.png?v=1784739230",
+   "position": 3,
+   "role": "in-setting",
+   "action": "keep",
+   "call": "keep grey in hallway",
+   "alt": "Grey striped door mat on a wood floor at a white front door"
+  }
+ ]
+}
