@@ -6,27 +6,11 @@
  "variants": [],
  "images": [
   {
-   "key": "m01c",
-   "media_id": "",
-   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-539_6cd0dfdb-0bd0-4c72-ac50-c21bfb209263.webp?v=1785082200",
-   "crop": [
-    150,
-    480,
-    1280,
-    1450
-   ],
-   "position": 1,
-   "role": "hero",
-   "action": "upscale+studio_brand",
-   "lit": true,
-   "alt": "Stacked books table lamp lit warm, glowing through colourful glass-look books, on a cream backdrop"
-  },
-  {
    "key": "m01",
    "media_id": "gid://shopify/MediaImage/39702682075388",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-539_6cd0dfdb-0bd0-4c72-ac50-c21bfb209263.webp?v=1785082200",
-   "position": 3,
-   "role": "lit",
+   "position": 1,
+   "role": "hero",
    "action": "keep",
    "review": true,
    "call": "keep (yours)",
@@ -36,7 +20,7 @@
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/39702682108156",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-855_bc81a467-2d6a-4ffb-b06f-08bb7c5ab8ce.webp?v=1785082200",
-   "position": 4,
+   "position": 3,
    "role": "unlit",
    "action": "detext",
    "review": true,
@@ -56,19 +40,19 @@
    "media_id": "gid://shopify/MediaImage/39702682140924",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-350_862b0ce1-f0fb-4c0e-8902-e0523a7a2dd5.webp?v=1785082201",
    "position": 2,
-   "role": "hero",
-   "action": "keep",
-   "alt": "Stacked books table lamp of four colourful glass-look books with dark lead lines, on white",
+   "role": "studio",
+   "action": "cream",
+   "alt": "Stacked books table lamp of four colourful glass-look books with dark lead lines, on a cream backdrop",
    "call": "keep (yours)"
   },
   {
    "key": "m04",
    "media_id": "gid://shopify/MediaImage/39702682173692",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-983_6b2f86c1-7dbd-4e85-b741-ec5557f6c35a.webp?v=1785082200",
-   "position": 5,
+   "position": 4,
    "role": "angle",
-   "action": "keep",
-   "alt": "Stacked books table lamp seen from the other side, showing the yellow, blue and red book spines",
+   "action": "cream",
+   "alt": "Stacked books table lamp seen from the other side, showing the yellow, blue and red book spines, on a cream backdrop",
    "call": "keep (yours)"
   }
  ]

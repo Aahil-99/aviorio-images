@@ -115,6 +115,27 @@ def studio(im, top=(250, 249, 247), bottom=(232, 229, 225), lit=False):
     bg[y:y + cut.height, x:x + cut.width] = reg * (1 - a[:, :, None]) + px * a[:, :, None]
     return Image.fromarray(np.clip(bg, 0, 255).astype('uint8'))
 
+CREAM = ((243, 235, 219), (218, 201, 173))  # Aviorio cream, top to bottom
+def cream(im, product=True):
+    """Swap a plain white or grey background for Aviorio cream, keeping the photo, its shadows and any drawing.
+    Nothing is regenerated: each background pixel keeps its own shading, only the colour changes (Aahil, Nov 30).
+    product=True protects the product with a BiRefNet mask, product=False recolours a drawing or chart as a whole."""
+    px = np.asarray(im).astype(float); H, W = px.shape[:2]; b = max(4, min(H, W) // 50)
+    ring = np.concatenate([px[:b].reshape(-1, 3), px[-b:].reshape(-1, 3), px[:, :b].reshape(-1, 3), px[:, -b:].reshape(-1, 3)])
+    ref = np.median(ring, 0)  # the old background colour, read from the edges
+    t = np.linspace(0, 1, H)[:, None, None]; target = np.array(CREAM[0]) * (1 - t) + np.array(CREAM[1]) * t
+    lum = px.mean(2, keepdims=True); sat = (px.max(2, keepdims=True) - px.min(2, keepdims=True)) / np.maximum(px.max(2, keepdims=True), 1)
+    w = np.clip((lum - 90) / 80, 0, 1) * np.clip((0.16 - sat) / 0.08, 0, 1)  # light, colourless pixels only: background and its shadows
+    if product:
+        global _rembg
+        from rembg import remove, new_session
+        _rembg = _rembg or new_session('birefnet-general')
+        a = np.asarray(remove(im, session=_rembg, only_mask=True)).astype(float)[:, :, None] / 255.0
+        w = w * (1 - a)
+    shade = np.clip(px / np.maximum(ref, 1), 0, 1.02)  # 1 on clean background, lower in shadows and lines
+    out = px * (1 - w) + shade * target * w
+    return Image.fromarray(np.clip(out, 0, 255).astype('uint8'))
+
 _esr = {}
 def upscale(im):
     """Free AI upscale. Short side under 800 px: 4x. Under 1500 px: 2x. Otherwise unchanged."""
@@ -187,6 +208,8 @@ def process(plan_path, src, out):
         for step in act.split('+'):
             if step == 'studio': res = studio(res)
             elif step == 'studio_brand': res = studio(res, (243, 235, 219), (218, 201, 173), it.get("lit", False))  # Aviorio cream backdrop, warmed slightly on Aahil's ask (Nov 30)
+            elif step == 'cream': res = cream(res)  # white or grey background to cream, photo kept
+            elif step == 'cream_flat': res = cream(res, False)  # same for a drawing or chart, no product mask
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
             elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
