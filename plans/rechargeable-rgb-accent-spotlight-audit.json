@@ -1,0 +1,120 @@
+{
+ "product": "rechargeable-rgb-accent-spotlight",
+ "product_id": "gid://shopify/Product/15397194727676",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594439295228",
+   "title": "Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/46209616052476"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594439393532",
+   "title": "Satin White",
+   "media_id": "gid://shopify/MediaImage/46209616150780"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594439491836",
+   "title": "Matte Black",
+   "media_id": "gid://shopify/MediaImage/46209616249084"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594439590140",
+   "title": "Color-Changing RGB",
+   "media_id": ""
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209616052476",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/33_0a046748-73a1-4213-b107-570c81ae8e68.jpg?v=1790559960"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209616085244",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_ec12a9b1-3f7c-459f-b42d-4dea454abfb6.jpg?v=1790559960"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209616118012",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/71gZDdvsdYL._AC_SL1500.jpg?v=1790559960"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209616150780",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/44_75cfbea3-a46d-49ab-80ae-38db2c3062ce.jpg?v=1790559960"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209616183548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/11_c261b40b-14d9-49f3-9966-d9a39bd39f30.jpg?v=1790559960"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209616216316",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/71KRHkmuZUL._AC_SL1500.jpg?v=1790559960"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209616249084",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/55_18e70958-94e0-4bed-8a22-84953c1d01e3.jpg?v=1790559960"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209616281852",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/71sJX_LdEVL._AC_SL1500.jpg?v=1790559960"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209616314620",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/81E3Hn2-2pL._AC_SL1500.jpg?v=1790559960"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46209616347388",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/81fmRdabg5L._AC_SL1500.jpg?v=1790559960"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/46209616380156",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_f3906793-6c8f-4528-94b5-3d73b888fdaf.jpg?v=1790559960"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/46209616412924",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_fdaa258f-595c-44fc-a71f-53c7fd822b65.jpg?v=1790559960"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/46209616445692",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_5d578e6a-a57b-430e-b123-282bf7f53f74.jpg?v=1790559960"
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/46209616478460",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_e3e74548-70b2-4756-871a-d244611e4b2c.jpg?v=1790559960"
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/46209616511228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_86b8df98-9db5-4b5f-87cb-a2b0b0f28e06.jpg?v=1790559960"
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/46209616543996",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/7_a5e0e490-3db4-4fa6-af32-9b5f1b7109fb.jpg?v=1790559960"
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/46209616576764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_92a317e2-02b7-4473-ab8e-20139b68f809.jpg?v=1790559960"
+  },
+  {
+   "key": "m18",
+   "media_id": "gid://shopify/MediaImage/46209616609532",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/22_e336d5cd-7a9f-4fe9-bf16-3352f55c20a7.jpg?v=1790559960"
+  }
+ ]
+}

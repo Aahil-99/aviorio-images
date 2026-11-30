@@ -1,0 +1,75 @@
+{
+ "product": "glass-dome-table-lamp-gold",
+ "product_id": "gid://shopify/Product/15397203017980",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594474717436",
+   "title": "Smoky Gray / Cool White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714389244"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474750204",
+   "title": "Smoky Gray / Warm White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714389244"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474782972",
+   "title": "Amber / Cool White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714422012"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474815740",
+   "title": "Amber / Warm White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714422012"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474848508",
+   "title": "Clear / Cool White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714454780"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474881276",
+   "title": "Clear / Warm White / 17 in (43 cm)",
+   "media_id": "gid://shopify/MediaImage/46209714454780"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209714389244",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Aurelia_Stained_Glass_Table_Lamp_Smokey_Gray.png?v=1790560644"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209714422012",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Aurelia_Stained_Glass_Table_Lamp_Amber.png?v=1790560644"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209714454780",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Aurelia_Stained_Glass_Table_Lamp_Transparent.png?v=1790560644"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209714487548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/AureliaStainedGlassTableLamp_GoldIronBaseonbedsidetabletransparent.png?v=1790560644"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209714520316",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/AureliaStainedGlassTableLamp_GoldIronBaseonhallwaytable.png?v=1790560645"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209714553084",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/AureliaStainedGlassTableLamp_GoldIronBaseonbedsidetable.png?v=1790560644"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209714585852",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Aurelia_Stained_Glass_Table_Lamp_Gold_Iron_Base_on_table.png?v=1790560645"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "product": "adjustable-wall-reading-light",
+ "product_id": "gid://shopify/Product/15397191713020",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594435625212",
+   "title": "Matte Black",
+   "media_id": "gid://shopify/MediaImage/46209578598652"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594435657980",
+   "title": "Brushed Bronze",
+   "media_id": "gid://shopify/MediaImage/46209578467580"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594435690748",
+   "title": "Satin Nickel",
+   "media_id": "gid://shopify/MediaImage/46209578631420"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594435723516",
+   "title": "Polished Chrome",
+   "media_id": "gid://shopify/MediaImage/46209578664188"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209578205436",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_0cd8f523-b921-4381-9d8b-ef80090515e8.jpg?v=1790559666"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209578238204",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_2.jpg?v=1790559666"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209578270972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_9.jpg?v=1790559666"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209578303740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_1.jpg?v=1790559667"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209578336508",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_3.jpg?v=1790559666"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209578369276",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_1.jpg?v=1790559666"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209578402044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_11.jpg?v=1790559666"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209578434812",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_10.jpg?v=1790559666"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209578467580",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_3.jpg?v=1790559666"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46209578500348",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_1ebca846-1742-41f6-a01c-5463cbc596b9.jpg?v=1790559666"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/46209578533116",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_0c5d0576-0fde-46d9-9e85-1cd60a22d2cd.jpg?v=1790559666"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/46209578565884",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Reading_Wall_Lamp-356255.jpg?v=1790559666"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/46209578598652",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Kopie_van_Kopie_van_Canva_image_71.jpg?v=1790559665"
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/46209578631420",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Untitled_design_43.png?v=1790559666"
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/46209578664188",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Untitled_design_44.png?v=1790559666"
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/46209578696956",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Wall_lights.png?v=1790559666"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "product": "solar-globe-led-wall-light-ip65-waterproof-smart-dusk-to-dawn-sensor",
+ "product_id": "gid://shopify/Product/9408925303036",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "variants": [],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39723226398972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/288d3519-a149-4607-ba92-d8b641c438de.jpg?v=1785282001"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39723226431740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01e66f99-9a40-4056-93b2-dff7ba325d3f.jpg?v=1785282002"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39723226464508",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/040c3ed3-7c1d-4688-bfde-d98ce3dd19da.jpg?v=1785282001"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39723226497276",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/91be291d-485a-476d-a02f-23f4e9184fe8.jpg?v=1785282002"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39723226530044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/a7e0dfe0-0912-46ce-97ed-cf25cdb1a610.jpg?v=1785282001"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39723226562812",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/26c7c81b-6640-4210-9683-c26782a9ceb9.jpg?v=1785282002"
+  }
+ ]
+}
