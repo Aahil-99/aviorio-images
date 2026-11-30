@@ -119,7 +119,8 @@ CREAM = ((243, 235, 219), (218, 201, 173))  # Aviorio cream, top to bottom
 def cream(im, product=True):
     """Swap a plain white or grey background for Aviorio cream, keeping the photo, its shadows and any drawing.
     Nothing is regenerated: each background pixel keeps its own shading, only the colour changes (Aahil, Nov 30).
-    product=True protects the product with a BiRefNet mask, product=False recolours a drawing or chart as a whole."""
+    product=True protects the product with a BiRefNet mask, product='chart' protects the product in a size chart
+    that shows a real photo, product=False recolours a pure line drawing as a whole."""
     px = np.asarray(im).astype(float); H, W = px.shape[:2]; b = max(4, min(H, W) // 50)
     ring = np.concatenate([px[:b].reshape(-1, 3), px[-b:].reshape(-1, 3), px[:, :b].reshape(-1, 3), px[:, -b:].reshape(-1, 3)])
     ref = np.median(ring, 0)  # the old background colour, read from the edges
@@ -130,8 +131,25 @@ def cream(im, product=True):
         global _rembg
         from rembg import remove, new_session
         _rembg = _rembg or new_session('birefnet-general')
-        a = np.asarray(remove(im, session=_rembg, only_mask=True)).astype(float)[:, :, None] / 255.0
-        w = w * (1 - a)
+        a = np.asarray(remove(im, session=_rembg, only_mask=True)).astype(float) / 255.0
+    if product is True:
+        w = w * (1 - a[:, :, None])
+    elif product == 'chart':
+        # A size chart that shows a real product photo: recolour only the background, never the product's own white or light parts
+        # (Aahil, Nov 30: a white globe and a white shade turned cream). Protect the largest object the mask
+        # finds (the product, not the text), and only recolour light areas connected to the image edge.
+        import cv2
+        n, lab, stats, _ = cv2.connectedComponentsWithStats((a > 0.5).astype(np.uint8), connectivity=8)
+        if n > 1:
+            big = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+            prod = cv2.dilate((lab == big).astype(np.uint8), np.ones((7, 7), np.uint8)).astype(float)
+            w = w * (1 - prod[:, :, None])
+        bg = (w[:, :, 0] > 0.5).astype(np.uint8)
+        n, lab = cv2.connectedComponents(bg, connectivity=4)
+        edge = np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))
+        keep = np.isin(lab, edge[edge > 0]).astype(np.uint8)
+        keep = cv2.dilate(keep, np.ones((5, 5), np.uint8)).astype(float)
+        w = w * keep[:, :, None]
     shade = np.clip(px / np.maximum(ref, 1), 0, 1.02)  # 1 on clean background, lower in shadows and lines
     out = px * (1 - w) + shade * target * w
     return Image.fromarray(np.clip(out, 0, 255).astype('uint8'))
@@ -209,7 +227,8 @@ def process(plan_path, src, out):
             if step == 'studio': res = studio(res)
             elif step == 'studio_brand': res = studio(res, (243, 235, 219), (218, 201, 173), it.get("lit", False))  # Aviorio cream backdrop, warmed slightly on Aahil's ask (Nov 30)
             elif step == 'cream': res = cream(res)  # white or grey background to cream, photo kept
-            elif step == 'cream_flat': res = cream(res, False)  # same for a drawing or chart, no product mask
+            elif step == 'cream_flat': res = cream(res, False)  # a pure line drawing, recoloured as a whole
+            elif step == 'cream_chart': res = cream(res, 'chart')  # a size chart with a real product photo: the product's own white stays white
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
             elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
