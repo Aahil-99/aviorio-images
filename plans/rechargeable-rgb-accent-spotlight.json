@@ -37,17 +37,17 @@
    "position": 1,
    "role": "hero",
    "action": "upscale+cream",
-   "call": "keep main, Brushed Gold",
+   "call": "keep main, Brushed Gold (yours)",
    "alt": "Brushed gold wireless accent spotlight with its remote and USB-C cable on a cream backdrop"
   },
   {
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/46209616085244",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_ec12a9b1-3f7c-459f-b42d-4dea454abfb6.jpg?v=1790559960",
-   "position": 12,
+   "position": 0,
    "role": "angle",
-   "action": "upscale+cream",
-   "call": "ask: shows 2 lights, box has 1",
+   "action": "cut",
+   "call": "cut (yours): 2 lights, no pair variant",
    "alt": "Two brushed gold wireless accent spotlights angled side by side with remotes"
   },
   {
@@ -66,17 +66,17 @@
    "position": 9,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "keep Satin White",
+   "call": "keep Satin White (yours)",
    "alt": "Satin white wireless accent spotlight with its remote and USB-C cable on a cream backdrop"
   },
   {
    "key": "m05",
    "media_id": "gid://shopify/MediaImage/46209616183548",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/11_c261b40b-14d9-49f3-9966-d9a39bd39f30.jpg?v=1790559960",
-   "position": 13,
+   "position": 0,
    "role": "angle",
-   "action": "upscale+cream",
-   "call": "ask: shows 2 lights, box has 1",
+   "action": "cut",
+   "call": "cut (yours): 2 lights, no pair variant",
    "alt": "Two satin white wireless accent spotlights angled side by side with remotes"
   },
   {
@@ -95,17 +95,17 @@
    "position": 10,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "keep Matte Black",
+   "call": "keep Matte Black (yours)",
    "alt": "Matte black wireless accent spotlight with its remote and USB-C cable on a cream backdrop"
   },
   {
    "key": "m08",
    "media_id": "gid://shopify/MediaImage/46209616281852",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/71sJX_LdEVL._AC_SL1500.jpg?v=1790559960",
-   "position": 14,
+   "position": 0,
    "role": "light colour",
-   "action": "upscale+cream",
-   "call": "ask: shows 2 lights, box has 1",
+   "action": "cut",
+   "call": "cut (yours): 2 lights, no pair variant",
    "alt": "Two matte black accent spotlights with warm, neutral and cool white light colours"
   },
   {
@@ -124,7 +124,7 @@
    "position": 11,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "ask: only RGB photo, says EZVALO",
+   "call": "keep (yours): RGB variant photo",
    "alt": "Color-changing RGB accent spotlight in black with its colour remote and red, green and blue light"
   },
   {
@@ -134,7 +134,7 @@
    "position": 7,
    "role": "feature",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Battery chart for the brushed gold accent spotlight: 5500 mAh, 24 to 150 hours, 3 to 4 hour charge"
   },
   {
@@ -144,7 +144,7 @@
    "position": 6,
    "role": "feature",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Accent spotlights lighting framed portraits, with stepless dimming and three colour temperatures"
   },
   {
@@ -154,7 +154,7 @@
    "position": 2,
    "role": "lit",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Accent spotlights lighting three framed paintings, with the remote buttons for on, dimming and timer"
   },
   {
@@ -164,7 +164,7 @@
    "position": 5,
    "role": "feature",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Beam chart for the accent spotlight at 20, 40 and 60 inches from the wall"
   },
   {
@@ -174,7 +174,7 @@
    "position": 4,
    "role": "dimensions",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Size chart for the brushed gold accent spotlight: 3.66 in base, 2.64 in head"
   },
   {
@@ -184,7 +184,7 @@
    "position": 8,
    "role": "feature",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Runtime chart for the accent spotlight: 150 hours low, 75 hours medium, 24 hours high"
   },
   {
@@ -194,7 +194,7 @@
    "position": 3,
    "role": "install",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Brushed gold accent spotlight on its magnetic mount, fixed with tape or a screw"
   },
   {

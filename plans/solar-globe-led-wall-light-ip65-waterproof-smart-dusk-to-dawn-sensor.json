@@ -12,7 +12,7 @@
    "position": 3,
    "role": "in-room",
    "action": "upscale",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Two solar globe wall lights glowing warm white beside a front door at dusk"
   },
   {
@@ -22,7 +22,7 @@
    "position": 2,
    "role": "lit",
    "action": "upscale",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Solar globe wall lights glowing on a brick garden wall and a white house at dusk"
   },
   {
@@ -32,7 +32,7 @@
    "position": 4,
    "role": "in-room",
    "action": "upscale",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Solar globe wall lights along a planter wall and a house front at dusk"
   },
   {
@@ -57,7 +57,7 @@
     505,
     750
    ],
-   "call": "keep: product cut from 4",
+   "call": "keep: product cut from 4 (yours)",
    "alt": "Solar globe wall light in black with an opal globe and solar panel roof on a cream backdrop"
   },
   {
@@ -67,7 +67,7 @@
    "position": 1,
    "role": "hero",
    "action": "upscale",
-   "call": "keep main",
+   "call": "keep main (yours)",
    "alt": "Solar globe wall light glowing warm white on a tiled outdoor wall beside a shrub"
   },
   {
@@ -77,7 +77,7 @@
    "position": 6,
    "role": "dimensions",
    "action": "cream_flat",
-   "call": "keep size chart",
+   "call": "keep size chart (yours)",
    "alt": "Size chart for the solar globe wall light: 18 cm long, 11.5 cm wide and 16.5 cm high"
   }
  ]

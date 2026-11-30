@@ -37,7 +37,7 @@
    "position": 3,
    "role": "in-room",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Matte black wall reading light mounted above a bedside table beside a gray headboard"
   },
   {
@@ -47,7 +47,7 @@
    "position": 7,
    "role": "detail",
    "action": "keep",
-   "call": "ask: on a table, not on a wall",
+   "call": "keep (yours): real photo, shows the product",
    "alt": "Bronze wall reading light head and wall plate shown with its black mounting box"
   },
   {
@@ -57,7 +57,7 @@
    "position": 4,
    "role": "in-room",
    "action": "upscale",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Bronze wall reading light on a teal wall above a marble side table"
   },
   {
@@ -67,7 +67,7 @@
    "position": 8,
    "role": "detail",
    "action": "keep",
-   "call": "ask: on a table, not on a wall",
+   "call": "keep (yours): real photo, shows the product",
    "alt": "Wall reading light with its mounting box beside a vase and stacked books"
   },
   {
@@ -77,7 +77,7 @@
    "position": 9,
    "role": "detail",
    "action": "keep",
-   "call": "ask: on a table, not on a wall",
+   "call": "keep (yours): real photo, shows the product",
    "alt": "Close view of the wall reading light head on its plate beside books and dried flowers"
   },
   {
@@ -96,7 +96,7 @@
    "position": 6,
    "role": "angle",
    "action": "upscale+cream",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Matte black wall reading light from the front, head angled down, on a cream backdrop"
   },
   {
@@ -106,7 +106,7 @@
    "position": 2,
    "role": "in-room",
    "action": "keep",
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Bronze wall reading light mounted on a patterned headboard above a blue bed"
   },
   {
@@ -116,7 +116,7 @@
    "position": 12,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "keep Brushed Bronze",
+   "call": "keep Brushed Bronze (yours)",
    "alt": "Brushed bronze wall reading light with its cylinder head angled down on a cream backdrop"
   },
   {
@@ -126,7 +126,7 @@
    "position": 10,
    "role": "detail",
    "action": "keep",
-   "call": "ask: on a table, not on a wall",
+   "call": "keep (yours): real photo, shows the product",
    "alt": "Wall reading light with its mounting box beside a book and dried flowers"
   },
   {
@@ -136,7 +136,7 @@
    "position": 11,
    "role": "detail",
    "action": "keep",
-   "call": "ask: on a table, not on a wall",
+   "call": "keep (yours): real photo, shows the product",
    "alt": "Wall reading light head lit beside a white vase and a book"
   },
   {
@@ -155,7 +155,7 @@
    "position": 1,
    "role": "hero",
    "action": "cream",
-   "call": "keep main, Matte Black",
+   "call": "keep main, Matte Black (yours)",
    "alt": "Matte black wall reading light with an adjustable cylinder head on a cream backdrop"
   },
   {
@@ -165,7 +165,7 @@
    "position": 13,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "keep Satin Nickel",
+   "call": "keep Satin Nickel (yours)",
    "alt": "Satin nickel wall reading light with its cylinder head angled down on a cream backdrop"
   },
   {
@@ -175,7 +175,7 @@
    "position": 14,
    "role": "finish",
    "action": "upscale+cream",
-   "call": "keep Polished Chrome",
+   "call": "keep Polished Chrome (yours)",
    "alt": "Polished chrome wall reading light with its cylinder head angled down on a cream backdrop"
   },
   {
@@ -185,7 +185,7 @@
    "position": 5,
    "role": "dimensions",
    "action": "cream_flat",
-   "call": "keep size chart",
+   "call": "keep size chart (yours)",
    "alt": "Size chart for the wall reading light: 10 cm plate, 11 cm head, 7 x 5.5 cm opening"
   }
  ]
