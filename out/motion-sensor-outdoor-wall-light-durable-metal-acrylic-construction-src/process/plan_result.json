@@ -1,0 +1,58 @@
+{
+ "product": "motion-sensor-outdoor-wall-light-durable-metal-acrylic-construction",
+ "product_id": "gid://shopify/Product/9410332557564",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39735260348668",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_e2237861-5fcd-4d53-ac8f-5691bca9099f.webp?v=1785365126",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39735260381436",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_27bc6725-105a-41ef-9628-ba334b32a30e.webp?v=1785365127",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39735260414204",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_591a9fbe-7088-485e-be05-40bb54ed9685.webp?v=1785365126",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39735260446972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_5cccd76a-e3c4-42ef-8c32-ae28d9368bec.webp?v=1785365126",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39735260479740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/9_1bae90d4-25bc-4824-bdbd-51b9a10b848a.webp?v=1785365126",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  }
+ ]
+}
