@@ -1,0 +1,181 @@
+{
+ "product": "led-alarm-clock-voice-controlled-wood-effect-design-woodwatch",
+ "product_id": "gid://shopify/Product/9405208461564",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "nov30-batch2",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50652378759420",
+   "title": "Black - Block",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652378792188",
+   "title": "Brown - Block",
+   "key": "m11"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652378824956",
+   "title": "White - Block",
+   "key": "m12"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652378857724",
+   "title": "Wood - Block",
+   "key": "m13"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652378890492",
+   "title": "Black - Triangle",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652378923260",
+   "title": "Brown - Triangle",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652378956028",
+   "title": "White - Triangle",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652378988796",
+   "title": "Wood - Triangle",
+   "key": "m07"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702684762364",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_b3a3a6ac-4508-4dbe-a6ae-0c583dd0e4f3.webp?v=1785082210",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep, main",
+   "alt": "Wood-effect LED alarm clocks in brown, black and light wood showing time, date and temperature"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702684795132",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ta7UFpCrpHkPbxH-Photoroom_2_-Photoroom_1.jpg?v=1785082210",
+   "position": 2,
+   "role": "in-setting",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Black block LED alarm clock showing 18:00 and 23 degrees on a wood shelf"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702684827900",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_b7479660-14cd-4973-939b-64aaf6934566.webp?v=1785082210",
+   "position": 3,
+   "role": "in-setting",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Brown triangle LED alarm clock showing time and temperature on a wood table"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702684991740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_73efa907-1439-41e3-9d3c-fc3dd338dd4d.webp?v=1785082210",
+   "position": 4,
+   "role": "dimensions",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "Size chart: block clock 15 x 4 x 7 cm, triangle clock 15 x 9 cm, on a cream backdrop"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/39702685057276",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_f61fe42f-a550-4168-8d1a-293bb69cd2d3.webp?v=1785082210",
+   "position": 5,
+   "role": "dimensions",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "Black block LED alarm clock, 150 mm wide and 70 mm tall, on a cream backdrop"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702684860668",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_5fffef57-8e55-4659-82b6-fafdb1fdc540.webp?v=1785082210",
+   "position": 6,
+   "role": "size-option",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "Black triangle LED alarm clock in a hand, 15 x 9 x 8 cm, on a cream backdrop"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702684893436",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_2b3214ac-50ac-428e-ba5f-c23433479263.webp?v=1785082210",
+   "position": 7,
+   "role": "size-option",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "Brown triangle LED alarm clock in a hand, 15 x 9 x 8 cm, on a cream backdrop"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702684926204",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_674006c3-d74d-4f68-82db-371c66dfad72.webp?v=1785082210",
+   "position": 8,
+   "role": "size-option",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "White triangle LED alarm clock in a hand, 15 x 9 x 8 cm, on a cream backdrop"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702684958972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_cb0f5968-e032-470c-9bb0-c0c5ea2cb3ca.webp?v=1785082210",
+   "position": 9,
+   "role": "size-option",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "Light wood triangle LED alarm clock in a hand, 15 x 9 x 8 cm, on a cream backdrop"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/39702685090044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_9031a861-dc52-43bb-843b-4388c9dc5b90.webp?v=1785082210",
+   "position": 10,
+   "role": "size-option",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "Brown block LED alarm clock showing the date, 15 x 4 x 7 cm, on a cream backdrop"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/39702685122812",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_e628f6cd-b94d-49fc-8ae0-3371b7f14a81.webp?v=1785082210",
+   "position": 11,
+   "role": "size-option",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "White block LED alarm clock in a hand, 15 x 4 x 7 cm, on a cream backdrop"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/39702685155580",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_ac556749-0ece-4c74-926f-ab7eb63aa086.webp?v=1785082210",
+   "position": 12,
+   "role": "size-option",
+   "action": "upscale+cream_chart",
+   "call": "keep",
+   "alt": "Light wood block LED alarm clock in a hand, 15 x 4 x 7 cm, on a cream backdrop"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702685024508",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alarm-Clock-for-Bedrooms-Bedside-Table-Wooden-Desk-Decor-Wake-Up-Table-Clock-With-Temperature-Led.jpg_cc10b578-b912-46c9-a95a-7884b1a75dc6.webp?v=1785082210",
+   "position": 13,
+   "role": "feature",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Black triangle clock display bright in daytime and dimmer at night"
+  }
+ ]
+}
