@@ -26,17 +26,21 @@
    "role": "hero",
    "action": "keep",
    "alt": "Rechargeable picture light in brushed gold on white with its remote, USB-C cable and three light colours",
-   "output": "01-hero-m01.jpg"
+   "call": "keep (yours)",
+   "output": "01-hero-m01.jpg",
+   "review_no": 1
   },
   {
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/46863808102652",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/89c25f95-0aa4-486d-8d20-5ac30702a6cc.jpg?v=1795288178",
-   "position": 9,
+   "position": 7,
    "role": "finish",
    "action": "keep",
    "alt": "Rechargeable picture light in matte black on white, shown over three framed prints with its remote",
-   "output": "09-finish-m02.jpg"
+   "call": "keep (yours)",
+   "output": "07-finish-m02.jpg",
+   "review_no": 2
   },
   {
    "key": "m03",
@@ -46,10 +50,10 @@
    "role": "in-room",
    "action": "keep",
    "review": true,
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Brushed gold picture light lighting a large colourful wave painting on a living room wall",
    "output": "03-in-room-m03.jpg",
-   "review_no": 1
+   "review_no": 3
   },
   {
    "key": "m04",
@@ -59,7 +63,9 @@
    "role": "dimensions",
    "action": "keep",
    "alt": "Size chart for the picture light: 16 in bar, 5.9 in arm and 5.5 in wall plate, with install steps",
-   "output": "04-dimensions-m04.jpg"
+   "call": "keep (yours)",
+   "output": "04-dimensions-m04.jpg",
+   "review_no": 4
   },
   {
    "key": "m05",
@@ -69,23 +75,22 @@
    "role": "feature",
    "action": "keep",
    "review": true,
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Picture light bar charging by USB on a sideboard below its magnetic wall mount and four framed prints",
    "output": "06-feature-m05.jpg",
-   "review_no": 2
+   "review_no": 5
   },
   {
    "key": "m06",
    "media_id": "gid://shopify/MediaImage/46209607467260",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_1ce0bb44-aeed-41bf-a6c6-86e4d33cc50b.jpg?v=1790559889",
-   "position": 7,
+   "position": 0,
    "role": "feature",
-   "action": "keep",
+   "action": "cut",
    "review": true,
-   "call": "ask S2",
+   "call": "cut AI hand (yours)",
    "alt": "Hand holding the remote for two gold picture lights over framed prints on a staircase wall",
-   "output": "07-feature-m06.jpg",
-   "review_no": 3
+   "review_no": 6
   },
   {
    "key": "m07",
@@ -95,10 +100,10 @@
    "role": "lit",
    "action": "keep",
    "review": true,
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Gold picture light lighting a flower painting in a living room, with 2700K, 4500K and 6500K light colours",
    "output": "02-lit-m07.jpg",
-   "review_no": 4
+   "review_no": 7
   },
   {
    "key": "m08",
@@ -108,33 +113,34 @@
    "role": "in-room",
    "action": "keep",
    "review": true,
-   "call": "keep",
+   "call": "keep (yours)",
    "alt": "Gold picture lights over framed art on a fireplace mantel and a dining wall, with three picture sizes",
    "output": "05-in-room-m08.jpg",
-   "review_no": 5
+   "review_no": 8
   },
   {
    "key": "m09",
    "media_id": "gid://shopify/MediaImage/46209607565564",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_66d8455f-d490-4b01-b71e-10f01efbf059.jpg?v=1790559889",
-   "position": 8,
+   "position": 0,
    "role": "feature",
-   "action": "keep",
+   "action": "cut",
    "review": true,
-   "call": "ask S2 S5",
+   "call": "cut AI hand (yours)",
    "alt": "Remote for two gold picture lights over a gallery of prints in a dining room decorated for Christmas",
-   "output": "08-feature-m09.jpg",
-   "review_no": 6
+   "review_no": 9
   },
   {
    "key": "m10",
    "media_id": "gid://shopify/MediaImage/46209607303420",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/61TOCY_MKDL._AC_SL1500.jpg?v=1790559889",
-   "position": 10,
+   "position": 8,
    "role": "finish",
    "action": "keep",
    "alt": "Matte black picture light on white with its remote, USB-C cable and three light colours",
-   "output": "10-finish-m10.jpg"
+   "call": "keep (yours)",
+   "output": "08-finish-m10.jpg",
+   "review_no": 10
   }
  ]
 }
