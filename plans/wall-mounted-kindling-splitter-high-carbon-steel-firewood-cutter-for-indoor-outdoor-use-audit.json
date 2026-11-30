@@ -1,0 +1,50 @@
+{
+ "product": "wall-mounted-kindling-splitter-high-carbon-steel-firewood-cutter-for-indoor-outdoor-use",
+ "product_id": "gid://shopify/Product/9408924385532",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50733823492348",
+   "title": "Default",
+   "media_id": "gid://shopify/MediaImage/39723211129084"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39723210932476",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_0.webp?v=1785281959"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39723210965244",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_1.webp?v=1785281959"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39723210998012",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_2.webp?v=1785281960"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39723211030780",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_3.webp?v=1785281959"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39723211063548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_4.webp?v=1785281959"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39723211096316",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_5.webp?v=1785281959"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39723211129084",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_6.webp?v=1785281959"
+  }
+ ]
+}

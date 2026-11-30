@@ -1,0 +1,75 @@
+{
+ "product": "wall-clock-silent-quartz-movement-natural-wood-frame-nordeo",
+ "product_id": "gid://shopify/Product/9405207937276",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50652372664572",
+   "title": "25x25cm / Brown",
+   "media_id": "gid://shopify/MediaImage/39702682468604"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652372697340",
+   "title": "25x25cm / Creme",
+   "media_id": "gid://shopify/MediaImage/39702682501372"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652372730108",
+   "title": "30x30cm / Brown",
+   "media_id": "gid://shopify/MediaImage/39702682468604"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652372762876",
+   "title": "30x30cm / Creme",
+   "media_id": "gid://shopify/MediaImage/39702682501372"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702682239228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr1.jpg?v=1785082202"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702682271996",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/A_modern_Scandinavian_dining_room_with_light_tones_and_a_wooden_floor__with_a_clock__subject_1__on_t.png?v=1785082202"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702682304764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr5.jpg?v=1785082202"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702682337532",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr3.jpg?v=1785082202"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702682370300",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr8.jpg?v=1785082202"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702682403068",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr4.jpg?v=1785082202"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702682435836",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr6.jpg?v=1785082202"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702682468604",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr1_567df2bc-0713-4228-ba3e-665c95cfed9e.jpg?v=1785082201"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702682501372",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr2.jpg?v=1785082202"
+  }
+ ]
+}

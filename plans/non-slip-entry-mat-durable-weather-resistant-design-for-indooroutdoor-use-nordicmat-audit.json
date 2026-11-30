@@ -1,0 +1,85 @@
+{
+ "product": "non-slip-entry-mat-durable-weather-resistant-design-for-indooroutdoor-use-nordicmat",
+ "product_id": "gid://shopify/Product/9399814095100",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50515478937852",
+   "title": "Green / 45 × 75 cm / 18 × 30 in",
+   "media_id": "gid://shopify/MediaImage/39670560620796"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515478970620",
+   "title": "Green / 60 × 90 cm / 24 × 35 in",
+   "media_id": "gid://shopify/MediaImage/39670560620796"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479003388",
+   "title": "Grey / 45 × 75 cm / 18 × 30 in",
+   "media_id": "gid://shopify/MediaImage/39670560719100"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479036156",
+   "title": "Grey / 60 × 90 cm / 24 × 35 in",
+   "media_id": "gid://shopify/MediaImage/39670560719100"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479068924",
+   "title": "Khaki / 45 × 75 cm / 18 × 30 in",
+   "media_id": "gid://shopify/MediaImage/39670560686332"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479101692",
+   "title": "Khaki / 60 × 90 cm / 24 × 35 in",
+   "media_id": "gid://shopify/MediaImage/39670560686332"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479134460",
+   "title": "Blue / 45 × 75 cm / 18 × 30 in",
+   "media_id": "gid://shopify/MediaImage/39670560653564"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50515479167228",
+   "title": "Blue / 60 × 90 cm / 24 × 35 in",
+   "media_id": "gid://shopify/MediaImage/39670560653564"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39670560588028",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_1.png?v=1784739230"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39670560620796",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_7.png?v=1784739230"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39670560653564",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_2.png?v=1784739230"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39670560686332",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_3.png?v=1784739230"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39670560719100",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_4.png?v=1784739230"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39670560751868",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_5.png?v=1784739230"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39670560784636",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/DurableNon-SlipDoorMatModernDirt-ResistantEntryMat_6.png?v=1784739230"
+  }
+ ]
+}

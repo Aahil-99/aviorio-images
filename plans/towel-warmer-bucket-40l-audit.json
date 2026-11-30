@@ -1,0 +1,55 @@
+{
+ "product": "towel-warmer-bucket-40l",
+ "product_id": "gid://shopify/Product/15398661685500",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67602281398524",
+   "title": "White",
+   "media_id": "gid://shopify/MediaImage/46223949267196"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46223949267196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_3.jpg?v=1790627763"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46223949299964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_8.jpg?v=1790627763"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46223949332732",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_7.jpg?v=1790627763"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46223949365500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_2.jpg?v=1790627763"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46223949398268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_5.jpg?v=1790627763"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46223949431036",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_6.jpg?v=1790627763"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46223949463804",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_4.jpg?v=1790627763"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46223949496572",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Eletriclife40LTowelWarmerLuxuryHotTowelBucketwith2HeatingTemperatures_1.jpg?v=1790627763"
+  }
+ ]
+}
