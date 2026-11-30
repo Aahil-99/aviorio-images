@@ -1,0 +1,68 @@
+[
+ {
+  "key": "m01",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 786,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 1316,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 1129,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 388,
+  "white_border": 0.51,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "\u5fc3",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 286,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 1440,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 4,
+  "text": "11.5cm/4.53inch | 18cm/7.09inch | 16.5cm/6.5inch | 13cm/5.12inch",
+  "dup_group": 5
+ }
+]

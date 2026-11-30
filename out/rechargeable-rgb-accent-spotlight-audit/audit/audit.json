@@ -1,0 +1,200 @@
+[
+ {
+  "key": "m01",
+  "w": 1167,
+  "h": 1500,
+  "sharpness": 1337,
+  "white_border": 0.58,
+  "blown": 0.0,
+  "text_boxes": 4,
+  "text": "NO | * | Color | OFF",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1188,
+  "h": 1500,
+  "sharpness": 1028,
+  "white_border": 0.69,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "Colo",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1144,
+  "h": 1500,
+  "sharpness": 1109,
+  "white_border": 0.74,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "Color | OFF",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1163,
+  "h": 1500,
+  "sharpness": 1408,
+  "white_border": 0.62,
+  "blown": 0.0,
+  "text_boxes": 5,
+  "text": "ON | * | Color | \u5d07 | OFFOON",
+  "dup_group": 0
+ },
+ {
+  "key": "m05",
+  "w": 1183,
+  "h": 1500,
+  "sharpness": 1054,
+  "white_border": 0.72,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "OFF ON | OFFOON",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1150,
+  "h": 1500,
+  "sharpness": 1002,
+  "white_border": 0.78,
+  "blown": 0.0,
+  "text_boxes": 4,
+  "text": "OFFOON | * | Color | OFF",
+  "dup_group": 2
+ },
+ {
+  "key": "m07",
+  "w": 1170,
+  "h": 1500,
+  "sharpness": 1516,
+  "white_border": 0.51,
+  "blown": 0.0,
+  "text_boxes": 3,
+  "text": "NO | * | Color",
+  "dup_group": 0
+ },
+ {
+  "key": "m08",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1019,
+  "white_border": 0.7,
+  "blown": 0.0,
+  "text_boxes": 4,
+  "text": "ON | * | Color | 120mi",
+  "dup_group": 7
+ },
+ {
+  "key": "m09",
+  "w": 1149,
+  "h": 1500,
+  "sharpness": 1592,
+  "white_border": 0.74,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "* | Color",
+  "dup_group": 2
+ },
+ {
+  "key": "m10",
+  "w": 1182,
+  "h": 1500,
+  "sharpness": 1451,
+  "white_border": 0.63,
+  "blown": 0.02,
+  "text_boxes": 1,
+  "text": "EZVALO",
+  "dup_group": 7
+ },
+ {
+  "key": "m11",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1387,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 14,
+  "text": "Rechargeable Battery | Wireless, Long-lasting, Large battery capacity | 5506 | mAh | NO | 24-150H | 5500mAh | 3-4H | Dependson | RechargeableLarge | USB-C | you",
+  "dup_group": 10
+ },
+ {
+  "key": "m12",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1809,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 10,
+  "text": "Stepless Dimmable | 20% | 40% | 60% | 80% | 100% | 3 Color Temperatures | 3000K | 4200K | 5200K",
+  "dup_group": 11
+ },
+ {
+  "key": "m13",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1542,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 16,
+  "text": "ON | Color | Light ON | \u603b | ON\u00b7 | Dimming Switch | Color | 3 Color Adjustment | OFF | Light OFF | 15min | 30min | Timer Function | Cancel | 60min | 120min",
+  "dup_group": 12
+ },
+ {
+  "key": "m14",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1261,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 15,
+  "text": "Measurement Unit: | inch | 20 | 20- | 60 | Measurement Unit: | inch | 40 | 30 | -100 | Measurement Unit: | inch | 60 | 40 | 120",
+  "dup_group": 13
+ },
+ {
+  "key": "m15",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1443,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 20,
+  "text": "Dimension | High Color Rendering | Noglare,Noflicker | 2.64in | Aluminum | Housing | Hardshell withgood heatdissipation | performance | Button | 1.6in | Single ",
+  "dup_group": 14
+ },
+ {
+  "key": "m16",
+  "w": 1199,
+  "h": 1500,
+  "sharpness": 1698,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 15,
+  "text": "Runtime varies by brightness | 150 Hours | Low Light Modes | 10%20% | 100% | 75 | Hours | Medium Light Modes | 60% | 10% | 100% | 24Hours | High Light Modes | 1",
+  "dup_group": 15
+ },
+ {
+  "key": "m17",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1045,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 6,
+  "text": "Install in Few Minutes | Strong Magnetic | 350\u00b0 | 90\u00b0 | Mount with Tape | Mount with Screw",
+  "dup_group": 16
+ },
+ {
+  "key": "m18",
+  "w": 1200,
+  "h": 1500,
+  "sharpness": 1372,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 13,
+  "text": "Rechargeable Battery | Wireless, Long-lasting, Large battery capacity | 550 | nAh | 24-150H | 5500mAh | 3-4H | Dependson | Rechargeable Large | USB-Cfast | your",
+  "dup_group": 17
+ }
+]

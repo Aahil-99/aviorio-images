@@ -1,0 +1,178 @@
+[
+ {
+  "key": "m01",
+  "w": 1800,
+  "h": 1800,
+  "sharpness": 489,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "n",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 177,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1170,
+  "h": 1170,
+  "sharpness": 847,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 296,
+  "white_border": 0.01,
+  "blown": 0.0,
+  "text_boxes": 4,
+  "text": "Better | CLOTHING | Lifeisgettingbetterandbetter | HS-25",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 227,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 3,
+  "text": "Les Miscrables | sei | inde",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1170,
+  "h": 1170,
+  "sharpness": 245,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "T",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 936,
+  "h": 936,
+  "sharpness": 124,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 1080,
+  "h": 1080,
+  "sharpness": 1687,
+  "white_border": 0.01,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "1",
+  "dup_group": 7
+ },
+ {
+  "key": "m09",
+  "w": 1170,
+  "h": 1170,
+  "sharpness": 91,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m10",
+  "w": 1800,
+  "h": 1800,
+  "sharpness": 266,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 6,
+  "text": "Les Miserables | CLOTHING | Lifeisgettingbetterandbter | sei | sigrande | HS-25",
+  "dup_group": 9
+ },
+ {
+  "key": "m11",
+  "w": 1800,
+  "h": 1800,
+  "sharpness": 278,
+  "white_border": 0.02,
+  "blown": 0.0,
+  "text_boxes": 4,
+  "text": "Better | CLOTHING | Lifeisgettingbetterandettr | HS-25",
+  "dup_group": 10
+ },
+ {
+  "key": "m12",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 128,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 11
+ },
+ {
+  "key": "m13",
+  "w": 1800,
+  "h": 1800,
+  "sharpness": 112,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 11
+ },
+ {
+  "key": "m14",
+  "w": 800,
+  "h": 800,
+  "sharpness": 90,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m15",
+  "w": 800,
+  "h": 800,
+  "sharpness": 427,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m16",
+  "w": 850,
+  "h": 850,
+  "sharpness": 2086,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 20,
+  "text": "SIZE CHART | 10cm | 11cm | (Wall PlateDiameter) | (LampHead Length) | 0.6cm | (Wall Plate Thickness) | 2.9cm | 7\u00d75.5cm | (Lamp Head Diameter) | (Mounting HoleSi",
+  "dup_group": 15
+ }
+]

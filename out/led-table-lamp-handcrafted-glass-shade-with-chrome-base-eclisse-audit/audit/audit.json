@@ -1,0 +1,145 @@
+[
+ {
+  "key": "m01",
+  "w": 800,
+  "h": 800,
+  "sharpness": 537,
+  "white_border": 0.06,
+  "blown": 0.05,
+  "text_boxes": 1,
+  "text": "\u4e8c",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 800,
+  "h": 800,
+  "sharpness": 790,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "CAFE DEFLORE",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 800,
+  "h": 800,
+  "sharpness": 421,
+  "white_border": 0.08,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 800,
+  "h": 800,
+  "sharpness": 259,
+  "white_border": 0.13,
+  "blown": 0.06,
+  "text_boxes": 1,
+  "text": "8",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 800,
+  "h": 800,
+  "sharpness": 480,
+  "white_border": 0.17,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 800,
+  "h": 800,
+  "sharpness": 381,
+  "white_border": 0.14,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "2",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 800,
+  "h": 800,
+  "sharpness": 285,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "22cm | 29cm",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 800,
+  "h": 800,
+  "sharpness": 381,
+  "white_border": 0.14,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "2",
+  "dup_group": 5
+ },
+ {
+  "key": "m09",
+  "w": 800,
+  "h": 800,
+  "sharpness": 276,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "22cm | 29cm",
+  "dup_group": 6
+ },
+ {
+  "key": "m10",
+  "w": 800,
+  "h": 800,
+  "sharpness": 480,
+  "white_border": 0.17,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m11",
+  "w": 800,
+  "h": 800,
+  "sharpness": 259,
+  "white_border": 0.13,
+  "blown": 0.06,
+  "text_boxes": 1,
+  "text": "8",
+  "dup_group": 3
+ },
+ {
+  "key": "m12",
+  "w": 800,
+  "h": 800,
+  "sharpness": 421,
+  "white_border": 0.08,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m13",
+  "w": 800,
+  "h": 800,
+  "sharpness": 292,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "22cm | 29cm",
+  "dup_group": 6
+ }
+]
