@@ -239,7 +239,7 @@ def process(plan_path, src, out):
         act = it['action']; f = find(src, it['key'])
         if act == 'cut' or not f: continue
         print('start', it['key'], act, flush=True); t = time.time(); im = load(f)
-        if it.get('crop'): im = im.crop(tuple(it['crop']))  # one product cut from a group photo, in source pixels, before any upscale
+        if it.get('crop'): im = im.crop(tuple(it['crop']))  # a square crop, or one product cut from a group photo, in source pixels, before any upscale
         res = im
         for step in act.split('+'):
             if step == 'studio': res = studio(res)
@@ -269,7 +269,8 @@ def process(plan_path, src, out):
 def review_grid(plan, src, out):
     # numbered grid of EVERY photo in store order, with the skill's call under each, so Aahil sees
     # them all and can answer in one line, e.g. "cut 2, keep 5" (Aahil, Nov 30: show me all the images)
-    items = [it for it in plan['images'] if not it.get('crop')]
+    whole = {it['url'] for it in plan['images'] if not it.get('crop')}
+    items = [it for it in plan['images'] if not (it.get('crop') and it['url'] in whole)]  # skip only cut-outs of a photo already in the grid; square crops stay
     if not items: return
     T, cols = 380, 4; F = font(30); f2 = font(20)
     rows = (len(items) + cols - 1) // cols
