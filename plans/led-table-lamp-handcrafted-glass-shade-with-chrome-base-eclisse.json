@@ -1,0 +1,158 @@
+{
+ "product": "led-table-lamp-handcrafted-glass-shade-with-chrome-base-eclisse",
+ "product_id": "gid://shopify/Product/9405209444604",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50652397764860",
+   "title": "Amber Glow",
+   "media_id": "gid://shopify/MediaImage/39702689808636",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652397797628",
+   "title": "Opal White",
+   "media_id": "gid://shopify/MediaImage/39702689546492",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652397830396",
+   "title": "Honey Yellow",
+   "media_id": "gid://shopify/MediaImage/39702689775868",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652397863164",
+   "title": "Blush Rose",
+   "media_id": "gid://shopify/MediaImage/39702689644796",
+   "key": "m06"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702689480956",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/LPh3Seac7f74ad93e4e1681370e112b5994ccv_f3bc4362-ebaa-4a44-9eb9-582a6a69a9e5.jpg?v=1785082227",
+   "position": 7,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "ask: shade looks red, not Amber Glow",
+   "alt": "Retro mushroom table lamp with a red-orange gloss shade on a wooden dresser beside dried flowers"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702689513724",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/esgJSf120d6e5d89a4b82b0deb6ecd9b1cc2fe_9e45cc6a-cb92-4433-85dd-f0532a59e589.png?v=1785082227",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Blush Rose and Honey Yellow mushroom lamps on a glass bedside table and a white bed"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702689546492",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/i1MJS1b044305c54342b68c5fdac34e60a3028_9808cfeb-8ac1-43f5-8637-ba75c5223825.jpg?v=1785082227",
+   "position": 4,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep Opal White",
+   "alt": "Opal White retro mushroom lamp with a chrome base on a wooden dresser"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702689579260",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/o4MmS18af3ed29792495abd0af2bedbc5d6f9o_425c94d2-0388-40e5-a220-cfe6b9ecd0c9.jpg?v=1785082227",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep main, Amber Glow",
+   "alt": "Amber Glow retro mushroom table lamp with a high-gloss shade and chrome base on a wooden dresser"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702689612028",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1DYtScdf3131dada14bd380083305bcccc38ci_b11c57c1-f2fd-4f1e-900b-eea2f5d5d981.jpg?v=1785082227",
+   "position": 5,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep Honey Yellow",
+   "alt": "Honey Yellow retro mushroom lamp with a chrome base on a wooden dresser"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702689644796",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/X6AQS92225f015df141c58bc84d9682f116a7D_a190e39e-ab5d-4419-a69a-caf281eda4a3.jpg?v=1785082227",
+   "position": 6,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep Blush Rose",
+   "alt": "Blush Rose retro mushroom lamp with a chrome base on a wooden dresser"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702689677564",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/pEI0S42d5f16ab6fc4e0a90582a789b41b3d2H_6cb6a52d-3844-4de1-9da2-6b8701912e7b.jpg?v=1785082227",
+   "position": 0,
+   "role": "dimensions",
+   "action": "cut",
+   "call": "cut: same size chart as 13, in pink"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702689710332",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/qPv2S92225f015df141c58bc84d9682f116a7D_30679743-6c86-432f-9b70-d4123a1c2962.jpg?v=1785082227",
+   "position": 0,
+   "role": "finish",
+   "action": "cut",
+   "call": "cut: exact copy of 6"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702689743100",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/uInDSfd067dd7fd5646ceb77e1cd13c7b5eb1m_d0987810-af51-49f7-a80b-91b29ce3af58.jpg?v=1785082227",
+   "position": 0,
+   "role": "dimensions",
+   "action": "cut",
+   "call": "cut: same size chart as 13, in yellow"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/39702689775868",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3vJ4Scdf3131dada14bd380083305bcccc38ci_7d811d46-b4f4-4ef7-ba47-5afb7f6081a8.jpg?v=1785082227",
+   "position": 0,
+   "role": "finish",
+   "action": "cut",
+   "call": "cut: exact copy of 5"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/39702689808636",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/53qlS18af3ed29792495abd0af2bedbc5d6f9o_23c557ff-f453-45b9-bb68-f6fff5d23a6d.jpg?v=1785082227",
+   "position": 0,
+   "role": "hero",
+   "action": "cut",
+   "call": "cut: exact copy of 4"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/39702689841404",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/FejtS1b044305c54342b68c5fdac34e60a3028_2fd6e2d6-e6c4-428c-a843-ee00a772acbb.jpg?v=1785082227",
+   "position": 0,
+   "role": "finish",
+   "action": "cut",
+   "call": "cut: exact copy of 3"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/39702689874172",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/LWUTSfd8bf337c1f94dab9f7b87846edc8919y_87af6ce0-5f0c-4ab1-a44d-1c450ea7d95f.jpg?v=1785082227",
+   "position": 3,
+   "role": "dimensions",
+   "action": "upscale+cream_flat",
+   "call": "keep size chart",
+   "alt": "Size chart for the retro mushroom lamp: 22 cm wide and 29 cm tall"
+  }
+ ]
+}

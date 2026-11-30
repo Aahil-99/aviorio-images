@@ -1,0 +1,84 @@
+{
+ "product": "solar-globe-led-wall-light-ip65-waterproof-smart-dusk-to-dawn-sensor",
+ "product_id": "gid://shopify/Product/9408925303036",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39723226398972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/288d3519-a149-4607-ba92-d8b641c438de.jpg?v=1785282001",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Two solar globe wall lights glowing warm white beside a front door at dusk"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39723226431740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01e66f99-9a40-4056-93b2-dff7ba325d3f.jpg?v=1785282002",
+   "position": 2,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Solar globe wall lights glowing on a brick garden wall and a white house at dusk"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39723226464508",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/040c3ed3-7c1d-4688-bfde-d98ce3dd19da.jpg?v=1785282001",
+   "position": 4,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Solar globe wall lights along a planter wall and a house front at dusk"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39723226497276",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/91be291d-485a-476d-a02f-23f4e9184fe8.jpg?v=1785282002",
+   "position": 0,
+   "role": "light colour",
+   "action": "cut",
+   "call": "cut collage: 3 light colours, you sell warm only"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39723226497276",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/91be291d-485a-476d-a02f-23f4e9184fe8.jpg?v=1785282002",
+   "position": 5,
+   "role": "studio",
+   "action": "cream+upscale",
+   "crop": [
+    0,
+    245,
+    505,
+    750
+   ],
+   "call": "keep: product cut from 4",
+   "alt": "Solar globe wall light in black with an opal globe and solar panel roof on a cream backdrop"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39723226530044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/a7e0dfe0-0912-46ce-97ed-cf25cdb1a610.jpg?v=1785282001",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep main",
+   "alt": "Solar globe wall light glowing warm white on a tiled outdoor wall beside a shrub"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39723226562812",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/26c7c81b-6640-4210-9683-c26782a9ceb9.jpg?v=1785282002",
+   "position": 6,
+   "role": "dimensions",
+   "action": "cream_flat",
+   "call": "keep size chart",
+   "alt": "Size chart for the solar globe wall light: 18 cm long, 11.5 cm wide and 16.5 cm high"
+  }
+ ]
+}

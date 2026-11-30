@@ -1,0 +1,192 @@
+{
+ "product": "adjustable-wall-reading-light",
+ "product_id": "gid://shopify/Product/15397191713020",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594435625212",
+   "title": "Matte Black",
+   "media_id": "gid://shopify/MediaImage/46209578598652",
+   "key": "m13"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594435657980",
+   "title": "Brushed Bronze",
+   "media_id": "gid://shopify/MediaImage/46209578467580",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594435690748",
+   "title": "Satin Nickel",
+   "media_id": "gid://shopify/MediaImage/46209578631420",
+   "key": "m14"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594435723516",
+   "title": "Polished Chrome",
+   "media_id": "gid://shopify/MediaImage/46209578664188",
+   "key": "m15"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209578205436",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_0cd8f523-b921-4381-9d8b-ef80090515e8.jpg?v=1790559666",
+   "position": 3,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Matte black wall reading light mounted above a bedside table beside a gray headboard"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209578238204",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_2.jpg?v=1790559666",
+   "position": 7,
+   "role": "detail",
+   "action": "keep",
+   "call": "ask: on a table, not on a wall",
+   "alt": "Bronze wall reading light head and wall plate shown with its black mounting box"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209578270972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_9.jpg?v=1790559666",
+   "position": 4,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Bronze wall reading light on a teal wall above a marble side table"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209578303740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_1.jpg?v=1790559667",
+   "position": 8,
+   "role": "detail",
+   "action": "keep",
+   "call": "ask: on a table, not on a wall",
+   "alt": "Wall reading light with its mounting box beside a vase and stacked books"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209578336508",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_3.jpg?v=1790559666",
+   "position": 9,
+   "role": "detail",
+   "action": "keep",
+   "call": "ask: on a table, not on a wall",
+   "alt": "Close view of the wall reading light head on its plate beside books and dried flowers"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209578369276",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_1.jpg?v=1790559666",
+   "position": 0,
+   "role": "in-room",
+   "action": "cut",
+   "call": "cut H3: white finish and lamps we don't sell"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209578402044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_11.jpg?v=1790559666",
+   "position": 6,
+   "role": "angle",
+   "action": "upscale+cream",
+   "call": "keep",
+   "alt": "Matte black wall reading light from the front, head angled down, on a cream backdrop"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209578434812",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_10.jpg?v=1790559666",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Bronze wall reading light mounted on a patterned headboard above a blue bed"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209578467580",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_3.jpg?v=1790559666",
+   "position": 12,
+   "role": "finish",
+   "action": "upscale+cream",
+   "call": "keep Brushed Bronze",
+   "alt": "Brushed bronze wall reading light with its cylinder head angled down on a cream backdrop"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46209578500348",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_1ebca846-1742-41f6-a01c-5463cbc596b9.jpg?v=1790559666",
+   "position": 10,
+   "role": "detail",
+   "action": "keep",
+   "call": "ask: on a table, not on a wall",
+   "alt": "Wall reading light with its mounting box beside a book and dried flowers"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/46209578533116",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_0c5d0576-0fde-46d9-9e85-1cd60a22d2cd.jpg?v=1790559666",
+   "position": 11,
+   "role": "detail",
+   "action": "keep",
+   "call": "ask: on a table, not on a wall",
+   "alt": "Wall reading light head lit beside a white vase and a book"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/46209578565884",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Reading_Wall_Lamp-356255.jpg?v=1790559666",
+   "position": 0,
+   "role": "finish",
+   "action": "cut",
+   "call": "cut: mirror copy of 13, smaller"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/46209578598652",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Kopie_van_Kopie_van_Canva_image_71.jpg?v=1790559665",
+   "position": 1,
+   "role": "hero",
+   "action": "cream",
+   "call": "keep main, Matte Black",
+   "alt": "Matte black wall reading light with an adjustable cylinder head on a cream backdrop"
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/46209578631420",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Untitled_design_43.png?v=1790559666",
+   "position": 13,
+   "role": "finish",
+   "action": "upscale+cream",
+   "call": "keep Satin Nickel",
+   "alt": "Satin nickel wall reading light with its cylinder head angled down on a cream backdrop"
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/46209578664188",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Untitled_design_44.png?v=1790559666",
+   "position": 14,
+   "role": "finish",
+   "action": "upscale+cream",
+   "call": "keep Polished Chrome",
+   "alt": "Polished chrome wall reading light with its cylinder head angled down on a cream backdrop"
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/46209578696956",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Wall_lights.png?v=1790559666",
+   "position": 5,
+   "role": "dimensions",
+   "action": "cream_flat",
+   "call": "keep size chart",
+   "alt": "Size chart for the wall reading light: 10 cm plate, 11 cm head, 7 x 5.5 cm opening"
+  }
+ ]
+}
