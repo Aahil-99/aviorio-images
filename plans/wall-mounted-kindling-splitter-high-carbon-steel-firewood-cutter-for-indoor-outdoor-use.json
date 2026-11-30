@@ -25,7 +25,7 @@
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/39723210965244",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_1.webp?v=1785281959",
-   "position": 4,
+   "position": 3,
    "role": "angle",
    "action": "cream",
    "call": "keep lever raised",
@@ -45,10 +45,10 @@
    "key": "m04",
    "media_id": "gid://shopify/MediaImage/39723211030780",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_3.webp?v=1785281959",
-   "position": 5,
+   "position": 0,
    "role": "angle",
-   "action": "cream_chart",
-   "call": "ask inset photo",
+   "action": "cut",
+   "call": "cut, inset photo pasted in the corner (Aahil)",
    "alt": "Kindling splitter seen from above, with a photo of split firewood logs in the corner"
   },
   {
@@ -58,17 +58,17 @@
    "position": 1,
    "role": "hero",
    "action": "cream",
-   "call": "keep, main + in the box",
+   "call": "keep, main, has all the parts (Aahil)",
    "alt": "Black high carbon steel kindling splitter with its nails, washers and ring on a cream backdrop"
   },
   {
    "key": "m06",
    "media_id": "gid://shopify/MediaImage/39723211096316",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_5.webp?v=1785281959",
-   "position": 3,
+   "position": 0,
    "role": "feature",
-   "action": "cream_chart",
-   "call": "keep how it works",
+   "action": "cut",
+   "call": "cut, reuses photo 3 with text and a pasted inset (Aahil)",
    "alt": "How the lever kindling splitter works, with it splitting wood on a post"
   },
   {
@@ -80,5 +80,6 @@
    "action": "cut",
    "call": "cut copy of 5"
   }
- ]
+ ],
+ "rerun": "nov30-aahil-calls"
 }

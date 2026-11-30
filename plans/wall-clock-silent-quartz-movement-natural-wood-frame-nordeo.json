@@ -44,10 +44,11 @@
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/39702682271996",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/A_modern_Scandinavian_dining_room_with_light_tones_and_a_wooden_floor__with_a_clock__subject_1__on_t.png?v=1785082202",
-   "position": 0,
+   "position": 5,
    "role": "in-setting",
-   "action": "cut",
-   "call": "cut generated scene S3"
+   "action": "upscale",
+   "call": "keep, looks really good (Aahil)",
+   "alt": "Wood frame wall clock on a grey wall above a light wood dining table and chairs"
   },
   {
    "key": "m03",
@@ -63,7 +64,7 @@
    "key": "m04",
    "media_id": "gid://shopify/MediaImage/39702682337532",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr3.jpg?v=1785082202",
-   "position": 5,
+   "position": 6,
    "role": "detail",
    "action": "keep",
    "call": "keep detail",
@@ -93,7 +94,7 @@
    "key": "m07",
    "media_id": "gid://shopify/MediaImage/39702682435836",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr6.jpg?v=1785082202",
-   "position": 6,
+   "position": 7,
    "role": "detail",
    "action": "keep",
    "call": "keep detail",
@@ -112,11 +113,12 @@
    "key": "m09",
    "media_id": "gid://shopify/MediaImage/39702682501372",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/HomoraEleQuartzUhr2.jpg?v=1785082202",
-   "position": 7,
+   "position": 8,
    "role": "finish",
    "action": "keep",
    "call": "keep creme",
    "alt": "Cream frame silent wall clock with wood hands on a light wall"
   }
- ]
+ ],
+ "rerun": "nov30-aahil-calls"
 }

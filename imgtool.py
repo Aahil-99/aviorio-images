@@ -134,6 +134,25 @@ def cream(im, product=True):
         a = np.asarray(remove(im, session=_rembg, only_mask=True)).astype(float) / 255.0
     if product is True:
         w = w * (1 - a[:, :, None])
+    elif product == 'white':
+        # A white or pale product on a white backdrop (towel warmer, white rug): protect every object the mask finds,
+        # widened a little so the soft edge stays white, and recolour only light areas joined to the image edge
+        # (Aahil, Nov 30: cream on white products too, without tinting the product).
+        import cv2
+        objs = (a > 0.35).astype(np.uint8)
+        n, lab, stats, _ = cv2.connectedComponentsWithStats(objs, connectivity=8)
+        prod = np.zeros_like(objs)
+        for i in range(1, n):
+            if stats[i, cv2.CC_STAT_AREA] > 0.002 * H * W: prod[lab == i] = 1
+        k = max(5, min(H, W) // 150) | 1
+        prod = cv2.dilate(prod, np.ones((k, k), np.uint8)).astype(float)
+        w = w * (1 - prod[:, :, None])
+        bg = (w[:, :, 0] > 0.5).astype(np.uint8)
+        n, lab = cv2.connectedComponents(bg, connectivity=4)
+        edge = np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))
+        keep = cv2.dilate(np.isin(lab, edge[edge > 0]).astype(np.uint8), np.ones((5, 5), np.uint8))
+        keep = cv2.GaussianBlur(keep.astype(float), (0, 0), 1.5)
+        w = w * keep[:, :, None]
     elif product == 'chart':
         # A size chart that shows a real product photo: recolour only the background, never the product's own white or light parts
         # (Aahil, Nov 30: a white globe and a white shade turned cream). Protect the largest object the mask
@@ -229,6 +248,7 @@ def process(plan_path, src, out):
             elif step == 'cream': res = cream(res)  # white or grey background to cream, photo kept
             elif step == 'cream_flat': res = cream(res, False)  # a pure line drawing, recoloured as a whole
             elif step == 'cream_chart': res = cream(res, 'chart')  # a size chart with a real product photo: the product's own white stays white
+            elif step == 'cream_white': res = cream(res, 'white')  # a white product on white: every object protected, only edge-joined background recoloured
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
             elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
