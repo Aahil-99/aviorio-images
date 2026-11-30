@@ -1,11 +1,11 @@
 ---
 name: aviorio-image-optimizer
-description: Optimizes one Aviorio product's image gallery as the final step of adding a product. Audits every image for free on GitHub, cuts low-quality and fake-looking photos (Aahil confirms every photo in a numbered grid), keeps every good photo, upscales or cleans weak ones, picks a close-up, well-lit real photo as the main photo (or puts a real lit shot on cream when none fits), orders the gallery, writes alt text, shows a before/after, and only after Aahil's yes applies it and sets the product live. Use when Aahil says optimize images, clean up photos, fix the gallery, or finish or launch a product.
+description: Optimizes one Aviorio product's image gallery (lamps, rugs and mats, towel warmers, decor, kitchen, outdoor living, clothing) as the final step of adding a product. Audits every image for free on GitHub, cuts low-quality and fake-looking photos (Aahil confirms every photo in a numbered grid), keeps every good photo, upscales or cleans weak ones, picks a close-up, well-lit real photo as the main photo (or puts a real product shot on cream when none fits), orders the gallery, writes alt text, shows a before/after, and only after Aahil's yes applies it and sets the product live. Use when Aahil says optimize images, clean up photos, fix the gallery, or finish or launch a product.
 ---
 
 # Aviorio image optimizer
 
-Turns one product's gallery into sharp, real-looking photos in the order lamp shoppers decide, at no cost, and changes the store only on Aahil's yes for that product.
+Turns one product's gallery into sharp, real-looking photos in the order shoppers of that product type decide, at no cost, and changes the store only on Aahil's yes for that product.
 
 ## Steps
 ```
@@ -30,7 +30,7 @@ Commit the plan to `Aahil-99/aviorio-images` (attach with add_repo, git push). T
 - Then read `examples/decisions.jsonl` and open a few photos Aahil cut, so your eye matches his.
 
 ### 3. Grade every image
-Give each image a role and a grade using **Grading**. Run **Fake-photo check** on every image with a background (anything that isn't plain studio, white or a diagram). Judge at full size by opening its CDN url, never from the contact sheet.
+Read the product's `productType` and find its row in **Product types** (lamps use Deciding 5, 7 and 8 as written). Give each image a role and a grade using **Grading**. Run **Fake-photo check** on every image with a background (anything that isn't plain studio, white or a diagram). Judge at full size by opening its CDN url, never from the contact sheet.
 Good enough: every image has a role, a grade and a call: `keep`, `cut` plus the reason (`cut H2 H6`, `cut copy of 8`, `cut German text`) or `ask` plus codes. Keep calls under 30 characters (the grid cuts longer ones).
 
 ### 4. Write the process plan
@@ -93,8 +93,8 @@ Every change to the skill text or code is made in both and pushed to GitHub in t
 ## Routing
 | Step | Section |
 |---|---|
-| 3 | Grading, Fake-photo check |
-| 4 | Deciding, More real photos, Alt text |
+| 3 | Product types, Grading, Fake-photo check |
+| 4 | Deciding, Product types, More real photos, Alt text |
 | 4, 6, 7 | Variant photo check |
 | 7 | Applying |
 
@@ -105,7 +105,7 @@ A required check (Aahil, Nov 30). When a shopper picks an option, the gallery ju
 3. After applying: re-read `variants(first: 100) { title selectedOptions { name value } media(first: 1) { nodes { id } } }` and match every variant's media id to its planned `key`. Then open each variant's photo and confirm by eye it shows that option. Any mismatch: fix it with detach and append, re-read, and only then report. Say in the report that this check passed.
 
 ## Grading
-Roles: hero, lit, unlit, in-setting (a room, porch or garden, for scale), dimensions, specs, detail, angle, feature (sensor, remote, colour modes, solar), light-colour, finish, box, lifestyle.
+Roles: hero, lit, unlit, in-setting (a room, porch or garden, for scale), in-use (the product doing its job, real hands fine), dimensions, specs, detail, texture (material or pile close-up), angle, open (inside, capacity, what fits), feature (sensor, remote, colour modes, solar, timer, controls), light-colour, finish, size-option, pack (how many come in a pack or set), model (clothing worn), box, lifestyle.
 - **good**: short side 1,500 px or more, sharp at its size, clean, English or no text.
 - **weak-fixable**: good content but 400 to 1,499 px (upscale helps a slightly soft one too), or a stray watermark at any size. A soft photo of 1,500 px or more can't be fixed: good if still usable, otherwise bad.
 - **bad**: blurry, dark or noisy beyond repair, under about 400 px, foreign-language text, competitor branding, wrong product or variant, specs that contradict the listing, or fails the fake-photo check.
@@ -113,13 +113,13 @@ Roles: hero, lit, unlit, in-setting (a room, porch or garden, for scale), dimens
 ## Fake-photo check
 Supplier scene photos are usually a product render pasted on a stock photo. Polish is not a pass. Compare each one with the cleanest real studio shot and crop the product edges at 2x.
 
-First ask whether the setting fits where the product is used (Aahil, Nov 30). An outdoor solar light belongs in a garden, on a lawn or by a path, and those shots are encouraged. An indoor lamp, like the stained glass book lamp, never belongs in a garden: cut it as H7. A setting that fits is not a reason to cut, so don't call H1 on it unless the light clearly clashes.
+First ask whether the setting fits where the product is used (Aahil, Nov 30). An outdoor solar light belongs in a garden, on a lawn or by a path, and those shots are encouraged. An indoor lamp, like the stained glass book lamp, never belongs in a garden: cut it as H7. A setting that fits is not a reason to cut, so don't call H1 on it unless the light clearly clashes. **Product types** lists where each other kind of product belongs (a rug in a room, a kindling splitter by a fireplace or log pile, a towel warmer in a bathroom).
 
 Hard, one yes cuts it:
 - H1 Light mismatch: anything lit differently from the scene (daylight plant in a night scene, housing evenly lit in the dark, shadows in different directions).
 - H2 No contact: product or person floats, no bracket or contact shadow, haloed cut-out edges.
 - H3 Not the real product: different colour or finish from the studio shot, missing or extra parts, too small or dark to read. Judge it by the frame's shape and proportions against the real unlit photos. Colour cast from the product's own glow, a dark or grey look from scene lighting, or a top-down angle that makes the frosted column read as a candle are not H3. When only colour or angle makes it look different, call it ask, not cut (Aahil, Nov 29).
-- H4 Painted light: `blown` 0.15 or more, a glow with a hard edge or no source, a light pool that doesn't fall off.
+- H4 Painted light (lit products only): `blown` 0.15 or more, a glow with a hard edge or no source, a light pool that doesn't fall off.
 - H5 AI or editing damage: warped hands or geometry, smeared edges, blocky patches, nonsense text.
 - H6 Overlaid effects: rain, arrows, rings or sparkles on top of the photo.
 - H7 Wrong setting: the scene doesn't fit where the product is used (indoor lamp outdoors, outdoor light on a bedside table).
@@ -148,7 +148,7 @@ Worked examples, Nov 30 (Aahil's calls on 4 products). Solar Spotlight: I cut fo
    - A logo with no letters isn't removed. List it for Aahil.
 3. Cut bad images and duplicates.
 4. Cutting can leave a job empty. Still cut, follow the variant rule in Hard rules, and list the gap.
-5. Main photo, in this order of preference (Aahil, Nov 30):
+5. Main photo for a lamp, in this order of preference (Aahil, Nov 30). Other product types: see **Product types**.
    - First choice: a real photo that already shows the product well. The lamp fills most of the frame, close up like a hero shot, switched on, in a natural, well-lit scene with a nice background (his example: rice lamp photo 1, the lamp glowing on a wooden dresser). Use it as is. Don't make a cream shot when a photo like this exists.
    - Second choice: the lamp switched on, on the Aviorio cream backdrop, when no photo passes that test (he chose spotlight garden photo 1 over a studio render he called perfect). Research on Nov 30: top dropship lamp sellers on Google Shopping show the lamp lit on a plain background, so this is the safe fallback.
    - Use `studio_brand` with `"lit": true` for indoor and outdoor lamps (Aahil approved it on the outdoor lantern). Cream runs (243,235,219) to (218,201,173), warmed on his ask Nov 30. Use plain `studio` (light grey) only if he asks.
@@ -158,9 +158,29 @@ Worked examples, Nov 30 (Aahil's calls on 4 products). Solar Spotlight: I cut fo
    - The warm glow makes the inside of a black frame look bronze. That is the real light, so mention it, don't fix it.
    - No lit photo at all: unlit `studio_brand`, and list the lit main photo as missing.
 6. Every photo on a plain white or grey background gets `cream` (product shots), `cream_chart` (a size chart with a product photo) or `cream_flat` (a pure line drawing), so the gallery shares the Aviorio cream look (Aahil, Nov 30). The product's own white or light parts must stay as they were: `cream_flat` on a chart with a white globe and a white shade turned them cream (Aahil, Nov 30). Before the preview, compare every cream output with its original and redo any where the product changed colour. Combine with upscale as `upscale+cream`. Only the colour changes: the shadow, the product and the light stay exactly as in the photo, so a good studio shot like the spotlight render keeps everything that made it good. Photos with a coloured or photographic background stay as they are. Say "on a cream backdrop" in the alt text.
+   Skip cream, and say why in the call, when the product itself is white, cream or a pale grey with no clear edge against the background (a cream rug, a white bath mat, a white towel), or when the product fills the frame edge to edge (a rug shot from above). The mask can't tell product from background there and would tint the product.
 
-7. Essentials for a lamp: hero, lit, unlit, in-setting, dimensions, detail, each finish the variants offer. List any without a good photo. Dimensions come from the supplier, never guessed.
+7. Essentials for a lamp (other types: **Product types**): hero, lit, unlit, in-setting, dimensions, detail, each finish the variants offer. List any without a good photo. Dimensions come from the supplier, never guessed.
 8. Order: hero, lit in a real setting, in-setting for scale, dimensions, lit vs unlit or light colours, details and finish, angles, features, colour options. Every other good photo follows, similar shots together (Aahil: photos past this order are fine if they are good). Box last.
+
+## Product types
+For anything that isn't a lamp, use its row below in place of the lamp lines in Deciding 5, 7 and 8. Everything else (grading, fake-photo check, cream, sold options only, variant check) applies the same. Match on the `productType` prefix. An unlisted type: use the closest row and say which in the preview.
+
+Main photo for a non-lamp (his lamp rule, extended to other products on his ask, Nov 30): first a real photo where the product fills most of the frame, in a natural, well-lit setting that fits, used as is. Otherwise the clearest whole-product shot as `studio_brand` with `"keep_white": true` (no `lit`), or `cream` if it is already on white. Always set `keep_white` on non-lamps: without it `studio_brand` tints near-white parts toward cream, which suits clear lamp glass but turned white product parts cream. Clothing: the front view on the model, or flat front view if there is no model shot.
+
+| Type | Belongs in (H7) | Essentials | Order after the main photo |
+|---|---|---|---|
+| Home Textiles (rugs, bath and door mats) | Rugs: a living room, bedroom or hallway floor. Bath mats: a bathroom floor. Door mats: at a front door. | full top view, in-room for scale, pile or texture close-up, edge and backing, size chart, each colour | in-room, full top view, texture, edge and backing, size chart, colours, other good shots |
+| Bath > Towel Warmers | a bathroom, on a counter, floor or wall | hero, in-use with towels, open or inside, controls and timer, dimensions with what fits, each colour | in-use, open, controls, dimensions, colours, other good shots |
+| Outdoor Living > Firewood Tools, Home Decor > Firewood Racks | by a fireplace, log pile, shed or patio, on the ground or a stump | hero, in-use (a real hand splitting a log is fine), scale next to logs, blade or weld and base detail, mounting holes, dimensions | in-use, scale, details, dimensions, other good shots |
+| Outdoor Living (hammocks, cushions, shade sails) | a garden, patio or deck, set up as sold | installed outdoors, scale with a person or furniture, fabric close-up, fittings, size chart, each colour | installed, scale, fabric, fittings, size chart, colours, other good shots |
+| Home Decor (clocks, frames, wall decor, candle warmers, entryway storage) | the room it is used in: wall, mantel, shelf, hallway | hero, on a wall or shelf for scale, detail and finish, dimensions, each finish | in-setting, detail, dimensions, finishes, other good shots |
+| Kitchen & Storage | a kitchen counter, pantry or under a sink | hero, in-use, open or with food inside, capacity, dimensions, each colour or size | in-use, open, capacity, dimensions, options, other good shots |
+| Clothing and Boots | on a model, or flat lay on a plain backdrop. No room scenes needed. | front, back, side, fabric close-up, detail (zip, buttons, sole), size chart, each colour | back, side, model shots, fabric, details, size chart, colours, other good shots |
+
+- Packs and sets (2-packs, 4-packs, sets of pods or cushions): a photo showing a count stays only when a variant sells that count, and that variant points at it. A photo of more items than any variant sells gets cut (Hard rules: every photo shows something buyable).
+- Size variants (rug sizes, clothing sizes) of one colour share that colour's main photo. A size chart is required for rugs, mats, outdoor fabrics and clothing. List it as missing if there is none.
+- Dimensions and fit come from the supplier, never guessed.
 
 ## More real photos
 When a product has few photos (5 or fewer) or few angles and settings, look for more real photos of the same product (Aahil, Nov 30). Cloud only, never a browser:
@@ -172,7 +192,7 @@ When a product has few photos (5 or fewer) or few angles and settings, look for 
 ## Alt text
 One plain sentence per kept photo, 8 to 20 words, under 125 characters, all different.
 - Say what it shows: product name, finish or colour, lit or unlit and the light colour, the setting, the angle or detail.
-- Example: "Solar motion sensor wall light lit cool white on a grey garage wall at dusk".
+- Examples: "Solar motion sensor wall light lit cool white on a grey garage wall at dusk". "Kindling splitter on a tree stump with split oak logs beside a stone fireplace".
 - A variant's photo names the variant. A dimensions photo says "Size chart for ... with width, height and depth".
 - Only facts the photo and listing show. No "image of", promo words, prices or keyword lists.
 

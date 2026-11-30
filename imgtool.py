@@ -81,7 +81,7 @@ def audit(src, out):
 
 # ---------- actions ----------
 _rembg = None
-def studio(im, top=(250, 249, 247), bottom=(232, 229, 225), lit=False):
+def studio(im, top=(250, 249, 247), bottom=(232, 229, 225), lit=False, keep_white=False):
     global _rembg
     from rembg import remove, new_session
     _rembg = _rembg or new_session('birefnet-general')
@@ -107,7 +107,7 @@ def studio(im, top=(250, 249, 247), bottom=(232, 229, 225), lit=False):
     sh = 1 - (1 - floor_shadow(6, 5, .55)) * (1 - floor_shadow(28, 30, .30))  # tight contact line plus a soft spread
     bg = bg * (1 - sh)[:, :, None]
     reg = bg[y:y + cut.height, x:x + cut.width]; px = np.asarray(cut)[:, :, :3].astype(float)
-    lum = px.mean(2, keepdims=True); w = np.clip((lum - 228) / 14, 0, 1) * (0 if lit else .95)  # clear glass shows the backdrop, not the old white. A lit shade keeps its own glow
+    lum = px.mean(2, keepdims=True); w = np.clip((lum - 228) / 14, 0, 1) * (0 if lit or keep_white else .95)  # clear glass shows the backdrop, not the old white. A lit shade keeps its own glow. keep_white: a white product (towel, rug, warmer) stays white
     px = px * (1 - w) + px * (reg / 255.0) * w
     solid = Image.fromarray((a > .98).astype('uint8') * 255).filter(ImageFilter.MinFilter(7))
     rim = (a > 0) & (np.asarray(solid) == 0)  # a 3 px band along the outline
@@ -225,7 +225,7 @@ def process(plan_path, src, out):
         res = im
         for step in act.split('+'):
             if step == 'studio': res = studio(res)
-            elif step == 'studio_brand': res = studio(res, (243, 235, 219), (218, 201, 173), it.get("lit", False))  # Aviorio cream backdrop, warmed slightly on Aahil's ask (Nov 30)
+            elif step == 'studio_brand': res = studio(res, (243, 235, 219), (218, 201, 173), it.get("lit", False), it.get("keep_white", False))  # Aviorio cream backdrop, warmed slightly on Aahil's ask (Nov 30)
             elif step == 'cream': res = cream(res)  # white or grey background to cream, photo kept
             elif step == 'cream_flat': res = cream(res, False)  # a pure line drawing, recoloured as a whole
             elif step == 'cream_chart': res = cream(res, 'chart')  # a size chart with a real product photo: the product's own white stays white
