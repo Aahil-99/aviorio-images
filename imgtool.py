@@ -3,7 +3,7 @@
   imgtool.py audit   SRC OUT               metrics + near-duplicate groups + numbered contact sheet
   imgtool.py process plan.json SRC OUT     run each image's action, write final files + preview.jpg
                                            + review_grid.jpg of every image with its call (mode "grid" makes only that)
-Actions: keep | cut | studio | studio_brand | upscale | detext, joined with + (e.g. detext+upscale)
+Actions: keep | cut | studio | studio_brand | upscale | detext | cream | cream_chart | cream_white | cream_flat | cream_flood, joined with + (e.g. detext+upscale)
 Models (all commercial-use licenses): BiRefNet-general via rembg (MIT), Real-ESRGAN x2plus and x4plus (BSD-3),
 LaMa big-lama (Apache-2.0), RapidOCR (Apache-2.0)."""
 import sys, os, json, time, glob, urllib.request
@@ -173,6 +173,30 @@ def cream(im, product=True):
     return Image.fromarray(np.clip(out, 0, 255).astype('uint8'))
 
 _esr = {}
+def cream_flood(im, tol=6):
+    """Recolour only the old pure background joined to the image edge, with no product mask, so a white product with
+    its own shading or outline keeps its white and no box is left around it (Aahil, Dec 12, candle warmer size chart,
+    where cream_chart and cream_white both left a white box). Small light specks by text and lines go cream too."""
+    import cv2
+    px = np.asarray(im.convert('RGB')).astype(float); H, W = px.shape[:2]; b = max(4, min(H, W) // 50)
+    ring = np.concatenate([px[:b].reshape(-1, 3), px[-b:].reshape(-1, 3), px[:, :b].reshape(-1, 3), px[:, -b:].reshape(-1, 3)])
+    ref = np.median(ring, 0); lum = px.mean(2)
+    sat = (px.max(2) - px.min(2)) / np.maximum(px.max(2), 1)
+    cand = ((lum >= ref.mean() - tol) & (sat < 0.06)).astype(np.uint8)
+    n, lab = cv2.connectedComponents(cand, connectivity=4)
+    edge = np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))
+    bg = np.isin(lab, edge[edge > 0]).astype(np.uint8)
+    bg = cv2.morphologyEx(bg, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    rest = ((lum >= ref.mean() - 45) & (sat < 0.12) & (bg == 0)).astype(np.uint8)  # JPEG specks by text, never a large area
+    n, lab, st, _ = cv2.connectedComponentsWithStats(rest, connectivity=8)
+    small = np.where(st[:, cv2.CC_STAT_AREA] < 0.0015 * H * W)[0]; small = small[small > 0]
+    near = cv2.dilate(bg, np.ones((5, 5), np.uint8))
+    bg = np.maximum(bg, (np.isin(lab, small) & (near > 0)).astype(np.uint8))
+    w = cv2.GaussianBlur(bg.astype(float), (0, 0), 0.8 * max(1, min(H, W) / 800))[:, :, None]
+    t = np.linspace(0, 1, H)[:, None, None]; target = np.array(CREAM[0]) * (1 - t) + np.array(CREAM[1]) * t
+    shade = np.clip(px / np.maximum(ref, 1), 0, 1.02)
+    return Image.fromarray(np.clip(px * (1 - w) + shade * target * w, 0, 255).astype('uint8'))
+
 def upscale(im):
     """Free AI upscale. Short side under 800 px: 4x. Under 1500 px: 2x. Otherwise unchanged."""
     import torch; from spandrel import ModelLoader
@@ -248,6 +272,7 @@ def process(plan_path, src, out):
             elif step == 'cream_flat': res = cream(res, False)  # a pure line drawing, recoloured as a whole
             elif step == 'cream_chart': res = cream(res, 'chart')  # a size chart with a real product photo: the product's own white stays white
             elif step == 'cream_white': res = cream(res, 'white')  # a white product on white: every object protected, only edge-joined background recoloured
+            elif step == 'cream_flood': res = cream_flood(res)  # white product in a size chart on white: edge-joined background only, no mask (Aahil, Dec 12)
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
             elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
