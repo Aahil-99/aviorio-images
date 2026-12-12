@@ -197,6 +197,56 @@ def cream_flood(im, tol=6):
     shade = np.clip(px / np.maximum(ref, 1), 0, 1.02)
     return Image.fromarray(np.clip(px * (1 - w) + shade * target * w, 0, 255).astype('uint8'))
 
+def product_mask_mirror(im, box):
+    """Mask of a left-right symmetric product inside box (current pixels): its clearly visible outline joined with
+    that outline mirrored, so a side washed out by a reflection keeps its real shape (Aahil, Dec 12, white pendant)."""
+    import cv2
+    px = np.asarray(im.convert('RGB')).astype(float); H, W = px.shape[:2]; s = max(1, min(H, W) / 800)
+    L = cv2.GaussianBlur(px.mean(2), (0, 0), 1.0 * s); b = max(4, min(H, W) // 50)
+    ref = np.median(np.concatenate([L[:b].ravel(), L[-b:].ravel(), L[:, :b].ravel(), L[:, -b:].ravel()]))
+    x0, y0, x1, y1 = box; fg = np.zeros((H, W), np.uint8)
+    fg[y0:y1, x0:x1] = (np.abs(L[y0:y1, x0:x1] - ref) > 8)
+    k = int(5 * s) | 1; fg = cv2.morphologyEx(fg, cv2.MORPH_CLOSE, np.ones((k, k), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(fg, 8); fg = (lab == 1 + np.argmax(st[1:, cv2.CC_STAT_AREA])).astype(np.uint8)
+    ff = fg.copy(); cv2.floodFill(ff, np.zeros((H + 2, W + 2), np.uint8), (0, 0), 1); fg = fg | (1 - ff)
+    ys, xs = np.nonzero(fg)
+    mids = []  # the axis comes from rows where both sides of the product stand out clearly from the background
+    for y in np.unique(ys):
+        row = np.nonzero(fg[y])[0]; l, r = row.min(), row.max(); d = int(2 * s)
+        if r - l > 4 * d and abs(L[y, l + d] - ref) > 30 and abs(L[y, r - d] - ref) > 30: mids.append((l + r) / 2)
+    best = (len(mids), float(np.median(mids)) if mids else (xs.min() + xs.max()) / 2)
+    ax = best[1]; xx = np.round(2 * ax - xs).astype(int); ok = (xx >= 0) & (xx < W)
+    full = fg.copy(); full[ys[ok], xx[ok]] = 1
+    k = int(7 * s) | 1; full = cv2.morphologyEx(full, cv2.MORPH_OPEN, np.ones((k, k), np.uint8))
+    return (cv2.GaussianBlur(full.astype(float), (0, 0), 2 * s) > 0.5).astype(np.uint8)
+
+def cream_mirror(im, box):
+    """cream_flood, with the product kept exactly as in the photo inside its mirrored outline."""
+    import cv2
+    m = product_mask_mirror(im, box); s = max(1, min(im.size) / 800)
+    w = cv2.GaussianBlur(m.astype(float), (0, 0), 1.0 * s)[:, :, None]
+    out = np.asarray(cream_flood(im)).astype(float) * (1 - w) + np.asarray(im.convert('RGB')).astype(float) * w
+    return Image.fromarray(np.clip(out, 0, 255).astype('uint8'))
+
+def guessed_edge(before, after, thr=6):
+    """Longest stretch of the kept product's outline where the photo before cream shows no edge at all (white on
+    white), as a share of the short side, and its box. Cream that ate into a washed-out part of a white product
+    leaves one (Aahil, Dec 12: the pendant chart's shade looked cut off). Over 0.05 means look at it at 2x."""
+    import cv2
+    b = np.asarray(before.convert('RGB')).astype(float); a = np.asarray(after.convert('RGB')).astype(float)
+    H, W = b.shape[:2]; s = max(1, min(H, W) / 800); L = b.mean(2); r = max(4, min(H, W) // 50)
+    ref = np.median(np.concatenate([L[:r].ravel(), L[-r:].ravel(), L[:, :r].ravel(), L[:, -r:].ravel()]))
+    kept = 1 - cv2.morphologyEx((np.abs(a - b).mean(2) > thr).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    edge = cv2.morphologyEx(kept, cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8)) & kept
+    Lb = cv2.GaussianBlur(L, (0, 0), 1.5 * s)
+    g = np.hypot(cv2.Sobel(Lb, cv2.CV_64F, 1, 0, ksize=3), cv2.Sobel(Lb, cv2.CV_64F, 0, 1, ksize=3)) / 8
+    k = int(3 * s) | 1; gmax = cv2.dilate(g, np.ones((k, k), np.uint8))
+    bad = cv2.dilate(((edge > 0) & (gmax < 2.5) & (Lb > ref - 12)).astype(np.uint8), np.ones((3, 3), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(bad, 8)
+    if n < 2: return 0.0, None
+    i = 1 + np.argmax(np.maximum(st[1:, cv2.CC_STAT_WIDTH], st[1:, cv2.CC_STAT_HEIGHT]))
+    return round(float(max(st[i, cv2.CC_STAT_WIDTH], st[i, cv2.CC_STAT_HEIGHT]) / min(H, W)), 3), [int(v) for v in st[i, :4]]
+
 def upscale(im):
     """Free AI upscale. Short side under 800 px: 4x. Under 1500 px: 2x. Otherwise unchanged."""
     import torch; from spandrel import ModelLoader
@@ -264,8 +314,9 @@ def process(plan_path, src, out):
         if act == 'cut' or not f: continue
         print('start', it['key'], act, flush=True); t = time.time(); im = load(f)
         if it.get('crop'): im = im.crop(tuple(it['crop']))  # a square crop, or one product cut from a group photo, in source pixels, before any upscale
-        res = im
+        res = im; edge = None
         for step in act.split('+'):
+            pre = res
             if step == 'studio': res = studio(res)
             elif step == 'studio_brand': res = studio(res, (243, 235, 219), (218, 201, 173), it.get("lit", False), it.get("keep_white", False))  # Aviorio cream backdrop, warmed slightly on Aahil's ask (Nov 30)
             elif step == 'cream': res = cream(res)  # white or grey background to cream, photo kept
@@ -273,13 +324,24 @@ def process(plan_path, src, out):
             elif step == 'cream_chart': res = cream(res, 'chart')  # a size chart with a real product photo: the product's own white stays white
             elif step == 'cream_white': res = cream(res, 'white')  # a white product on white: every object protected, only edge-joined background recoloured
             elif step == 'cream_flood': res = cream_flood(res)  # white product in a size chart on white: edge-joined background only, no mask (Aahil, Dec 12)
+            elif step == 'cream_mirror':  # a symmetric product with one side washed out: needs "product_box" in source pixels
+                k = res.size[0] / im.size[0]; res = cream_mirror(res, [round(v * k) for v in it['product_box']])
             elif step in ('upscale', 'sharpen'): res = upscale(res)
             elif step == 'detext': res = detext(res, it.get('text_boxes'))
             elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
+            if step.startswith('cream') and step != 'cream_flat':
+                run, box = guessed_edge(pre, res)
+                if edge is None or run > edge[0]: edge = (run, box, pre, res)
         role = '-'.join(str(it.get('role', 'image')).lower().split())
         name = f"{it['position']:02d}-{role}-{it['key']}.jpg"
         res.save(os.path.join(out, name), quality=92); it['output'] = name
         pairs.append((it['position'], im, res, f"{it['position']}. {it['role']}: {act}")); print(name, act, res.size, round(time.time() - t, 1), 's', flush=True)
+        if edge and edge[0] > 0.05:  # the outline was guessed where the photo shows no edge: write a before|after zoom to check
+            it['edge_check'] = f"look: {edge[0]:.0%} of the short side has no edge in the photo"
+            x, y, w, h = edge[1]; c = max(w, h) + 80; cx, cy = x + w // 2, y + h // 2
+            bx = (max(0, cx - c // 2), max(0, cy - c // 2), min(res.size[0], cx + c // 2), min(res.size[1], cy + c // 2))
+            z = Image.new('RGB', (1220, 600), 'white'); z.paste(edge[2].crop(bx).resize((600, 600)), (0, 0)); z.paste(edge[3].crop(bx).resize((600, 600)), (620, 0))
+            z.save(os.path.join(out, f"edge-{it['position']:02d}-{it['key']}.jpg"), quality=90); print('EDGE CHECK', it['key'], edge[0], flush=True)
         if 'upscale' in act or 'sharpen' in act: zoom(im, res, os.path.join(out, f"zoom-{it['position']:02d}-{it['key']}.jpg"), it['key'])
     json.dump(plan, open(os.path.join(out, 'plan_result.json'), 'w'), indent=1)
     R = 420; F = font(22); pairs.sort(key=lambda p: p[0]); pairs = [p[1:] for p in pairs]
