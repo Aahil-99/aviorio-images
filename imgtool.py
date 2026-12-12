@@ -225,6 +225,7 @@ def cream_mirror(im, box):
     photo inside its mirrored outline. cream_flood left white streaks on the pendant chart's soft background (Dec 12)."""
     import cv2
     m = product_mask_mirror(im, box); s = max(1, min(im.size) / 800)
+    m = cv2.erode(m, np.ones((int(3 * s) | 1,) * 2, np.uint8))  # no white rim of the old background around the product
     w = cv2.GaussianBlur(m.astype(float), (0, 0), 1.0 * s)[:, :, None]
     out = np.asarray(cream(im.convert('RGB'), product=False)).astype(float) * (1 - w) + np.asarray(im.convert('RGB')).astype(float) * w
     return Image.fromarray(np.clip(out, 0, 255).astype('uint8'))
@@ -269,8 +270,9 @@ def upscale(im):
     return res
 
 _ocr = _lama = None
-def detext(im, boxes=None):
-    """Remove text found by OCR. boxes: optional [[x0,y0,x1,y1],...] to limit removal to those areas."""
+def detext(im, boxes=None, clear=None):
+    """Remove text found by OCR. boxes: optional [[x0,y0,x1,y1],...] to limit removal to those areas.
+    clear: boxes filled in whole, text or not (a label cut off at the photo's edge, with its pointer line)."""
     global _ocr, _lama
     import cv2, torch; from rapidocr_onnxruntime import RapidOCR
     _ocr = _ocr or RapidOCR(); r, _ = _ocr(np.asarray(im)[:, :, ::-1])
@@ -281,6 +283,7 @@ def detext(im, boxes=None):
         cv2.fillPoly(mask, [b], 255); print('  removing text:', txt)
     for x0, y0, x1, y1 in (boxes or []):  # faint watermarks OCR misses: clear the whole marked box
         if not mask[y0:y1, x0:x1].any(): mask[y0:y1, x0:x1] = 255; print('  removing marked box', [x0, y0, x1, y1])
+    for x0, y0, x1, y1 in (clear or []): mask[y0:y1, x0:x1] = 255; print('  clearing box', [x0, y0, x1, y1])
     if not mask.any(): return im
     mask = cv2.dilate(mask, np.ones((9, 9), np.uint8))
     _lama = _lama or torch.jit.load(model(LAMA), map_location='cpu').eval()
@@ -328,7 +331,7 @@ def process(plan_path, src, out):
             elif step == 'cream_mirror':  # a symmetric product with one side washed out: needs "product_box" in source pixels
                 k = res.size[0] / im.size[0]; res = cream_mirror(res, [round(v * k) for v in it['product_box']])
             elif step in ('upscale', 'sharpen'): res = upscale(res)
-            elif step == 'detext': res = detext(res, it.get('text_boxes'))
+            elif step == 'detext': res = detext(res, it.get('text_boxes'), it.get('clear_boxes'))
             elif step != 'keep': raise SystemExit(f"Unknown action '{step}' for {it['key']}")
             if step.startswith('cream') and step != 'cream_flat':
                 run, box = guessed_edge(pre, res)
