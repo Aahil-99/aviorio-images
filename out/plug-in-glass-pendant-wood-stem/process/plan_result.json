@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/15398649299196",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "nov30-batch2",
+ "rerun": "dec12-his-calls",
  "variants": [
   {
    "id": "gid://shopify/ProductVariant/67602253807868",
@@ -28,9 +28,9 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_208.jpg?v=1790627392",
    "position": 1,
    "role": "hero",
-   "action": "cream",
+   "action": "keep",
    "call": "keep, main",
-   "alt": "Amber glass pendant light lit warm on a turned wood stem, on a cream backdrop",
+   "alt": "Amber glass pendant light lit warm on a turned wood stem, on a light grey backdrop",
    "output": "01-hero-m08.jpg",
    "review_no": 1
   },
@@ -76,9 +76,9 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Mayon_Plug_In_Pendant_Lamp_207.jpg?v=1790627392",
    "position": 5,
    "role": "unlit",
-   "action": "cream",
+   "action": "keep",
    "call": "keep",
-   "alt": "Amber glass pendant switched off on its turned wood stem, on a cream backdrop",
+   "alt": "Amber glass pendant switched off on its turned wood stem, on a light grey backdrop",
    "output": "05-unlit-m01.jpg",
    "review_no": 5
   },
