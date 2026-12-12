@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/15398649299196",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "dec12-edge-fix-3",
+ "rerun": "dec12-edge-fix-4",
  "variants": [
   {
    "id": "gid://shopify/ProductVariant/67602253807868",
@@ -76,7 +76,15 @@
    "clear_boxes": [
     [
      330,
-     452,
+     450,
+     481,
+     481
+    ]
+   ],
+   "text_boxes": [
+    [
+     330,
+     450,
      481,
      481
     ]
