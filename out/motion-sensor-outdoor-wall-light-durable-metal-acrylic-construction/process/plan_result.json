@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/9410332557564",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "nov30-batch2",
+ "rerun": "dec12-his-calls",
  "variants": [
   {
    "id": "gid://shopify/ProductVariant/50738054594812",
@@ -80,6 +80,12 @@
    "action": "keep",
    "call": "keep",
    "alt": "Two curved outdoor wall lights on either side of a modern glass front entrance",
+   "crop": [
+    0,
+    150,
+    2000,
+    1842
+   ],
    "output": "03-in-setting-m04.jpg",
    "review_no": 3
   },
