@@ -221,11 +221,12 @@ def product_mask_mirror(im, box):
     return (cv2.GaussianBlur(full.astype(float), (0, 0), 2 * s) > 0.5).astype(np.uint8)
 
 def cream_mirror(im, box):
-    """cream_flood, with the product kept exactly as in the photo inside its mirrored outline."""
+    """The whole light background to cream (soft white patches included), with the product kept exactly as in the
+    photo inside its mirrored outline. cream_flood left white streaks on the pendant chart's soft background (Dec 12)."""
     import cv2
     m = product_mask_mirror(im, box); s = max(1, min(im.size) / 800)
     w = cv2.GaussianBlur(m.astype(float), (0, 0), 1.0 * s)[:, :, None]
-    out = np.asarray(cream_flood(im)).astype(float) * (1 - w) + np.asarray(im.convert('RGB')).astype(float) * w
+    out = np.asarray(cream(im.convert('RGB'), product=False)).astype(float) * (1 - w) + np.asarray(im.convert('RGB')).astype(float) * w
     return Image.fromarray(np.clip(out, 0, 255).astype('uint8'))
 
 def guessed_edge(before, after, thr=6):
