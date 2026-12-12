@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/15398649299196",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "dec12-edge-fix-4",
+ "rerun": "dec12-edge-fix-5",
  "variants": [
   {
    "id": "gid://shopify/ProductVariant/67602253807868",
