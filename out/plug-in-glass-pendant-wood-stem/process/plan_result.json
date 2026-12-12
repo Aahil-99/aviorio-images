@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/15398649299196",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "dec12-edge-fix-2",
+ "rerun": "dec12-edge-fix-3",
  "variants": [
   {
    "id": "gid://shopify/ProductVariant/67602253807868",
@@ -73,16 +73,16 @@
     375,
     405
    ],
-   "text_boxes": [
+   "clear_boxes": [
     [
-     335,
+     330,
      452,
      481,
      481
     ]
    ],
    "output": "04-dimensions-m02.jpg",
-   "edge_check": "look: 18% of the short side has no edge in the photo",
+   "edge_check": "look: 17% of the short side has no edge in the photo",
    "review_no": 4
   },
   {
