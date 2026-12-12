@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/15398649299196",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "dec12-edge-fix",
+ "rerun": "dec12-edge-fix-2",
  "variants": [
   {
    "id": "gid://shopify/ProductVariant/67602253807868",
@@ -64,7 +64,7 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/0a04be60-8aa6-4cf2-b55f-8997a3776b8f_trans.jpg?v=1793908422",
    "position": 4,
    "role": "dimensions",
-   "action": "upscale+cream_mirror",
+   "action": "detext+upscale+cream_mirror",
    "call": "keep, only white lamp photo, low res",
    "alt": "Size chart for the white glass pendant, 27 cm wide and 24 cm tall on a 2 m cable",
    "product_box": [
@@ -73,8 +73,16 @@
     375,
     405
    ],
+   "text_boxes": [
+    [
+     335,
+     452,
+     481,
+     481
+    ]
+   ],
    "output": "04-dimensions-m02.jpg",
-   "edge_check": "look: 47% of the short side has no edge in the photo",
+   "edge_check": "look: 18% of the short side has no edge in the photo",
    "review_no": 4
   },
   {
