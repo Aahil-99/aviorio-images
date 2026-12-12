@@ -289,7 +289,7 @@ def detext(im, boxes=None, clear=None):
     _lama = _lama or torch.jit.load(model(LAMA), map_location='cpu').eval()
     H, W = im.height, im.width; ph, pw = (8 - H % 8) % 8, (8 - W % 8) % 8
     img = np.pad(np.asarray(im, np.float32) / 255, ((0, ph), (0, pw), (0, 0)), mode='reflect')
-    mk = np.pad((mask > 0).astype(np.float32), ((0, ph), (0, pw)))
+    mk = np.pad((mask > 0).astype(np.float32), ((0, ph), (0, pw)), mode='reflect')  # the padding mirrors the photo, so it must mirror the mask too, or removed text comes back from the edge
     with torch.no_grad(): o = _lama(torch.from_numpy(img).permute(2, 0, 1)[None], torch.from_numpy(mk)[None, None])
     return Image.fromarray((o[0].permute(1, 2, 0).numpy()[:H, :W] * 255).clip(0, 255).astype('uint8'))
 
