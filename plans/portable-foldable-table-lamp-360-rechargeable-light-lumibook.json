@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/9405209739516",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "b3-2",
+ "rerun": "b3-3",
  "images": [
   {
    "key": "m01",
@@ -66,15 +66,10 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/501-1000_1_d2c2482a-7a4c-4824-9039-8915810794e5.png?v=1785082233",
    "position": 6,
    "role": "light colour",
-   "action": "cream_mirror",
-   "call": "keep, cream (mirror, no white halo)",
+   "action": "cream_flood",
+   "call": "keep, cream",
    "alt": "Maple wood-grain book lamp with its three light colours shown below",
-   "product_box": [
-    140,
-    125,
-    870,
-    640
-   ]
+   "flood_tol": 35
   },
   {
    "key": "m09",

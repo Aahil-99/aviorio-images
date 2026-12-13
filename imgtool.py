@@ -327,7 +327,7 @@ def process(plan_path, src, out):
             elif step == 'cream_flat': res = cream(res, False)  # a pure line drawing, recoloured as a whole
             elif step == 'cream_chart': res = cream(res, 'chart')  # a size chart with a real product photo: the product's own white stays white
             elif step == 'cream_white': res = cream(res, 'white')  # a white product on white: every object protected, only edge-joined background recoloured
-            elif step == 'cream_flood': res = cream_flood(res)  # white product in a size chart on white: edge-joined background only, no mask (Aahil, Dec 12)
+            elif step == 'cream_flood': res = cream_flood(res, it.get('flood_tol', 6))  # white product in a size chart on white: edge-joined background only, no mask (Aahil, Dec 12). Raise flood_tol (25 to 35) when a white or light grey halo is left round the product
             elif step == 'cream_mirror':  # a symmetric product with one side washed out: needs "product_box" in source pixels
                 k = res.size[0] / im.size[0]; res = cream_mirror(res, [round(v * k) for v in it['product_box']])
             elif step in ('upscale', 'sharpen'): res = upscale(res)
