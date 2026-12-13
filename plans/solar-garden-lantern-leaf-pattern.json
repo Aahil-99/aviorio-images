@@ -1,0 +1,105 @@
+{
+ "product": "solar-garden-lantern-leaf-pattern",
+ "product_id": "gid://shopify/Product/9408924254460",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 5,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50733823131900",
+   "title": "Matte Black",
+   "media_id": "gid://shopify/MediaImage/39723209326844",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50733823164668",
+   "title": "Ivory White",
+   "media_id": "gid://shopify/MediaImage/39723209425148",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68817782604028",
+   "title": "Antique Bronze",
+   "media_id": "gid://shopify/MediaImage/47242393747708",
+   "key": "m06"
+  }
+ ],
+ "images": [
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/7010806364071221514.jpg?v=1797201871",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Antique bronze leaf pattern solar lantern on a patio table beside a mug",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47292883304700"
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Gemini_Generated_Image_keg699keg699keg6.jpg?v=1787458774",
+   "position": 2,
+   "role": "lit",
+   "action": "keep",
+   "call": "ask: file named Gemini image, looks AI-made",
+   "alt": "Black leaf pattern solar lantern glowing at night with its solar panel on top",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39904917848316"
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/02/27/03/58443616-f718-4e7e-b2a3-a0f978667378_trans.jpeg",
+   "position": 3,
+   "role": "dimensions",
+   "action": "cream_chart+upscale",
+   "call": "add from CJ: 10.5 x 14.5 cm size chart, matches the page",
+   "alt": "Size chart for the leaf pattern solar lantern, 14.5 cm wide and 10.5 cm high",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/leuchtende_keramiklaterne_vorne_Crystalli1539_764dfd56-4e54-461b-9422-9ad8ec28c531.png?v=1785281951",
+   "position": 4,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Matte Black photo",
+   "alt": "Matte black leaf pattern solar lantern casting leaf shadows",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39723209326844"
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/leuchtende_keramiklaterne_vorne_Crystalli2621_16425feb-8f3e-496a-ba1e-7251bbbff06d.png?v=1785281951",
+   "position": 5,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Ivory White photo",
+   "alt": "Ivory white leaf pattern solar lantern casting leaf shadows",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39723209425148"
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/086bd6ea-560c-438f-ae6f-e88d0b526866_trans.jpg?v=1796969164",
+   "position": 6,
+   "role": "finish",
+   "action": "cream_flood+upscale",
+   "call": "keep, white goes cream, Antique Bronze photo",
+   "alt": "Antique bronze leaf pattern solar lantern on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47242393747708"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39723209359612",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/leuchtende_keramiklaterne_vorne_Crystalli2621.png?v=1785281951",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: near copy of photo 5 (same white lantern, same scene)",
+   "review": true
+  }
+ ]
+}
