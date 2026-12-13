@@ -1,0 +1,268 @@
+{
+ "product": "corner-floor-lamp-triangle-base-src",
+ "product_id": "gid://shopify/Product/15398645268732",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46223843524860",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/main_a34d4698-94dc-48dc-b9ab-95ec10289a18.jpg?v=1790627274",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46223843557628",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life1_wm_1c5d6296-3e25-4adb-8d64-ca88a73d096c.jpg?v=1790627274",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46223843590396",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life2_wm_c48dbe98-f272-4a5a-892b-bb2710ea2a4b.jpg?v=1790627273",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46223843623164",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life3_wm_4223ef46-f6c7-4531-91d6-7f9ca9e7a33c.jpg?v=1790627272",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46223843655932",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life4_wm_73e8e0ca-0427-4d56-bec3-01eb9157d0c6.jpg?v=1790627273",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46223843688700",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life5_wm_64b7fc8b-e420-4eb8-a1c7-24775f63def0.jpg?v=1790627273",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "output": "06-src-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46223843754236",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/modern-corner-floor-lamp-black-ambient.webp?v=1790627274",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "output": "07-src-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46223843787004",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner-floor-lamp-led-wall-reflection.webp?v=1790627272",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "output": "08-src-m08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46223843819772",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/minimalist-corner-floor-lamp-living-room.webp?v=1790627272",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "output": "09-src-m09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46223843852540",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/led-corner-floor-lamp-ambient-glow.webp?v=1790627273",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "output": "10-src-m10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/46223843885308",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/modern-minimalist-led-corner-floor-lamp.webp?v=1790627273",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "output": "11-src-m11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/46223843918076",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new1.jpg?v=1790627272",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "output": "12-src-m12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/46223843983612",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new3.jpg?v=1790627272",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "output": "13-src-m13.jpg",
+   "review_no": 13
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/46223844016380",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new4.jpg?v=1790627272",
+   "position": 14,
+   "role": "src",
+   "action": "keep",
+   "output": "14-src-m14.jpg",
+   "review_no": 14
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/46223844049148",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new2.jpg?v=1790627272",
+   "position": 15,
+   "role": "src",
+   "action": "keep",
+   "output": "15-src-m15.jpg",
+   "review_no": 15
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/46223844114684",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new5.jpg?v=1790627272",
+   "position": 16,
+   "role": "src",
+   "action": "keep",
+   "output": "16-src-m16.jpg",
+   "review_no": 16
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/46223844147452",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner1.jpg?v=1790627273",
+   "position": 17,
+   "role": "src",
+   "action": "keep",
+   "output": "17-src-m17.jpg",
+   "review_no": 17
+  },
+  {
+   "key": "m18",
+   "media_id": "gid://shopify/MediaImage/46223844180220",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner2.jpg?v=1790627272",
+   "position": 18,
+   "role": "src",
+   "action": "keep",
+   "output": "18-src-m18.jpg",
+   "review_no": 18
+  },
+  {
+   "key": "m19",
+   "media_id": "gid://shopify/MediaImage/46223844212988",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_3.jpg?v=1790627272",
+   "position": 19,
+   "role": "src",
+   "action": "keep",
+   "output": "19-src-m19.jpg",
+   "review_no": 19
+  },
+  {
+   "key": "m20",
+   "media_id": "gid://shopify/MediaImage/46223844245756",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_2.jpg?v=1790627272",
+   "position": 20,
+   "role": "src",
+   "action": "keep",
+   "output": "20-src-m20.jpg",
+   "review_no": 20
+  },
+  {
+   "key": "m21",
+   "media_id": "gid://shopify/MediaImage/46223844278524",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_1.jpg?v=1790627272",
+   "position": 21,
+   "role": "src",
+   "action": "keep",
+   "output": "21-src-m21.jpg",
+   "review_no": 21
+  },
+  {
+   "key": "m22",
+   "media_id": "gid://shopify/MediaImage/46223844311292",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_sku_H145.jpg?v=1790627272",
+   "position": 22,
+   "role": "src",
+   "action": "keep",
+   "output": "22-src-m22.jpg",
+   "review_no": 22
+  },
+  {
+   "key": "m23",
+   "media_id": "gid://shopify/MediaImage/46223844344060",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_6.jpg?v=1790627272",
+   "position": 23,
+   "role": "src",
+   "action": "keep",
+   "output": "23-src-m23.jpg",
+   "review_no": 23
+  },
+  {
+   "key": "m24",
+   "media_id": "gid://shopify/MediaImage/46223844376828",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_7.jpg?v=1790627272",
+   "position": 24,
+   "role": "src",
+   "action": "keep",
+   "output": "24-src-m24.jpg",
+   "review_no": 24
+  },
+  {
+   "key": "m25",
+   "media_id": "gid://shopify/MediaImage/46223844409596",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_8.jpg?v=1790627272",
+   "position": 25,
+   "role": "src",
+   "action": "keep",
+   "output": "25-src-m25.jpg",
+   "review_no": 25
+  },
+  {
+   "key": "m26",
+   "media_id": "gid://shopify/MediaImage/46223844442364",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_9.jpg?v=1790627272",
+   "position": 26,
+   "role": "src",
+   "action": "keep",
+   "output": "26-src-m26.jpg",
+   "review_no": 26
+  }
+ ]
+}

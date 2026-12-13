@@ -1,0 +1,178 @@
+{
+ "product": "led-table-lamp-360-rotating-acrylic-design-with-coloured-sand-quicksand-src",
+ "product_id": "gid://shopify/Product/9405208559868",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702685384956",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S3605792727ed409697712a85ad15d219P-251532.jpg?v=1785082211",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702685417724",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/rty67ui89o0p-390919.jpg?v=1785082211",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702685450492",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S60f8117a55c642989cc383801d690cdfk-683667.jpg?v=1785082211",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702685483260",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8c41cb6e6bfb79dd92c707154b8ab364_720x_458633f8-bd6b-414b-9dfa-199300abdceb-122067.jpg?v=1785082212",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702685516028",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sf718b6af09fb4f44bfcab7341009237dD-790491.jpg?v=1785082212",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702685548796",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S6fa93df3d1b24996871b05956a139029y-712428.jpg?v=1785082212",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "output": "06-src-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702685581564",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S313fe1cad9cc488fba3bfe71f1a05baat-679738.jpg?v=1785082211",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "output": "07-src-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702685614332",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S9dbde914a9db4049ba8f4c7865b6e7e7J-759076.jpg?v=1785082211",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "output": "08-src-m08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702685647100",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sb65359d191014fb4920b0a43190cba90V-779817.jpg?v=1785082212",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "output": "09-src-m09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/39702685679868",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Se43235746a5745d29d625a75b2ea27e7f-925072.jpg?v=1785082212",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "output": "10-src-m10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/39702685712636",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S02a673b0a23c418d879f4927433397672-521918.jpg?v=1785082212",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "output": "11-src-m11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/39702685745404",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S34951e0a4f484a3eb61a1b472c2d789bz-617119.jpg?v=1785082211",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "output": "12-src-m12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/39702685778172",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S7b68e2e95ad94f1d9a431d0770878925u-296934.jpg?v=1785082212",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "output": "13-src-m13.jpg",
+   "review_no": 13
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/39702685810940",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S2249505dbff342f0917713ff7230da26R.jpg?v=1785082211",
+   "position": 14,
+   "role": "src",
+   "action": "keep",
+   "output": "14-src-m14.jpg",
+   "review_no": 14
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/39702685843708",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S8dced43ea5e547acb1e919b059541d7dT.jpg?v=1785082212",
+   "position": 15,
+   "role": "src",
+   "action": "keep",
+   "output": "15-src-m15.jpg",
+   "review_no": 15
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/39702685876476",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S665d89e8e7b344f0b940dc37e2c349044.jpg?v=1785082211",
+   "position": 16,
+   "role": "src",
+   "action": "keep",
+   "output": "16-src-m16.jpg",
+   "review_no": 16
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/47112862007548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/a1bc3a02-ec13-4e57-bb3a-6dd8edaf82b3_trans_867f90d3-b4cc-46df-a041-54b04965ce12.jpg?v=1796492801",
+   "position": 17,
+   "role": "src",
+   "action": "keep",
+   "output": "17-src-m17.jpg",
+   "review_no": 17
+  }
+ ]
+}

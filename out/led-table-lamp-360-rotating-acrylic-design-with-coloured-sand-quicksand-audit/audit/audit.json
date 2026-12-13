@@ -1,0 +1,189 @@
+[
+ {
+  "key": "m01",
+  "w": 800,
+  "h": 800,
+  "sharpness": 904,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 700,
+  "h": 700,
+  "sharpness": 742,
+  "white_border": 0.01,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 800,
+  "h": 800,
+  "sharpness": 885,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 720,
+  "h": 720,
+  "sharpness": 1137,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 800,
+  "h": 800,
+  "sharpness": 576,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 800,
+  "h": 800,
+  "sharpness": 592,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 800,
+  "h": 800,
+  "sharpness": 533,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 800,
+  "h": 800,
+  "sharpness": 545,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m09",
+  "w": 800,
+  "h": 800,
+  "sharpness": 588,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m10",
+  "w": 800,
+  "h": 800,
+  "sharpness": 632,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m11",
+  "w": 800,
+  "h": 800,
+  "sharpness": 500,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m12",
+  "w": 800,
+  "h": 800,
+  "sharpness": 190,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 11
+ },
+ {
+  "key": "m13",
+  "w": 800,
+  "h": 800,
+  "sharpness": 290,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "IAW",
+  "dup_group": 11
+ },
+ {
+  "key": "m14",
+  "w": 800,
+  "h": 800,
+  "sharpness": 342,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 11
+ },
+ {
+  "key": "m15",
+  "w": 800,
+  "h": 800,
+  "sharpness": 321,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 11
+ },
+ {
+  "key": "m16",
+  "w": 800,
+  "h": 800,
+  "sharpness": 223,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 1,
+  "text": "?",
+  "dup_group": 11
+ },
+ {
+  "key": "m17",
+  "w": 560,
+  "h": 800,
+  "sharpness": 343,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "27CM | 18CM",
+  "dup_group": 16
+ }
+]

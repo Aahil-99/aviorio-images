@@ -1,0 +1,68 @@
+[
+ {
+  "key": "m01",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 1563,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 1710,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m03",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 1033,
+  "white_border": 0.02,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 352,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 1970,
+  "white_border": 0.03,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 290,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 5
+ }
+]
