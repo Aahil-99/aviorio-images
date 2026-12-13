@@ -1,0 +1,121 @@
+{
+ "product": "travertine-uplight-wall-sconce",
+ "product_id": "gid://shopify/Product/15397192171772",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "b3-1",
+ "images": [
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209583710460",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/78_6afd56da-1b42-41ff-84b4-4f6b0c8d501d.png?v=1790559708",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main",
+   "alt": "Travertine half-bowl wall sconce washing warm light up a plaster wall",
+   "review": true,
+   "output": "01-hero-m08.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209583677692",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/76_650977f6-3a76-42ff-9cdf-e8b93edec70b.png?v=1790559708",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Travertine wall sconce lit above a cane lounge chair and wall shelves",
+   "review": true,
+   "output": "02-in-room-m07.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209583743228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/81_407daece-5438-4921-a17e-2c9b7e012bca.png?v=1790559709",
+   "position": 3,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Travertine wall sconce lit above a linen sofa and side table",
+   "review": true,
+   "output": "03-in-room-m09.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209583481084",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Untitled_design_-_2025-10-03T064540.613.png?v=1790559708",
+   "position": 4,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Four travertine wall sconces lit in a row along a hallway above a bench",
+   "review": true,
+   "output": "04-in-room-m01.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209583612156",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/FED43334-204F-4AFA-9EBF-3C083132E444.png?v=1790559708",
+   "position": 5,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, grey stays",
+   "alt": "Travertine half-bowl wall sconce lit on a light grey wall",
+   "output": "05-hero-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209583644924",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/75_5e55ec62-1997-43c0-aae8-9bbf1920c1b9.png?v=1790559708",
+   "position": 6,
+   "role": "hero",
+   "action": "cream",
+   "call": "keep, cream",
+   "alt": "Travertine half-bowl wall sconce lit on a cream background",
+   "output": "06-hero-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209583546620",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Lighting_Living_Room_Bedroom_Kitchen_Dining_Bath_Decor_New_Arrivals_Sale_Lighting_All_lighting-related_products_Ceiling_Lights_Chandeliers_Pendant_Lights_Flush_Mounts_Wall_Lights_Wall.png?v=1790559708",
+   "position": 7,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Close-up of the porous beige travertine stone of the wall sconce",
+   "output": "07-detail-m03.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209583513852",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Lighting_Living_Room_Bedroom_Kitchen_Dining_Bath_Decor_New_Arrivals_Sale_Lighting_All_lighting-related_products_Ceiling_Lights_Chandeliers_Pendant_Lights_Flush_Mounts_Wall_Lights_Wall_d8c25717-124a-4e7a-b8df-36a9d661e2c7.png?v=1790559708",
+   "position": 8,
+   "role": "angle",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Two travertine wall sconces seen from the side, light going up the wall",
+   "review": true,
+   "output": "08-angle-m02.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209583579388",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Lighting_Living_Room_Bedroom_Kitchen_Dining_Bath_Decor_New_Arrivals_Sale_Lighting_All_lighting-related_products_Ceiling_Lights_Chandeliers_Pendant_Lights_Flush_Mounts_Wall_Lights_Wall_d6d23621-1858-464e-8931-a2938d4b4a79.png?v=1790559708",
+   "position": 0,
+   "role": "other",
+   "action": "cut",
+   "call": "cut H3: light shines down, the product is an uplight",
+   "review": true,
+   "review_no": 9
+  }
+ ]
+}
