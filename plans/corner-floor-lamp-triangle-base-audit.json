@@ -1,0 +1,138 @@
+{
+ "product": "corner-floor-lamp-triangle-base",
+ "product_id": "gid://shopify/Product/15398645268732",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46223843524860",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/main_a34d4698-94dc-48dc-b9ab-95ec10289a18.jpg?v=1790627274"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46223843557628",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life1_wm_1c5d6296-3e25-4adb-8d64-ca88a73d096c.jpg?v=1790627274"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46223843590396",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life2_wm_c48dbe98-f272-4a5a-892b-bb2710ea2a4b.jpg?v=1790627273"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46223843623164",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life3_wm_4223ef46-f6c7-4531-91d6-7f9ca9e7a33c.jpg?v=1790627272"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46223843655932",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life4_wm_73e8e0ca-0427-4d56-bec3-01eb9157d0c6.jpg?v=1790627273"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46223843688700",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/life5_wm_64b7fc8b-e420-4eb8-a1c7-24775f63def0.jpg?v=1790627273"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46223843754236",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/modern-corner-floor-lamp-black-ambient.webp?v=1790627274"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46223843787004",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner-floor-lamp-led-wall-reflection.webp?v=1790627272"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46223843819772",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/minimalist-corner-floor-lamp-living-room.webp?v=1790627272"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46223843852540",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/led-corner-floor-lamp-ambient-glow.webp?v=1790627273"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/46223843885308",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/modern-minimalist-led-corner-floor-lamp.webp?v=1790627273"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/46223843918076",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new1.jpg?v=1790627272"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/46223843983612",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new3.jpg?v=1790627272"
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/46223844016380",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new4.jpg?v=1790627272"
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/46223844049148",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new2.jpg?v=1790627272"
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/46223844114684",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Corner-new5.jpg?v=1790627272"
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/46223844147452",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner1.jpg?v=1790627273"
+  },
+  {
+   "key": "m18",
+   "media_id": "gid://shopify/MediaImage/46223844180220",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner2.jpg?v=1790627272"
+  },
+  {
+   "key": "m19",
+   "media_id": "gid://shopify/MediaImage/46223844212988",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_3.jpg?v=1790627272"
+  },
+  {
+   "key": "m20",
+   "media_id": "gid://shopify/MediaImage/46223844245756",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_2.jpg?v=1790627272"
+  },
+  {
+   "key": "m21",
+   "media_id": "gid://shopify/MediaImage/46223844278524",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_1.jpg?v=1790627272"
+  },
+  {
+   "key": "m22",
+   "media_id": "gid://shopify/MediaImage/46223844311292",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_sku_H145.jpg?v=1790627272"
+  },
+  {
+   "key": "m23",
+   "media_id": "gid://shopify/MediaImage/46223844344060",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_6.jpg?v=1790627272"
+  },
+  {
+   "key": "m24",
+   "media_id": "gid://shopify/MediaImage/46223844376828",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_7.jpg?v=1790627272"
+  },
+  {
+   "key": "m25",
+   "media_id": "gid://shopify/MediaImage/46223844409596",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_8.jpg?v=1790627272"
+  },
+  {
+   "key": "m26",
+   "media_id": "gid://shopify/MediaImage/46223844442364",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_9.jpg?v=1790627272"
+  }
+ ]
+}
