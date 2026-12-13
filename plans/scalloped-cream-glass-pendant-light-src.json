@@ -1,0 +1,88 @@
+{
+ "product": "scalloped-cream-glass-pendant-light",
+ "product_id": "gid://shopify/Product/15397190861052",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209567424764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/French_style_pendant_light_with_scalloped_cream_glass_shade_-_1.jpg?v=1790559595",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209567457532",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/French_style_pendant_light_with_scalloped_cream_glass_shade_-_2.jpg?v=1790559595",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209567490300",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/French_style_pendant_light_with_scalloped_cream_glass_shade_-_3.jpg?v=1790559595",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209567523068",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/French_style_pendant_light_with_scalloped_cream_glass_shade_-_4.jpg?v=1790559596",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209567555836",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/French_style_pendant_light_with_scalloped_cream_glass_shade_-_5.jpg?v=1790559595",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209567588604",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/French_style_pendant_light_with_scalloped_cream_glass_shade_-_6.webp?v=1790559596",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46780428517628",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/02c21b57-738d-4077-a030-08d3caa03077.png?v=1794684153",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46780428550396",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/71d96dab-6a0a-4684-9172-c5dfd4c250c8.png?v=1794684153",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46780428583164",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1e58f02a-2aee-4d71-9370-288e8e8b1322.png?v=1794684153",
+   "position": 9,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/47145528918268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/21fd26d5-4a70-4069-b5d7-1bdafe883d08_trans_7058c7a8-e442-4636-a237-2d27edbb506b.jpg?v=1796695145",
+   "position": 10,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}
