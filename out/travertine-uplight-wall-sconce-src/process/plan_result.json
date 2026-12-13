@@ -1,0 +1,98 @@
+{
+ "product": "travertine-uplight-wall-sconce",
+ "product_id": "gid://shopify/Product/15397192171772",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209583481084",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Untitled_design_-_2025-10-03T064540.613.png?v=1790559708",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209583513852",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Lighting_Living_Room_Bedroom_Kitchen_Dining_Bath_Decor_New_Arrivals_Sale_Lighting_All_lighting-related_products_Ceiling_Lights_Chandeliers_Pendant_Lights_Flush_Mounts_Wall_Lights_Wall_d8c25717-124a-4e7a-b8df-36a9d661e2c7.png?v=1790559708",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209583546620",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Lighting_Living_Room_Bedroom_Kitchen_Dining_Bath_Decor_New_Arrivals_Sale_Lighting_All_lighting-related_products_Ceiling_Lights_Chandeliers_Pendant_Lights_Flush_Mounts_Wall_Lights_Wall.png?v=1790559708",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209583579388",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Lighting_Living_Room_Bedroom_Kitchen_Dining_Bath_Decor_New_Arrivals_Sale_Lighting_All_lighting-related_products_Ceiling_Lights_Chandeliers_Pendant_Lights_Flush_Mounts_Wall_Lights_Wall_d6d23621-1858-464e-8931-a2938d4b4a79.png?v=1790559708",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209583612156",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/FED43334-204F-4AFA-9EBF-3C083132E444.png?v=1790559708",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209583644924",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/75_5e55ec62-1997-43c0-aae8-9bbf1920c1b9.png?v=1790559708",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "output": "06-src-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209583677692",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/76_650977f6-3a76-42ff-9cdf-e8b93edec70b.png?v=1790559708",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "output": "07-src-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209583710460",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/78_6afd56da-1b42-41ff-84b4-4f6b0c8d501d.png?v=1790559708",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "output": "08-src-m08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209583743228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/81_407daece-5438-4921-a17e-2c9b7e012bca.png?v=1790559709",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "output": "09-src-m09.jpg",
+   "review_no": 9
+  }
+ ]
+}
