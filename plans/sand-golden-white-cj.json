@@ -1,0 +1,22 @@
+{
+ "product": "sand-golden-white-cj",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/05/14/05/4f49c9ab-dcf7-41b1-a9eb-36f521967524_trans.jpeg",
+   "position": 1,
+   "role": "finish",
+   "action": "upscale",
+   "crop": [
+    139,
+    0,
+    735,
+    596
+   ],
+   "alt": "White sand art lamp with Golden Sands yellow sand lit cool white",
+   "call": "keep golden white"
+  }
+ ]
+}
