@@ -1,0 +1,21 @@
+{
+ "product": "corner-floor-lamp-triangle-base-fix",
+ "product_id": "gid://shopify/Product/15398645268732",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "b4-fix1",
+ "images": [
+  {
+   "key": "m24",
+   "media_id": "gid://shopify/MediaImage/46223844376828",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_7.jpg?v=1790627272",
+   "position": 6,
+   "role": "detail",
+   "action": "upscale",
+   "call": "keep, upscale, white stays (lamp glow on the floor)",
+   "alt": "White corner floor lamp triangle base seen from above on a cream background",
+   "output": "06-detail-m24.jpg",
+   "review_no": 1
+  }
+ ]
+}
