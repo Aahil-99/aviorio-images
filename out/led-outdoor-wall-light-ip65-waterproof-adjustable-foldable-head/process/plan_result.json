@@ -1,0 +1,105 @@
+{
+ "product": "led-outdoor-wall-light-ip65-waterproof-adjustable-foldable-head",
+ "product_id": "gid://shopify/Product/9408924123388",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "b4-2",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39723208376572",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S026f16edc07f4fe3927af5c2a1ce6056D.webp?v=1785281947",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main",
+   "alt": "White foldable LED outdoor wall light lit on a house wall at dusk",
+   "review": true,
+   "output": "01-hero-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39723208409340",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S88e02db198a747339717a35f130624e3o.webp?v=1785281947",
+   "position": 2,
+   "role": "feature",
+   "action": "upscale",
+   "call": "keep, upscale (sensor graphic is a feature, not an effect)",
+   "alt": "Black motion sensor outdoor wall light lit warm on a wall by a pool at dusk",
+   "review": true,
+   "output": "02-feature-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/47100394111228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/e193becb-90a0-4b3e-804f-c48e29f0b398_trans_26a4072f-8140-4229-96fb-3220d703b4b6.jpg?v=1796413196",
+   "position": 3,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays (lamp shadow on wall)",
+   "alt": "Size chart for the black motion sensor wall light, 20 cm wide and 21 cm tall",
+   "output": "03-dimensions-m06.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/47100394143996",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/9dad9f12-18a0-4883-8943-5cd3c6de71fd_trans_c50185e1-3490-457a-9737-65c375872d08.jpg?v=1796413196",
+   "position": 4,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Size chart for the white motion sensor wall light, 20 cm wide and 21 cm tall",
+   "output": "04-dimensions-m07.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39723208474876",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S72b55cf6414a405ba2cb6e30e26ccb7fs.webp?v=1785281947",
+   "position": 5,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Black always on outdoor wall light lit warm with its head size and tilt shown",
+   "output": "05-finish-m04.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39723208507644",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S0d086ac5ba794ca9ade392f01d01f934T.webp?v=1785281947",
+   "position": 6,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "White motion sensor outdoor wall light lit warm with its head size and tilt shown",
+   "output": "06-finish-m05.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39723208442108",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Se0eb57c636ba41b8b52a37cf362c75c4U.webp?v=1785281947",
+   "position": 7,
+   "role": "angle",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Black outdoor wall light with its head folded flat, tilted and straight",
+   "output": "07-angle-m03.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/47100394176764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/fddb2e68-a469-4f9d-b4dc-916da1fda13e_trans_819b623c-fffe-4621-a3c2-3776a311b8f8.jpg?v=1796413196",
+   "position": 0,
+   "role": "finish",
+   "action": "cut",
+   "call": "cut: 370 px, very soft, the same black light m04 shows",
+   "review_no": 8
+  }
+ ]
+}
