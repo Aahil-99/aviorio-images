@@ -72,9 +72,9 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/corner_detail_7.jpg?v=1790627272",
    "position": 6,
    "role": "detail",
-   "action": "upscale+cream_white",
-   "call": "keep, upscale, cream",
-   "alt": "White corner floor lamp triangle base seen from above on a cream background"
+   "action": "upscale",
+   "call": "keep, upscale, white stays (lamp glow on floor)",
+   "alt": "Corner floor lamp lit, close-up of the light bar meeting the triangle base"
   },
   {
    "key": "m25",
