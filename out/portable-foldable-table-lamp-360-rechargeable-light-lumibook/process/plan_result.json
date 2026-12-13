@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/9405209739516",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "b3-3",
+ "rerun": "b3-4",
  "images": [
   {
    "key": "m01",
@@ -113,9 +113,9 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/85ee7379-4812-42f0-88c4-f18858b7e067.jpg?v=1796062070",
    "position": 9,
    "role": "finish",
-   "action": "keep",
-   "call": "keep, grey stays",
-   "alt": "Walnut wood-grain book lamp opened and lit on a light grey background",
+   "action": "cream",
+   "call": "keep, cream (near-white grey reads as white)",
+   "alt": "Walnut wood-grain book lamp opened and lit on a cream background",
    "output": "09-finish-m10.jpg",
    "review_no": 9
   },
@@ -125,9 +125,9 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/007000d0-8e42-4323-a811-f34577a135c9.jpg?v=1796281723",
    "position": 10,
    "role": "finish",
-   "action": "keep",
-   "call": "keep, grey stays",
-   "alt": "Cherry wood-grain book lamp opened and lit on a light grey background",
+   "action": "cream",
+   "call": "keep, cream (near-white grey reads as white)",
+   "alt": "Cherry wood-grain book lamp opened and lit on a cream background",
    "output": "10-finish-m12.jpg",
    "review_no": 10
   },
@@ -137,9 +137,9 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8ca2df1c-b803-447e-9b1a-4e57042a1e1c.jpg?v=1796281723",
    "position": 11,
    "role": "finish",
-   "action": "keep",
-   "call": "keep, grey stays",
-   "alt": "Maple wood-grain book lamp opened and lit on a light grey background",
+   "action": "cream",
+   "call": "keep, cream (near-white grey reads as white)",
+   "alt": "Maple wood-grain book lamp opened and lit on a cream background",
    "output": "11-finish-m13.jpg",
    "review_no": 11
   },
