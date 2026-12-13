@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/9405212000508",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "b3-1",
+ "rerun": "b3-2",
  "images": [
   {
    "key": "m01",
@@ -50,8 +50,8 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_12f32dca-8ec9-4006-9ef7-da79bb2c0ca4.png?v=1785082273",
    "position": 4,
    "role": "dimensions",
-   "action": "cream_chart",
-   "call": "keep, cream",
+   "action": "cream_flat",
+   "call": "keep, cream (whole drawing)",
    "alt": "Size drawing of the wood-grain sconce, 25 cm tall, 10 cm wide, 13 cm deep",
    "output": "04-dimensions-m06.jpg",
    "review_no": 4
