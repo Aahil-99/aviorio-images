@@ -1,0 +1,56 @@
+{
+ "product": "solar-garden-lantern-leaf-pattern-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/02/27/03/93631bac-a60f-4a0e-8ae3-bf745b7ced20_trans.jpeg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2309875 photo",
+   "output": "01-src-g08.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/02/27/03/ddb0324e-af2c-437c-8bd2-fec9d4baf7e9_trans.jpeg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2309875 variant White (Ivory)",
+   "output": "02-src-g09.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/02/27/03/58443616-f718-4e7e-b2a3-a0f978667378_trans.jpeg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2309875 variant Black",
+   "output": "03-src-g10.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g11",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/02/27/03/747ceb56-4f61-4968-a138-329eb6046a52_trans.jpeg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2309875 variant Bronze",
+   "output": "04-src-g11.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g15",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/02/27/03/00fc35d4-001a-4dc3-bfd4-66889df215e0_trans.jpeg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2309875 description",
+   "output": "05-src-g15.jpg",
+   "review_no": 5
+  }
+ ]
+}

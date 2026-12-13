@@ -1,0 +1,106 @@
+{
+ "product": "led-linear-wall-light-black-rectangular-design-with-ip65-protection-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g19",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/07/c0f876a2-fecb-4a1c-b844-da86be782602_trans.jpeg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 variant Black 32cm",
+   "output": "01-src-g19.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g20",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/07/a448edbd-857c-4d90-aa1a-9328d51dd2f2_trans.jpeg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 variant Black 60cm",
+   "output": "02-src-g20.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g21",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/07/65994ab4-000c-4eef-ac0e-7da2f9e240c9_trans.jpeg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 variant Black 80cm",
+   "output": "03-src-g21.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g22",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/07/f4ceb09e-3cc8-47e7-ab49-5e898901febb_trans.jpeg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 variant Sensor 32cm",
+   "output": "04-src-g22.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g23",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/07/13adcea3-7c52-4dec-9011-5323e337b1b5_trans.jpeg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 variant Sensor 60cm",
+   "output": "05-src-g23.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g24",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/07/e46515dd-340b-481d-ace8-f42139128fc4_trans.jpeg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 variant Sensor 80cm",
+   "output": "06-src-g24.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "g25",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/10/db91a4d7-5dfc-46e6-9dab-7e6b43cbd009.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 photo",
+   "output": "07-src-g25.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "g26",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/10/b530f296-ee37-4117-850f-81f7d963d0b3.jpg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 photo",
+   "output": "08-src-g26.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "g31",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/07/4610efad-bc09-4b59-8c11-64f3b1b7ad18_trans.jpeg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 description",
+   "output": "09-src-g31.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "g35",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/07/07/e3799f8b-eb4f-4e7c-8a6a-3801d0c4369b_trans.jpeg",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD3043754 description",
+   "output": "10-src-g35.jpg",
+   "review_no": 10
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "product": "cordless-dome-table-lamp-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g18",
+   "url": "https://cf.cjdropshipping.com/25d9c17b-56bc-424e-8f8d-b9e848fc8f1d.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT1298364 variant Matte black Small",
+   "output": "01-src-g18.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g19",
+   "url": "https://cf.cjdropshipping.com/3adfcbcf-e4d1-4fea-a09a-600acefcc542.png",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT1298364 variant Gold Small (Brushed Brass)",
+   "output": "02-src-g19.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g20",
+   "url": "https://cf.cjdropshipping.com/0fcefb8f-9971-4cec-b19b-e53c24b2f61c.png",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT1298364 photo",
+   "output": "03-src-g20.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g22",
+   "url": "https://cf.cjdropshipping.com/2a08b447-dea5-4b35-a9a6-c25c943e28a4.png",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT1298364 photo",
+   "output": "04-src-g22.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g23",
+   "url": "https://cf.cjdropshipping.com/9cbec02b-c6fa-45b5-8622-b7cbef01c31d.png",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT1298364 variant Silver Small (Polished Chrome)",
+   "output": "05-src-g23.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g24",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/12/27/09/08ef0cc6-01a0-4146-ba1d-6a1d5ea27a5d.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT1298364 photo",
+   "output": "06-src-g24.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "g25",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/12/27/09/f4ef76fb-141d-4733-9d19-aec865326d91.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT1298364 photo",
+   "output": "07-src-g25.jpg",
+   "review_no": 7
+  }
+ ]
+}

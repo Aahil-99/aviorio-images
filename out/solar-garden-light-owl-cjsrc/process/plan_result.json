@@ -1,0 +1,66 @@
+{
+ "product": "solar-garden-light-owl-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g12",
+   "url": "https://cf.cjdropshipping.com/15696864/1812677362720.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZSNSN00366 photo",
+   "output": "01-src-g12.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g13",
+   "url": "https://cf.cjdropshipping.com/20200930/2695916306671.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZSNSN00366 variant 2PC Brown",
+   "output": "02-src-g13.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g14",
+   "url": "https://cf.cjdropshipping.com/20200930/820459498170.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZSNSN00366 variant 2PC White",
+   "output": "03-src-g14.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g15",
+   "url": "https://cf.cjdropshipping.com/15696864/5953073611212.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZSNSN00366 variant Brown",
+   "output": "04-src-g15.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g16",
+   "url": "https://cf.cjdropshipping.com/15696864/1991638318395.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZSNSN00366 variant White",
+   "output": "05-src-g16.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g21",
+   "url": "https://cf.cjdropshipping.com/16778016/1631583506582867968.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZSNSN00366 description",
+   "output": "06-src-g21.jpg",
+   "review_no": 6
+  }
+ ]
+}
