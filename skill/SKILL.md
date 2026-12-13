@@ -6,6 +6,7 @@ description: Optimizes one Aviorio product's image gallery (lamps, rugs and mats
 # Aviorio image optimizer
 
 Turns one product's gallery into sharp, real-looking photos in the order shoppers of that product type decide, at no cost, and changes the store only on Aahil's yes for that product.
+Order of skills: aviorio-product-checklist, then this skill, then aviorio-google-ads-scenes (Aahil, Dec 13).
 
 ## Steps
 ```
@@ -21,7 +22,7 @@ Turns one product's gallery into sharp, real-looking photos in the order shopper
 ```
 
 ### 1. Pull the product
-Shopify `graphql_query`: id, handle, title, status, description, variants (id, title, image id), and `media(first: 100)` with `id`, `alt`, `preview.image { url width height }`. Write `plans/<handle>-audit.json`:
+Shopify `graphql_query`: id, handle, title, status, description, variants (id, title, image id), and `media(first: 100)` with `id`, `alt`, `preview.image { url width height }`. Also read product metafield `aviorio.ads_scene_media_ids` (Google Ads scenes Aahil approved). Leave those media out of every cut, crop and recolour, and never give them an H-call. Write `plans/<handle>-audit.json`:
 `{"product": "<handle>", "product_id": "gid://...", "status": "DRAFT or ACTIVE", "mode": "audit", "variants": [{"id", "title", "media_id"}], "images": [{"key": "m01", "media_id", "url"}]}` with images in current order. Use the Shopify handle everywhere (plans, `out/`, decisions).
 
 ### 2. Audit on GitHub
@@ -69,7 +70,7 @@ Follow **Applying**.
 Good enough: a re-read shows the planned count, order, main photo, alt text and status, and **Variant photo check** passes on the live product. The product is not done until it passes.
 
 ### 8. Report
-Tell Aahil images before and after, what changed, which photo each option now opens on, what's still missing, and the product link. Nothing is spent.
+Tell Aahil images before and after, what changed, which photo each option now opens on, what's still missing, and the product link. Nothing is spent. List every product now live and optimized that has no Google Ads scene yet (empty `aviorio.ads_scene_media_ids`) as "ready for a scene", so he can run aviorio-google-ads-scenes on them (Aahil, Dec 13).
 
 ## Human checkpoints
 - Step 5: Aahil decides every photo.
@@ -80,6 +81,7 @@ Tell Aahil images before and after, what changed, which photo each option now op
 - No cap on photos. Every good photo stays (Aahil).
 - Never cut a good photo because a similar one exists. A duplicate is the same photo resized or recropped. Keep the sharpest copy. The same scene in two light colours is not a duplicate (see S5).
 - No generated scenes, relit photos, painted glow or new angles (Aahil, Nov 29). A real lit photo cut out onto the cream backdrop is fine: its glow is real. If he asks for a lifestyle scene, say generated scenes fail the fake-photo check and look for real photos instead (see More real photos).
+- Exception: a Google Ads scene Aahil approved (its MediaImage id is listed in product metafield `aviorio.ads_scene_media_ids`) is never cut, recropped, recoloured or moved by this skill. Keep it as the 2nd photo, or right after its variant's photo, and show it in the grid marked "approved scene, kept". Only Aahil can remove one (Dec 13).
 - No promo text, badges or watermarks on the main photo (Google Shopping rejects them).
 - Never point a variant at a photo of another finish. A size variant opens on a photo of its own size whenever the gallery has one (Aahil, Dec 7: clicking a size must move the gallery), so the shopper sees the gallery change. Only variants with no photo of their own size, and light-mode variants, share their size's photo or the main photo. If a variant has no photo of its own finish, list it in step 6 and look for one (see More real photos).
 - Never cut an image a variant uses until that variant points at its replacement. The exception: when a variant's only photo is cut off or otherwise bad, call it cut in the plan and flag it to Aahil by name in the grid reply and the preview ("Golden Sands white: its only photo is cut off on the left, cut it?"). He looks at it and decides, since it is rare (Aahil, Dec 13). Before asking, look for a whole photo of that exact version (CJ check, More real photos) so he can choose a replacement. Never keep a bad photo quietly to cover a variant: the Golden Sands white sand lamp photo was cut off on the left and showed a second size, and I kept it for that reason (Dec 13).
@@ -234,5 +236,6 @@ Shopify `graphql_mutation`, in this order:
 4. Order: `productReorderMedia` with each photo at plan position minus 1 (0-based, as strings). Wait for its job to finish.
 5. Alt on kept photos: `fileUpdate(files: [{id, alt}])` where it changed.
 6. Description: on his yes, apply the description changes from the preview with `productUpdate(product: {id, descriptionHtml})`, changing only those sentences, then re-read it.
-7. Re-read media and alt text and confirm. Then run **Variant photo check** step 3 on the live product. Use `mediaUserErrors` on `productReorderMedia` (`userErrors` there is deprecated and refused).
+7. Mark it optimized: `metafieldsSet(metafields: [{ownerId: <product id>, namespace: "aviorio", key: "images_optimized", type: "date", value: "<today YYYY-MM-DD>"}])`. aviorio-google-ads-scenes only takes products with this set or an applied plan in the repo (Aahil, Dec 13).
+8. Re-read media and alt text and confirm. Then run **Variant photo check** step 3 on the live product. Use `mediaUserErrors` on `productReorderMedia` (`userErrors` there is deprecated and refused).
 8. Draft products: read the last aviorio-product-checklist result for this product (don't run it here, and ask Aahil if you can't find one). If it hasn't passed, tell Aahil and stop before going live. If it passed, `productUpdate(product: {id, status: ACTIVE})`, `publishablePublish` to the sales channels his other active products use, and re-read status. Then run aviorio-product-checklist's after-publish checks for this product (C-10 when it was recorded as "after publish", and C-30 to C-33), and set its Product registry Checklist status to Live.

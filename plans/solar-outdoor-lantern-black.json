@@ -61,7 +61,7 @@
    "role": "lit",
    "action": "keep",
    "call": "keep",
-   "alt": "Two black solar lanterns glowing warm on a patio at dusk",
+   "alt": "Three black lanterns in three sizes glowing warm on a low wall at sunset",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317050108"
   },
@@ -69,10 +69,10 @@
    "key": "m04",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03-lit-m17.jpg?v=1795990048",
    "position": 3,
-   "role": "in-room",
+   "role": "lit",
    "action": "keep",
    "call": "keep",
-   "alt": "Black solar lantern lit warm on garden steps in the evening",
+   "alt": "Three black lanterns lit warm on a garden path by hydrangeas and patio chairs",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317082876"
   },
@@ -111,7 +111,7 @@
    "role": "lit",
    "action": "keep",
    "call": "keep, ask: top shows no solar panel",
-   "alt": "Black lantern glowing warm white on a stone path at night",
+   "alt": "Two black lanterns lit warm on a tiled patio beside rattan chairs",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317345020"
   },
@@ -122,7 +122,7 @@
    "role": "lit",
    "action": "keep",
    "call": "keep, ask: top shows no solar panel",
-   "alt": "Pair of black lanterns lit warm beside a front door",
+   "alt": "Two black lanterns lit warm on white garden steps beside hydrangeas",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317377788"
   },
@@ -133,7 +133,7 @@
    "role": "in-room",
    "action": "keep",
    "call": "keep, ask: top shows no solar panel",
-   "alt": "Black rectangular lantern lit warm on a wooden deck",
+   "alt": "Black lanterns unlit along stepping stones on a lawn in daylight",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317148412"
   },
@@ -141,10 +141,10 @@
    "key": "m08",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/07-unlit-m10.jpg?v=1795990048",
    "position": 9,
-   "role": "lit",
+   "role": "unlit",
    "action": "keep",
    "call": "keep",
-   "alt": "Black solar lantern lit warm on a garden wall at night",
+   "alt": "Tall black lantern unlit on grass beside a garden path",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317213948"
   },
@@ -155,7 +155,7 @@
    "role": "detail",
    "action": "keep",
    "call": "keep, ask: top shows no solar panel",
-   "alt": "Close view of the black lantern frame and frosted light column",
+   "alt": "Close view of the black lantern frame and frosted column on grass",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317246716"
   },
@@ -199,7 +199,7 @@
    "role": "lifestyle",
    "action": "keep",
    "call": "keep (your call Nov 29, real photo)",
-   "alt": "Black solar lantern lit on an outdoor table at night",
+   "alt": "Black lanterns lining a city terrace with umbrellas in daylight",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317476092"
   },
@@ -210,7 +210,7 @@
    "role": "lifestyle",
    "action": "keep",
    "call": "keep (your call Nov 29)",
-   "alt": "Black solar lantern unlit on a patio in daylight",
+   "alt": "Black lanterns lit along a pool deck with loungers at night",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317508860"
   },
