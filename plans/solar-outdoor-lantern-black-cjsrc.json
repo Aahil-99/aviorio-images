@@ -1,0 +1,78 @@
+{
+ "product": "solar-outdoor-lantern-black-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g22",
+   "url": "https://cf.cjdropshipping.com/quick/product/8f818f9b-3e60-4f63-8d34-c550d0463d81.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2084495 photo"
+  },
+  {
+   "key": "g23",
+   "url": "https://cf.cjdropshipping.com/quick/product/e6e4539f-04e6-440e-bbbe-1bbb41117dd6.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2084495 variant 42CM (Classic)"
+  },
+  {
+   "key": "g24",
+   "url": "https://cf.cjdropshipping.com/quick/product/3175a947-10b3-4cb3-834d-e3a7d91d1934.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2084495 photo"
+  },
+  {
+   "key": "g25",
+   "url": "https://cf.cjdropshipping.com/quick/product/fc85dd8b-b9c3-4816-a25e-f584acbd1742.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2084495 photo"
+  },
+  {
+   "key": "g26",
+   "url": "https://cf.cjdropshipping.com/quick/product/0a6d0a99-9da8-4816-a702-6e1829784fd2.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2084495 photo"
+  },
+  {
+   "key": "g28",
+   "url": "https://cf.cjdropshipping.com/quick/product/f3ed3667-5934-4032-947d-800c4f1dc8ad.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2084495 photo"
+  },
+  {
+   "key": "g29",
+   "url": "https://cf.cjdropshipping.com/quick/product/c8628ca7-bbea-479e-82a7-6401257b8a8c.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2084495 photo"
+  },
+  {
+   "key": "g32",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/29/07/887ecac5-7868-46c6-af2d-d92e05311e6a_trans.jpeg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2084495 variant 30CM (Petite)"
+  },
+  {
+   "key": "g45",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/04/07/6816a99d-59ab-40c7-ae28-523605c21d41_fine.jpeg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2447030 variant 60cm (Grand)"
+  }
+ ]
+}
