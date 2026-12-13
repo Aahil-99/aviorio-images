@@ -1,0 +1,144 @@
+{
+ "product": "portable-foldable-table-lamp-360-rechargeable-light-lumibook",
+ "product_id": "gid://shopify/Product/9405209739516",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "b3-1",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702690234620",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/13_5ed7b23d-7221-4052-bfe0-eed7e34d6dcb.webp?v=1785082233",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main",
+   "alt": "Foldable book lamp opened and lit warm on a wooden shelf beside a small vase",
+   "review": true
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702690267388",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/11_d28b841b-6f68-47ee-918d-9d2a07ad43eb.webp?v=1785082233",
+   "position": 2,
+   "role": "lit",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Book lamp opened into a square and lit warm beside a coffee grinder",
+   "review": true
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702690398460",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_078c4f07-d3f6-4223-b306-c21ecdbfb7bb.webp?v=1785082233",
+   "position": 3,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Book lamp lit warm on a bookshelf among stacked books",
+   "review": true
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702690300156",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/12_eec030d9-e31c-41b4-b371-3e20d31a1ea3.webp?v=1785082233",
+   "position": 4,
+   "role": "lit",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Two foldable book lamps lit warm, one opened fully into a round lantern",
+   "review": true
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702690332924",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/download_3_a83caaf8-89e9-4576-97bd-bbfde43ed5b0.png?v=1785082233",
+   "position": 5,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Book lamp lit warm on a bed beside a pillow, opened into a fan",
+   "review": true
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702690463996",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/501-1000_1_d2c2482a-7a4c-4824-9039-8915810794e5.png?v=1785082233",
+   "position": 6,
+   "role": "light colour",
+   "action": "cream_flood",
+   "call": "keep, cream",
+   "alt": "Maple wood-grain book lamp with its three light colours shown below"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702690496764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Tafellamp_LED_Boekdesign_Decoratief_Leeslamp.png?v=1785082233",
+   "position": 7,
+   "role": "light colour",
+   "action": "cream_flood",
+   "call": "keep, cream",
+   "alt": "Cherry wood-grain book lamp with its three light colours shown below"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702690365692",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/61rnOoQO-aL._AC_SL1000.jpg?v=1785082233",
+   "position": 8,
+   "role": "feature",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Book lamp opened into four shapes, from a half fan to a full circle"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/47007048139004",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/85ee7379-4812-42f0-88c4-f18858b7e067.jpg?v=1796062070",
+   "position": 9,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, grey stays",
+   "alt": "Walnut wood-grain book lamp opened and lit on a light grey background"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/47072948912380",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/007000d0-8e42-4323-a811-f34577a135c9.jpg?v=1796281723",
+   "position": 10,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, grey stays",
+   "alt": "Cherry wood-grain book lamp opened and lit on a light grey background"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/47072948945148",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8ca2df1c-b803-447e-9b1a-4e57042a1e1c.jpg?v=1796281723",
+   "position": 11,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, grey stays",
+   "alt": "Maple wood-grain book lamp opened and lit on a light grey background"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/47072948879612",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3c71c879-9e50-490a-81e2-80ea5ee27be8.jpg?v=1796281723",
+   "position": 12,
+   "role": "finish",
+   "action": "upscale+cream",
+   "call": "keep, upscale, cream",
+   "alt": "Ocean blue leather book lamp opened and lit on a cream background"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702690431228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/501-1000_1_4b8a04da-d809-413c-b34e-86e7770f6b1b.png?v=1785082233",
+   "position": 0,
+   "role": "other",
+   "action": "cut",
+   "call": "cut H2: pasted cutout on flat green, left edge cut off",
+   "review": true
+  }
+ ]
+}

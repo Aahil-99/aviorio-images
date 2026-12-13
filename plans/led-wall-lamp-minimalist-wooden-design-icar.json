@@ -1,0 +1,92 @@
+{
+ "product": "led-wall-lamp-minimalist-wooden-design-icar",
+ "product_id": "gid://shopify/Product/9405212000508",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "b3-1",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702698688764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_5b5a5be8-64c8-4061-9c0b-3fc273eeb61e.png?v=1785082272",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main",
+   "alt": "Dark walnut wood-grain wall sconce lit warm above a bed",
+   "review": true
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702698721532",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_9323da65-2de0-4ef3-9bee-3c4330433b2c.png?v=1785082272",
+   "position": 2,
+   "role": "lit",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Natural oak wood-grain wall sconce lit warm above a wooden headboard",
+   "review": true
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702698754300",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_de564adf-0844-4bbb-a3ec-5bf53294dc06.png?v=1785082272",
+   "position": 3,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Natural oak and dark walnut wall sconces side by side, both lit warm",
+   "review": true
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702698852604",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_12f32dca-8ec9-4006-9ef7-da79bb2c0ca4.png?v=1785082273",
+   "position": 4,
+   "role": "dimensions",
+   "action": "cream_chart",
+   "call": "keep, cream",
+   "alt": "Size drawing of the wood-grain sconce, 25 cm tall, 10 cm wide, 13 cm deep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702698787068",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_f7ab978c-ec88-4259-a784-41321cb76436.png?v=1785082272",
+   "position": 5,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Natural oak wood-grain wall sconce lit warm on a light grey wall"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702698819836",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_8a1e599b-e0b1-46b0-9037-209d499d7d5b.png?v=1785082273",
+   "position": 6,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Dark walnut wood-grain wall sconce lit warm on a light grey wall"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/47113221079292",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03e8a36b-b95e-4b0f-a37d-daee8608e5a2_trans_2816afa9-38c1-4bd5-ad22-a96e3f5ac1c0.jpg?v=1796499878",
+   "position": 7,
+   "role": "light colour",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Dark walnut wall sconce in daylight white, 25 cm tall"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/47113221112060",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/52ebf28e-ff42-440d-95e0-7e032834e469_trans_8a356fb1-b3aa-41ea-aadf-58999b538a75.jpg?v=1796499878",
+   "position": 8,
+   "role": "light colour",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Natural oak wall sconce in daylight white, 25 cm tall"
+  }
+ ]
+}
