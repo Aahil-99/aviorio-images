@@ -1,0 +1,33 @@
+{
+ "product": "glass-mushroom-table-lamp-chrome-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g16",
+   "url": "https://cf.cjdropshipping.com/quick/product/1e7f52c4-ce4b-4474-93e0-a9c1992c3e27.jpg",
+   "action": "keep",
+   "position": 1,
+   "role": "src",
+   "output": "01-src-g16.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g22",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/11/30/09/891e56e4-0004-4106-967d-f168598daa28_trans.jpeg",
+   "action": "keep",
+   "position": 2,
+   "role": "src",
+   "output": "02-src-g22.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g11",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/12/01/02/e3333c5d-2974-4a6a-a57b-70a0740b0de5.jpg",
+   "action": "keep",
+   "position": 3,
+   "role": "src",
+   "output": "03-src-g11.jpg",
+   "review_no": 3
+  }
+ ]
+}
