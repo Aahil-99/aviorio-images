@@ -1,0 +1,181 @@
+{
+ "product": "led-table-lamp-360-rotating-acrylic-design-with-coloured-sand-quicksand",
+ "product_id": "gid://shopify/Product/9405208559868",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "b4-1",
+ "images": [
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702685450492",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S60f8117a55c642989cc383801d690cdfk-683667.jpg?v=1785082211",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep, main, upscale",
+   "alt": "Black sand art lamp with red sand lit warm on a desk beside an open book",
+   "review": true
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702685483260",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8c41cb6e6bfb79dd92c707154b8ab364_720x_458633f8-bd6b-414b-9dfa-199300abdceb-122067.jpg?v=1785082212",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "White sand art lamp with blue sand lit on a desk by a sunny window",
+   "review": true
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/47112862007548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/a1bc3a02-ec13-4e57-bb3a-6dd8edaf82b3_trans_867f90d3-b4cc-46df-a041-54b04965ce12.jpg?v=1796492801",
+   "position": 3,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays, original shape",
+   "alt": "Golden sand art lamp on a white frame, 27 cm tall and 18 cm wide"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/39702685712636",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S02a673b0a23c418d879f4927433397672-521918.jpg?v=1785082212",
+   "position": 4,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Black sand art lamp with Desert Ember red sand lit warm"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702685581564",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S313fe1cad9cc488fba3bfe71f1a05baat-679738.jpg?v=1785082211",
+   "position": 5,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Black sand art lamp with Amethyst purple sand lit warm"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702685614332",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S9dbde914a9db4049ba8f4c7865b6e7e7J-759076.jpg?v=1785082211",
+   "position": 6,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Black sand art lamp with Ocean blue sand lit warm"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702685647100",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sb65359d191014fb4920b0a43190cba90V-779817.jpg?v=1785082212",
+   "position": 7,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Black sand art lamp with Emerald green sand lit warm"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/39702685679868",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Se43235746a5745d29d625a75b2ea27e7f-925072.jpg?v=1785082212",
+   "position": 8,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "Black sand art lamp with Obsidian black and gold sand lit warm"
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/39702685876476",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S665d89e8e7b344f0b940dc37e2c349044.jpg?v=1785082211",
+   "position": 9,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "White sand art lamp with Desert Ember red sand lit cool white"
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/39702685843708",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S8dced43ea5e547acb1e919b059541d7dT.jpg?v=1785082212",
+   "position": 10,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "White sand art lamp with Amethyst purple sand lit cool white"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/39702685745404",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S34951e0a4f484a3eb61a1b472c2d789bz-617119.jpg?v=1785082211",
+   "position": 11,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "White sand art lamp with Ocean blue sand lit cool white"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/39702685778172",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S7b68e2e95ad94f1d9a431d0770878925u-296934.jpg?v=1785082212",
+   "position": 12,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "White sand art lamp with Emerald green sand lit cool white"
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/39702685810940",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S2249505dbff342f0917713ff7230da26R.jpg?v=1785082211",
+   "position": 13,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays",
+   "alt": "White sand art lamp with Obsidian dark sand lit cool white"
+  },
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702685384956",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S3605792727ed409697712a85ad15d219P-251532.jpg?v=1785082211",
+   "position": 0,
+   "role": "other",
+   "action": "cut",
+   "call": "cut H3: two-arc frame, not the lamp sold",
+   "review": true
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702685417724",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/rty67ui89o0p-390919.jpg?v=1785082211",
+   "position": 0,
+   "role": "other",
+   "action": "cut",
+   "call": "cut H3: two-arc frame, not the lamp sold",
+   "review": true
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702685516028",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sf718b6af09fb4f44bfcab7341009237dD-790491.jpg?v=1785082212",
+   "position": 0,
+   "role": "other",
+   "action": "cut",
+   "call": "cut H3: two-arc frame, not the lamp sold",
+   "review": true
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702685548796",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S6fa93df3d1b24996871b05956a139029y-712428.jpg?v=1785082212",
+   "position": 0,
+   "role": "other",
+   "action": "cut",
+   "call": "cut H3: two-arc frame, not the lamp sold",
+   "review": true
+  }
+ ]
+}

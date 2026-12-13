@@ -1,0 +1,211 @@
+{
+ "product": "led-exterior-porch-light-fixture-modern-die-cast-aluminum-ip65-waterproof-two-color-temperatures",
+ "product_id": "gid://shopify/Product/9438664360188",
+ "status": "ACTIVE",
+ "mode": "process",
+ "rerun": "b4-1",
+ "images": [
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/39901307928828",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-minimalist-white-wall.jpg?v=1787375958",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep, main, upscale",
+   "alt": "Black LED porch light bar lit warm on a white wall beside a garden patio",
+   "review": true
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/39901308027132",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-house-number.jpg?v=1787375958",
+   "position": 2,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Black LED porch light bar lit warm above wooden house numbers at dusk",
+   "review": true
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39901307764988",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_04d1170e-fe95-45e9-92c0-cbfa4cdebabe.webp?v=1787375958",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Two black LED light bars lit warm above a grey garage door at dusk",
+   "review": true
+  },
+  {
+   "key": "m19",
+   "media_id": "gid://shopify/MediaImage/39901308223740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-size-options.jpg?v=1787375958",
+   "position": 4,
+   "role": "dimensions",
+   "action": "upscale+cream_flood",
+   "call": "keep, upscale, cream",
+   "alt": "Size chart of the four porch light bar lengths, 7.9, 11.8, 19.7 and 31.5 in"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/39901307961596",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-modern-wood-door.jpg?v=1787375958",
+   "position": 5,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Black LED porch light bar lit warm above a wooden front door",
+   "review": true
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/39901307994364",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-linear-double-door.jpg?v=1787375958",
+   "position": 6,
+   "role": "unlit",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Black LED porch light bar switched off above a grey front door",
+   "review": true
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/39901308092668",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-single-mounted.jpg?v=1787375958",
+   "position": 7,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, upscale, grey stays (light on wall)",
+   "alt": "Long black LED light bar lit warm on a light grey wall"
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/39901308158204",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/close-up-exterior-porch-light-fixtures-isolated-black.jpg?v=1787375958",
+   "position": 8,
+   "role": "detail",
+   "action": "upscale+cream",
+   "call": "keep, upscale, cream",
+   "alt": "Close-up of the black porch light bar housing and glass diffuser"
+  },
+  {
+   "key": "m18",
+   "media_id": "gid://shopify/MediaImage/39901308190972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-isolated-black.jpg?v=1787375958",
+   "position": 9,
+   "role": "detail",
+   "action": "upscale+cream",
+   "call": "keep, upscale, cream",
+   "alt": "Black LED porch light bar lit warm on a cream background"
+  },
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39901307633916",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixture-black-rectangular.jpg?v=1787375958",
+   "position": 10,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Black LED porch light bar lit warm on a white wall by a glass balcony",
+   "review": true
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39901307896060",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-black-side-door.jpg?v=1787375958",
+   "position": 11,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Black LED porch light bar lit warm on a white wall beside a porthole door",
+   "review": true
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39901307666684",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixture-modern-entry-wall.jpg?v=1787375958",
+   "position": 12,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Black LED light bar lit on a grey garden wall beside a metal gate",
+   "review": true
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39901307699452",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixture-front-entry.jpg?v=1787375958",
+   "position": 13,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Black LED light bar lit on a white entry wall beside a fern and lavender",
+   "review": true
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39901307732220",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-patio-doors.webp?v=1787375958",
+   "position": 14,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Two black LED light bars lit warm beside a patio door with white chairs",
+   "review": true
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39901307797756",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-rectangular-garden.jpg?v=1787375958",
+   "position": 15,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Black LED light bar lit warm on a white wall above a wooden deck at dusk",
+   "review": true
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39901307830524",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-rectangular-garage.jpg?v=1787375958",
+   "position": 16,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Long black LED light bar lit above an open garage with a silver car",
+   "review": true
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/39901308059900",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-modern-glass-door.jpg?v=1787375958",
+   "position": 17,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, upscale",
+   "alt": "Long black LED light bar lit warm above glass doors at night",
+   "review": true
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39901307863292",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-rectangular-front-door.jpg?v=1787375958",
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "call": "cut H1: housing lit evenly while the scene is dark, soft",
+   "review": true
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/39901308125436",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/exterior-porch-light-fixtures-led-detail.jpg?v=1787375958",
+   "position": 0,
+   "role": "detail",
+   "action": "cut",
+   "call": "cut: shows a white housing and a sensor no variant offers"
+  }
+ ]
+}
