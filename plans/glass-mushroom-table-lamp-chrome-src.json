@@ -1,0 +1,64 @@
+{
+ "product": "glass-mushroom-table-lamp-chrome-src",
+ "product_id": "gid://shopify/Product/15397196431612",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209636892924",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-5.png?v=1790560096",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209636925692",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-1.png?v=1790560096",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209636958460",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-2.png?v=1790560096",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209636991228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-3.png?v=1790560096",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209637023996",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-4.png?v=1790560096",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209637056764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Screenshot2023-04-18at2.54.13PM.jpg?v=1790560096",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/47072874791164",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/34f49e59-9f1a-4de5-a06d-f84dcdef0452.jpg?v=1796281598",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}
