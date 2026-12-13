@@ -1,0 +1,43 @@
+{
+ "product": "solar-garden-light-owl",
+ "product_id": "gid://shopify/Product/9405208101116",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702683025660",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_1e8eb68b-8c7c-43eb-ba37-d5dbf21345f4.png?v=1785082203"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702683058428",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_9636d8c7-f84d-4def-a9d6-302af827bb53.png?v=1785082204"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702683091196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_f8c024a1-f867-43e7-bbf7-68768ca71715.png?v=1785082203"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702683123964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_ea8090cc-95b0-488d-815b-f2a56987b47e.png?v=1785082204"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702683156732",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_b4e9e2b1-ff2b-4b9c-8249-02d064ca734d.png?v=1785082204"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/47239202177276",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5953073611212.jpg?v=1796961844"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/47239202210044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-owl-brown-2pc-src_1010e7ec-993d-407c-a041-6b8a213cd49a.jpg?v=1796961844"
+  }
+ ]
+}

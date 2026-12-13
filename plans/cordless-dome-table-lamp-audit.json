@@ -1,0 +1,53 @@
+{
+ "product": "cordless-dome-table-lamp",
+ "product_id": "gid://shopify/Product/15398639010044",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46223807742204",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/luna-dome-shaped-table-lamp-4.png?v=1790627087"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46223807774972",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug21_2026_01_45_01PM.png?v=1790627086"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46223807807740",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug21_2026_01_40_26PM.png?v=1790627087"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46223807840508",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Jul30_2026_09_34_58AM.png?v=1790627087"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46223807873276",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/luna-dome-shaped-table-lamp-3.png?v=1790627086"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46223807906044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/luna-dome-shaped-table-lamp-1.png?v=1790627087"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46223807938812",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/luna-dome-shaped-table-lamp-2.png?v=1790627087"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46223807971580",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/luna-dome-shaped-table-lamp-6.png?v=1790627087"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46223808004348",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/luna-dome-shaped-table-lamp-5.png?v=1790627086"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "product": "solar-garden-lantern-leaf-pattern",
+ "product_id": "gid://shopify/Product/9408924254460",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39904917848316",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Gemini_Generated_Image_keg699keg699keg6.jpg?v=1787458774"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/47292883304700",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/7010806364071221514.jpg?v=1797201871"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39723209359612",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/leuchtende_keramiklaterne_vorne_Crystalli2621.png?v=1785281951"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39723209326844",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/leuchtende_keramiklaterne_vorne_Crystalli1539_764dfd56-4e54-461b-9422-9ad8ec28c531.png?v=1785281951"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39723209425148",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/leuchtende_keramiklaterne_vorne_Crystalli2621_16425feb-8f3e-496a-ba1e-7251bbbff06d.png?v=1785281951"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/47242393747708",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/086bd6ea-560c-438f-ae6f-e88d0b526866_trans.jpg?v=1796969164"
+  }
+ ]
+}
