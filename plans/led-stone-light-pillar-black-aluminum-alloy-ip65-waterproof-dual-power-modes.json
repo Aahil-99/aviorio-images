@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/9438665834748",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "b3-1",
+ "rerun": "b3-2",
  "images": [
   {
    "key": "m01",
@@ -44,9 +44,15 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/stone-light-pillar-dimension-diagram-various-sizes-installation-reference.jpg?v=1787376143",
    "position": 4,
    "role": "dimensions",
-   "action": "cream_chart",
-   "call": "keep, cream",
-   "alt": "Size chart for the solar post lantern, 7.3 in wide, 14 in tall, 6.1 in base"
+   "action": "cream_mirror",
+   "call": "keep, cream (mirror, no white rim)",
+   "alt": "Size chart for the solar post lantern, 7.3 in wide, 14 in tall, 6.1 in base",
+   "product_box": [
+    258,
+    168,
+    605,
+    725
+   ]
   },
   {
    "key": "m07",
