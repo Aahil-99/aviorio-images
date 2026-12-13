@@ -1,0 +1,145 @@
+[
+ {
+  "key": "m01",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 401,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 311,
+  "white_border": 0.0,
+  "blown": 0.12,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 238,
+  "white_border": 0.0,
+  "blown": 0.24,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 800,
+  "h": 800,
+  "sharpness": 104,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "W",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 1558,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 324,
+  "white_border": 0.0,
+  "blown": 0.05,
+  "text_boxes": 3,
+  "text": "LE CAFE C'EST PAS SORCIER | ATRAVERS | 102",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 1080,
+  "h": 1080,
+  "sharpness": 513,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ },
+ {
+  "key": "m08",
+  "w": 1080,
+  "h": 1080,
+  "sharpness": 486,
+  "white_border": 0.58,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 7
+ },
+ {
+  "key": "m09",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 514,
+  "white_border": 0.58,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 8
+ },
+ {
+  "key": "m10",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 838,
+  "white_border": 0.94,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 9
+ },
+ {
+  "key": "m11",
+  "w": 800,
+  "h": 800,
+  "sharpness": 103,
+  "white_border": 1.0,
+  "blown": 0.03,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 10
+ },
+ {
+  "key": "m12",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 690,
+  "white_border": 0.96,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 11
+ },
+ {
+  "key": "m13",
+  "w": 1000,
+  "h": 1000,
+  "sharpness": 112,
+  "white_border": 0.09,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 12
+ }
+]
