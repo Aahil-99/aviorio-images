@@ -1,0 +1,68 @@
+[
+ {
+  "key": "m01",
+  "w": 1024,
+  "h": 1024,
+  "sharpness": 701,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1024,
+  "h": 1024,
+  "sharpness": 676,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 810,
+  "h": 810,
+  "sharpness": 1011,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 810,
+  "h": 810,
+  "sharpness": 1166,
+  "white_border": 0.0,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m05",
+  "w": 810,
+  "h": 810,
+  "sharpness": 1011,
+  "white_border": 0.0,
+  "blown": 0.02,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m06",
+  "w": 800,
+  "h": 800,
+  "sharpness": 493,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 5
+ }
+]

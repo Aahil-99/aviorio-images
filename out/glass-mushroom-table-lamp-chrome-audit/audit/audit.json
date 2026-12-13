@@ -1,0 +1,79 @@
+[
+ {
+  "key": "m01",
+  "w": 1254,
+  "h": 1254,
+  "sharpness": 516,
+  "white_border": 0.0,
+  "blown": 0.06,
+  "text_boxes": 2,
+  "text": "A DEMOCRACYOFIMAGERY | JasonSchmidt",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 1254,
+  "h": 1254,
+  "sharpness": 424,
+  "white_border": 0.0,
+  "blown": 0.07,
+  "text_boxes": 2,
+  "text": "GATHER | gestalten",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 1254,
+  "h": 1254,
+  "sharpness": 281,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 1254,
+  "h": 1254,
+  "sharpness": 631,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 3
+ },
+ {
+  "key": "m05",
+  "w": 1254,
+  "h": 1254,
+  "sharpness": 504,
+  "white_border": 0.0,
+  "blown": 0.03,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 4
+ },
+ {
+  "key": "m06",
+  "w": 1648,
+  "h": 1594,
+  "sharpness": 254,
+  "white_border": 0.0,
+  "blown": 0.09,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 5
+ },
+ {
+  "key": "m07",
+  "w": 800,
+  "h": 800,
+  "sharpness": 296,
+  "white_border": 0.05,
+  "blown": 0.01,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 6
+ }
+]
