@@ -1,0 +1,138 @@
+{
+ "product": "led-linear-wall-light-black-rectangular-design-with-ip65-protection-src",
+ "product_id": "gid://shopify/Product/9438654759164",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39901277749500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/led-linear-wall-light-above-wooden-front-door.jpg?v=1787374923",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39901277782268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/led-linear-wall-light-stone-entryway-installation.jpg?v=1787374923",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39901277815036",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/led-linear-wall-light-above-glass-doors.jpg?v=1787374923",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39901277847804",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/black-led-linear-wall-light-over-entry-door.jpg?v=1787374923",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39901277880572",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/minimalist-led-linear-wall-light-textured-wall.jpg?v=1787374923",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39901277913340",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/led-linear-wall-light-residential-entrance.jpg?v=1787374923",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "output": "06-src-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39901277946108",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/weatherproof-led-linear-wall-light-outdoor.jpg?v=1787374923",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "output": "07-src-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39901277978876",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/led-linear-wall-light-modern-house-entrance.jpg?v=1787374923",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "output": "08-src-m08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39901278011644",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/close-up-led-linear-wall-light-black.jpg?v=1787374923",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "output": "09-src-m09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/39901278044412",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/angled-led-linear-wall-light-slim-profile.jpg?v=1787374923",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "output": "10-src-m10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/39901278077180",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/compact-led-linear-wall-light-rectangular.jpg?v=1787374923",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "output": "11-src-m11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/39901278109948",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/modern-led-linear-wall-light-product-shot.jpg?v=1787374923",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "output": "12-src-m12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/39901278142716",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/led-linear-wall-light-size-dimensions-diagram.jpg?v=1787374923",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "output": "13-src-m13.jpg",
+   "review_no": 13
+  }
+ ]
+}
