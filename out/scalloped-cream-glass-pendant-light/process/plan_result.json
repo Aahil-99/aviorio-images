@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/15397190861052",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "b3-1",
+ "rerun": "b3-5",
  "images": [
   {
    "key": "m01",
@@ -50,10 +50,11 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/21fd26d5-4a70-4069-b5d7-1bdafe883d08_trans_7058c7a8-e442-4636-a237-2d27edbb506b.jpg?v=1796695145",
    "position": 4,
    "role": "dimensions",
-   "action": "upscale",
+   "action": "upscale+cream_white",
    "call": "keep, upscale, grey stays",
    "alt": "Milk white scalloped glass pendant, 25 cm wide and 18 cm tall",
    "output": "04-dimensions-m10.jpg",
+   "edge_check": "look: 31% of the short side has no edge in the photo",
    "review_no": 4
   },
   {

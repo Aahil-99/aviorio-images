@@ -3,7 +3,7 @@
  "product_id": "gid://shopify/Product/9438665834748",
  "status": "ACTIVE",
  "mode": "process",
- "rerun": "b3-3",
+ "rerun": "b3-5",
  "images": [
   {
    "key": "m01",
@@ -185,66 +185,66 @@
    "review_no": 14
   },
   {
-   "key": "m08",
-   "media_id": "gid://shopify/MediaImage/39901311762684",
-   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/stone-light-pillar-black-lantern-elegant-lighting-waterfront.jpg?v=1787376144",
-   "position": 15,
-   "role": "lit",
-   "action": "upscale",
-   "call": "keep, upscale",
-   "alt": "Two solar post lanterns lit on concrete gate pillars at night",
-   "review": true,
-   "output": "15-lit-m08.jpg",
-   "review_no": 15
-  },
-  {
-   "key": "m11",
-   "media_id": "gid://shopify/MediaImage/39901311860988",
-   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/stone-light-pillar-black-lantern-pathway-illumination-lake.jpg?v=1787376144",
-   "position": 16,
-   "role": "in-room",
-   "action": "upscale",
-   "call": "keep, upscale",
-   "alt": "Three solar post lanterns lit along fence pillars by a pool at dusk",
-   "review": true,
-   "output": "16-in-room-m11.jpg",
-   "review_no": 16
-  },
-  {
-   "key": "m12",
-   "media_id": "gid://shopify/MediaImage/39901311893756",
-   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/stone-light-pillar-black-lantern-soft-light-garden.jpg?v=1787376144",
-   "position": 17,
-   "role": "in-room",
-   "action": "upscale",
-   "call": "keep, upscale",
-   "alt": "Four solar post lanterns lit on tall fence pillars at dusk",
-   "review": true,
-   "output": "17-in-room-m12.jpg",
-   "review_no": 17
-  },
-  {
    "key": "m18",
    "media_id": "gid://shopify/MediaImage/47072940327164",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/76a6b583-63d7-4d99-a1b1-5f7dae237a6c.jpg?v=1796281719",
-   "position": 18,
+   "position": 15,
    "role": "finish",
    "action": "upscale+cream",
    "call": "keep, upscale, cream",
    "alt": "Antique bronze post lantern with clear glass on a cream background",
-   "output": "18-finish-m18.jpg",
-   "review_no": 18
+   "output": "15-finish-m18.jpg",
+   "review_no": 15
   },
   {
    "key": "m19",
    "media_id": "gid://shopify/MediaImage/47072940359932",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c9fcedca-6d4f-43f2-b42f-81963cc99b59.jpg?v=1796281719",
-   "position": 19,
+   "position": 16,
    "role": "finish",
-   "action": "upscale",
+   "action": "upscale+cream_white",
    "call": "keep, upscale, grey stays",
-   "alt": "Satin white post lantern with clear glass on a light grey background",
-   "output": "19-finish-m19.jpg",
+   "alt": "Satin white post lantern with clear glass on a cream background",
+   "output": "16-finish-m19.jpg",
+   "review_no": 16
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39901311762684",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/stone-light-pillar-black-lantern-elegant-lighting-waterfront.jpg?v=1787376144",
+   "position": 0,
+   "role": "lit",
+   "action": "cut",
+   "call": "keep, upscale",
+   "alt": "Two solar post lanterns lit on concrete gate pillars at night",
+   "review": true,
+   "aahil": "cut: lantern looks pasted in, fake lighting",
+   "review_no": 17
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/39901311860988",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/stone-light-pillar-black-lantern-pathway-illumination-lake.jpg?v=1787376144",
+   "position": 0,
+   "role": "in-room",
+   "action": "cut",
+   "call": "keep, upscale",
+   "alt": "Three solar post lanterns lit along fence pillars by a pool at dusk",
+   "review": true,
+   "aahil": "cut: lantern looks pasted in, fake lighting",
+   "review_no": 18
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/39901311893756",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/stone-light-pillar-black-lantern-soft-light-garden.jpg?v=1787376144",
+   "position": 0,
+   "role": "in-room",
+   "action": "cut",
+   "call": "keep, upscale",
+   "alt": "Four solar post lanterns lit on tall fence pillars at dusk",
+   "review": true,
+   "aahil": "cut: lantern looks pasted in, fake lighting",
    "review_no": 19
   }
  ]
