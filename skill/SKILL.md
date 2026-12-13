@@ -1,6 +1,6 @@
 ---
 name: aviorio-image-optimizer
-description: Optimizes one Aviorio product's image gallery (lamps, rugs and mats, towel warmers, decor, kitchen, outdoor living, clothing) as the final step of adding a product. Audits every image for free on GitHub, cuts low-quality and fake-looking photos (Aahil confirms every photo in a numbered grid), keeps every good photo, upscales or cleans weak ones, picks a close-up, well-lit real photo as the main photo (or puts a real product shot on cream when none fits), orders the gallery, writes alt text, shows a before/after, and only after Aahil's yes applies it and sets the product live. Use when Aahil says optimize images, clean up photos, fix the gallery, or finish or launch a product.
+description: Optimizes one Aviorio product's image gallery (lamps, rugs and mats, towel warmers, decor, kitchen, outdoor living, clothing) as the final step of adding a product. Audits every image for free on GitHub, checks every photo against the linked CJ listing, cuts low-quality, fake-looking and not-what-ships photos (Aahil confirms every photo in a numbered grid), keeps every good photo, upscales or cleans weak ones, picks a close-up, well-lit real photo as the main photo (or puts a real product shot on cream when none fits), orders the gallery, writes alt text, shows a before/after, and only after Aahil's yes applies it and sets the product live. Use when Aahil says optimize images, clean up photos, fix the gallery, or finish or launch a product.
 ---
 
 # Aviorio image optimizer
@@ -11,6 +11,7 @@ Turns one product's gallery into sharp, real-looking photos in the order shopper
 ```
 - [ ] 1. Pull the product
 - [ ] 2. Audit on GitHub
+- [ ] 2b. CJ check (what actually ships)
 - [ ] 3. Grade every image
 - [ ] 4. Write the process plan
 - [ ] 5. Review grid (Aahil sees every photo)
@@ -28,6 +29,10 @@ Commit the plan to `Aahil-99/aviorio-images` (attach with add_repo, git push). T
 - audit.json per image: `w`, `h`, `sharpness`, `white_border`, `blown`, `text_boxes` (a count of text spots), `text`, `dup_group`.
 - `status.txt` says failed: read the Actions job log (usually a dead image link), fix the plan, recommit.
 - Then read `examples/decisions.jsonl` and open a few photos Aahil cut, so your eye matches his.
+
+### 2b. CJ check (what actually ships)
+Follow **CJ check**. Run it before grading so every call is made against what CJ ships (Aahil, Dec 13).
+Good enough: you know the product's CJ listing and each variant's CJ variant (or that it has none), and you have looked at CJ's photos next to the store's.
 
 ### 3. Grade every image
 Read the product's `productType` and find its row in **Product types** (lamps use Deciding 5, 7 and 8 as written). Give each image a role and a grade using **Grading**. Run **Fake-photo check** on every image with a background (anything that isn't plain studio, white or a diagram). Judge at full size by opening its CDN url, never from the contact sheet.
@@ -52,6 +57,7 @@ Show Aahil the preview with:
 - one line per change ("6 upscaled 4x from 480 px. 11 cut: German text.")
 - the alt text list
 - the description changes the photos call for (Hard rules: the image is king), old and new wording
+- the **CJ check** result: the CJ listing, which store photos or charts don't match what CJ ships and what you did, and any CJ photo added
 - the variant table from **Variant photo check** (each option, the photo it opens, and whether it was already right before)
 - essential shots still missing and any variant without a photo of its own finish
 - over about 20 photos, the extras, for him to choose
@@ -96,10 +102,26 @@ Every change to the skill text or code is made in both and pushed to GitHub in t
 ## Routing
 | Step | Section |
 |---|---|
+| 2b | CJ check |
 | 3 | Product types, Grading, Fake-photo check |
 | 4 | Deciding, Product types, More real photos, Alt text |
 | 4, 6, 7 | Variant photo check |
 | 7 | Applying |
+
+## CJ check
+Every photo, chart and spec must match the product CJ actually ships (Aahil, Dec 13: older products were imported before the current POKY skills and research bot, so their galleries were never checked against CJ). Cloud only: Google Sheets, the CJ connector and GitHub. No browser, no paid calls.
+1. Find the link. Sourcing Map (sheet `1481hAE96515QXvd_SpNjD77B3p7Og6z94kMkwF_r4KA`): `Product registry` row whose column A is the Shopify product id gives the CJ listing (H), image test evidence (I) and links confirmed (J). `Variant links` rows for the same product id give each variant's route, CJ variant SKU and vid. Shopify metafields alone are not enough: the sand lamp was linked in the Sourcing Map with nothing in Shopify (Dec 13). Never run a new CJ image search here: that runs once per product, in the checklist or research bot.
+2. No CJ listing on record (or route DF or none for every variant): skip the rest, grade from photos and the description as before, and say "No CJ link on record" in the preview.
+3. Read CJ: `get_product_detail` with `productSku` = the listing. Note `description` (dimensions, specs, packing list), every variant (`variantKey`, `variantImage`) and every image in `productImage` and the description's `<img>` links.
+4. Look at them on GitHub, since CJ's image host is blocked here: write `plans/<handle>-cj.json` with `"mode": "grid"`, store photos first as `s01`, `s02`... (`"call": "ask store photo 3"`) then CJ photos as `c01`... with a call naming what each shows (`"keep CJ White Yellow"`, `"keep CJ 2PCS pack"`, `"keep CJ description"`). Commit and read `out/<handle>-cj/grid/review_grid.jpg`.
+5. Compare and act, writing each finding into the plan's calls:
+   - A store photo that shows something no linked CJ variant ships (another colour, frame, size, part or pack count): cut it (`cut not CJ`), unless a store variant that is sold out or routed elsewhere sells exactly that, then say so.
+   - A size chart or spec photo whose figures differ from CJ's listed dimensions or specs: CJ decides (Aahil, Dec 13: consult the CJ link). If CJ has its own chart with the right figures, add it and cut the wrong one. Otherwise call the chart `ask` with both figures and use CJ's figure in the description change. With no CJ link, the image-is-king rule still decides.
+   - CJ's own text and CJ's own chart disagree (sand lamp: text 28 x 17 cm, chart 27 x 18 cm, Dec 13): change nothing, show Aahil both figures and ask which to use.
+   - Different angle, same product: keep. A side or top view of the same item is not a mismatch unless the variants differ (Aahil, Dec 13, sand lamp side views).
+   - A variant with no photo of its own finish: use its CJ `variantImage` if it passes the fake-photo check and the store has nothing better. A variant whose Variant links route is `none` and which is sold out needs no photo: list it as not made by CJ, never fill it with another finish.
+   - CJ photos the store lacks that pass the fake-photo check: add them as new plan images with `"media_id": ""` when they fill a gap (More real photos).
+6. CJ's photos only show what ships. They never override Aahil's keep on a store photo that shows the same product.
 
 ## Variant photo check
 A required check (Aahil, Nov 30). When a shopper picks an option, the gallery jumps to that variant's photo, so every variant must open on a photo of itself. Products with only "Default Title" pass with nothing to do.
@@ -191,7 +213,7 @@ Main photo for a non-lamp (his lamp rule, extended to other products on his ask,
 
 ## More real photos
 When a product has few photos (5 or fewer) or few angles and settings, look for more real photos of the same product (Aahil, Nov 30). Cloud only, never a browser:
-1. CJ connector: `search_products` with the product's name, then `get_product_detail` on each close match. Its `productImageSet`, variant images and the `<img>` links in `description` are the candidates.
+1. CJ connector: start with the linked listing from **CJ check**. Only with no link, `search_products` with the product's name, then `get_product_detail` on each close match. Its `productImageSet`, variant images and the `<img>` links in `description` are the candidates.
 2. View them through GitHub, since CJ's image host is blocked here: write `plans/<handle>-cj-check.json` with `"mode": "grid"`, one image per url with a call naming its source, and commit it. Read `out/<handle>-cj-check/grid/review_grid.jpg`.
 3. Keep only photos of the exact same product (same shapes, colours, lead lines, size) that pass the fake-photo check. Add each as a new plan image with `"media_id": ""`.
 4. Nothing found is fine. Say so in one line.
