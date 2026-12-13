@@ -74,11 +74,13 @@
    "key": "m04",
    "media_id": "gid://shopify/MediaImage/39735264084220",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_c5506c1c-8a14-4eb7-832b-ed5ad3fc7c1d.webp?v=1785365183",
-   "position": 0,
+   "position": 6,
    "role": "in-room",
-   "action": "cut",
-   "call": "cut H5 S3: soft, AI-looking bed scene, warped plush toy",
+   "action": "keep",
+   "call": "keep (Aahil)",
    "review": true,
+   "alt": "Black curved LED wall light lit warm above a bed in a cosy bedroom",
+   "output": "06-in-room-m04.jpg",
    "review_no": 6
   }
  ]
