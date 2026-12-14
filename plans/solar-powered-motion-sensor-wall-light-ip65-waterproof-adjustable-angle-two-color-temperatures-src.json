@@ -1,0 +1,72 @@
+{
+ "product": "solar-powered-motion-sensor-wall-light-ip65-waterproof-adjustable-angle-two-color-temperatures-src",
+ "product_id": "gid://shopify/Product/9438653481212",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46968144855292",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-s13.jpg?v=1795831613",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39901272113404",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-modern-house-entrance-dusk.jpg?v=1787374823",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39901272146172",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-sleek-exterior-wall.jpg?v=1787374823",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46968144888060",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/05-dimensions-s14.jpg?v=1795831613",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39901272211708",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-solar-panel-led-closeup.jpg?v=1787374823",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39901272408316",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-bright-backyard-setting.jpg?v=1787374823",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39901272441084",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-solar-panel-modern-design-closeup.jpg?v=1787374823",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39901272473852",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-minimalist-brick-wall.jpg?v=1787374823",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}

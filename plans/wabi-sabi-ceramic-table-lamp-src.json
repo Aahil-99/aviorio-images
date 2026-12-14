@@ -1,0 +1,96 @@
+{
+ "product": "wabi-sabi-ceramic-table-lamp-src",
+ "product_id": "gid://shopify/Product/15397196824828",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209641906428",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S16af1b577b094c96a547dddfe9f86c16v.webp?v=1790560133",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209641939196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S9fbe7fb723ba44049ac9184cb451764ex.webp?v=1790560133",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209641971964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sb0c02db5c1d24e9b885834e1dc103dfeV.webp?v=1790560133",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209642004732",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S0d452de691a846dca5ef27c9dc11b668j.webp?v=1790560133",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209642037500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sed8a9a658b43485ab746963dc04f82525.webp?v=1790560133",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209642070268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S8a9a467e69c540239146b6cb4ff534bbt.webp?v=1790560133",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46780067414268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/b82c9e59-f272-47a8-a15c-1d756488750e.jpg?v=1794682564",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/47176820523260",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sf9df148e40a140cc9d9faf4febbb25eaS_f8baf51f-6dce-4b6f-8e52-506614624bfc.webp?v=1796794406",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/47176820556028",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S881b76eb269b4925a578d52972804b32M_e34c2db6-04b7-45d1-bb14-c46cf188df16.webp?v=1796794406",
+   "position": 9,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/47194687963388",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ceramic-table-lamp-charcoal-small.jpg?v=1796854711",
+   "position": 10,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/47194687996156",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ceramic-table-lamp-ivory-small.jpg?v=1796854711",
+   "position": 11,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}

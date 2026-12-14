@@ -1,0 +1,72 @@
+{
+ "product": "rechargeable-rotating-led-wall-sconce-src",
+ "product_id": "gid://shopify/Product/15397299028220",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46211754787068",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/d5e5e8dd-3967-4fe9-9c9a-21d3111b6f46.jpg?v=1790566072",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46211754819836",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/d42b27dd-3e26-4bd6-8c4d-79a9aec317ca.jpg?v=1790566072",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46211754852604",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/368fb5ff-b7bc-4924-b227-e6c598d35f1e.jpg?v=1790566072",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46211754885372",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/26f54c7f-d55e-431b-841c-c3c7775dd894.jpg?v=1790566072",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46211754918140",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/76c9bfc1-a51b-4b5a-a5fe-d95e84eef44c.jpg?v=1790566072",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46211754950908",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/833f983b-2bb3-4b5d-9959-1618c621bd56.jpg?v=1790566072",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46211754983676",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c76a4401-e68f-496a-b00f-531760385832.jpg?v=1790566072",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46211755016444",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/0f4f700a-2d00-41f8-bc05-05629c9d5ef5.jpg?v=1790566072",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}
