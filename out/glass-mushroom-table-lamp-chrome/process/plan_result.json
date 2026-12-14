@@ -1,0 +1,164 @@
+{
+ "product": "glass-mushroom-table-lamp-chrome",
+ "product_id": "gid://shopify/Product/15397196431612",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 5,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594442408188",
+   "title": "Saffron",
+   "media_id": "gid://shopify/MediaImage/46209636892924",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594442440956",
+   "title": "Tangerine",
+   "media_id": "gid://shopify/MediaImage/46209636925692",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594442473724",
+   "title": "Ivory Cream",
+   "media_id": "gid://shopify/MediaImage/46209636958460",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594442506492",
+   "title": "Cherry Red",
+   "media_id": "gid://shopify/MediaImage/46209637023996",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594442539260",
+   "title": "Emerald",
+   "media_id": "gid://shopify/MediaImage/46209636991228",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68362419142908",
+   "title": "Milk White",
+   "media_id": "gid://shopify/MediaImage/47072874791164",
+   "key": "g11"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-5.png?v=1790560096",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "ask: polished render, looks AI-made, Saffron photo",
+   "alt": "Saffron glass mushroom table lamp with chrome base on a sideboard",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209636892924",
+   "output": "01-hero-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Screenshot2023-04-18at2.54.13PM.jpg?v=1790560096",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, real photo",
+   "alt": "Saffron glass mushroom lamp on a white desk beside a laptop",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209637056764",
+   "output": "02-in-room-m06.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g16",
+   "url": "https://cf.cjdropshipping.com/quick/product/1e7f52c4-ce4b-4474-93e0-a9c1992c3e27.jpg",
+   "position": 3,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "add from CJ: size photo, 20 x 34 cm matches the page",
+   "alt": "Milk white glass mushroom lamp beside a sofa with 20 by 34 cm size marks",
+   "review": true,
+   "source": "cj",
+   "output": "03-dimensions-g16.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-1.png?v=1790560096",
+   "position": 4,
+   "role": "finish",
+   "action": "upscale",
+   "call": "ask: polished render, looks AI-made, Tangerine photo",
+   "alt": "Tangerine glass mushroom table lamp on a travertine shelf",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209636925692",
+   "output": "04-finish-m02.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-2.png?v=1790560096",
+   "position": 5,
+   "role": "finish",
+   "action": "upscale",
+   "call": "ask: polished render, looks AI-made, Ivory Cream photo",
+   "alt": "Ivory cream glass mushroom table lamp on a side table between armchairs",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209636958460",
+   "output": "05-finish-m03.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-4.png?v=1790560096",
+   "position": 6,
+   "role": "finish",
+   "action": "upscale",
+   "call": "ask: polished render, looks AI-made, Cherry Red photo",
+   "alt": "Cherry red glass mushroom table lamp on a stone sideboard",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209637023996",
+   "output": "06-finish-m05.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/lido-table-lamp-3.png?v=1790560096",
+   "position": 7,
+   "role": "finish",
+   "action": "upscale",
+   "call": "ask: polished render, looks AI-made, Emerald photo",
+   "alt": "Emerald green glass mushroom table lamp on a side table with a candle",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209636991228",
+   "output": "07-finish-m04.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "g11",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/12/01/02/e3333c5d-2974-4a6a-a57b-70a0740b0de5.jpg",
+   "position": 8,
+   "role": "finish",
+   "action": "upscale",
+   "call": "add from CJ: pure white shade, proposed Milk White photo",
+   "alt": "Milk white glass mushroom lamp with chrome base on a wooden side table",
+   "review": true,
+   "source": "cj",
+   "output": "08-finish-g11.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/34f49e59-9f1a-4de5-a06d-f84dcdef0452.jpg?v=1796281598",
+   "position": 9,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, ask: shade reads cream, not milk white",
+   "alt": "Glass mushroom lamp with chrome base on a white table by a window",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47072874791164",
+   "output": "09-finish-m07.jpg",
+   "review_no": 9
+  }
+ ]
+}

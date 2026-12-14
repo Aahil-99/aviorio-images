@@ -1,0 +1,132 @@
+{
+ "product": "solar-garden-light-owl",
+ "product_id": "gid://shopify/Product/9405208101116",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 5,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50652372959484",
+   "title": "White / 1 Piece",
+   "media_id": "gid://shopify/MediaImage/39702683025660",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652372992252",
+   "title": "White / 2 Pieces",
+   "media_id": "gid://shopify/MediaImage/39702683058428",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68805486215420",
+   "title": "Brown / 1 Piece",
+   "media_id": "gid://shopify/MediaImage/47239202177276",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68805486248188",
+   "title": "Brown / 2 Pieces",
+   "media_id": "gid://shopify/MediaImage/47239202210044",
+   "key": "m06"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_1e8eb68b-8c7c-43eb-ba37-d5dbf21345f4.png?v=1785082203",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "ask H1: whole owl evenly lit in a night scene",
+   "alt": "White solar owl garden light glowing on a lawn in front of a house at night",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702683025660",
+   "output": "01-hero-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_f8c024a1-f867-43e7-bbf7-68768ca71715.png?v=1785082203",
+   "position": 2,
+   "role": "lit",
+   "action": "upscale",
+   "call": "ask: night scene looks pasted together, proposed White 2 Pieces photo",
+   "alt": "Two white solar owl garden lights glowing at night",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702683091196",
+   "output": "02-lit-m03.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g16",
+   "url": "https://cf.cjdropshipping.com/15696864/1991638318395.jpg",
+   "position": 3,
+   "role": "finish",
+   "action": "cream_flood+upscale",
+   "call": "add from CJ: clean white owl shot, white background goes cream if the owl stays white",
+   "alt": "White solar owl garden light on its ground stake on a cream background",
+   "review": true,
+   "source": "cj",
+   "flood_tol": 6,
+   "output": "03-finish-g16.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5953073611212.jpg?v=1796961844",
+   "position": 4,
+   "role": "finish",
+   "action": "cream_flood+upscale",
+   "call": "keep, white goes cream, Brown photo",
+   "alt": "Brown solar owl garden light on its ground stake on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47239202177276",
+   "output": "04-finish-m06.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702683058428",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_9636d8c7-f84d-4def-a9d6-302af827bb53.png?v=1785082204",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut H1: owls glow in full daylight (White 2 Pieces photo)",
+   "review": true,
+   "review_no": 5
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702683123964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_ea8090cc-95b0-488d-815b-f2a56987b47e.png?v=1785082204",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut H6: rain painted over the photo",
+   "review": true,
+   "review_no": 6
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702683156732",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_b4e9e2b1-ff2b-4b9c-8249-02d064ca734d.png?v=1785082204",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: three owls, no 3 pack is sold",
+   "review": true,
+   "review_no": 7
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/47239202210044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-owl-brown-2pc-src_1010e7ec-993d-407c-a041-6b8a213cd49a.jpg?v=1796961844",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: stake runs off the bottom edge (Brown 2 Pieces only photo, flagged)",
+   "review": true,
+   "review_no": 8
+  }
+ ]
+}
