@@ -1,0 +1,243 @@
+{
+ "product": "macaron-wall-sconce-up-down",
+ "product_id": "gid://shopify/Product/9405213049084",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 7,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50652467986684",
+   "title": "Cream & Olive",
+   "media_id": "gid://shopify/MediaImage/39702703440124",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652468019452",
+   "title": "Brick Red & Black",
+   "media_id": "gid://shopify/MediaImage/39702703505660",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652468117756",
+   "title": "Brick Red & Olive",
+   "media_id": "gid://shopify/MediaImage/39702703603964",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652468150524",
+   "title": "Salmon Pink",
+   "media_id": "gid://shopify/MediaImage/39702703636732",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652468183292",
+   "title": "Brick Red",
+   "media_id": "gid://shopify/MediaImage/39702703669500",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652468216060",
+   "title": "Cream",
+   "media_id": "gid://shopify/MediaImage/39702703702268",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652468248828",
+   "title": "Olive Green",
+   "media_id": "gid://shopify/MediaImage/39702703735036",
+   "key": "m10"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652468281596",
+   "title": "Black",
+   "media_id": "gid://shopify/MediaImage/39702703767804",
+   "key": "m11"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/256c000d-8132-424e-b24d-58c48a68122c.jpg?v=1785082293",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main photo: sconce fills the frame. Wall stays: real shadow on it",
+   "alt": "Cream and olive macaron up and down wall sconce on a warm white wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703440124"
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8d355ef4-d443-4b1d-b08f-837bd318cd08.jpg?v=1785082293",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, the only lit photo, upscale from 951 px",
+   "alt": "Cream and olive macaron wall sconce lit up and down above a desk with dried flowers",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703472892"
+  },
+  {
+   "key": "m13",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/CouleurDoubleWallLamp_3.jpg?v=1785082293",
+   "position": 3,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, scale next to a table and coat stand",
+   "alt": "Cream and olive macaron wall sconce lit above a table with a teal cloth",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703833340"
+  },
+  {
+   "key": "m12",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WL0042_c1c87bc7-0fb8-4183-91fa-13a0f64a82f2.png?v=1785082293",
+   "position": 4,
+   "role": "dimensions",
+   "action": "cream_flat+upscale",
+   "call": "keep, 23 cm tall, 12 cm plate, 11.5 cm deep, matches the page (9 in)",
+   "alt": "Size drawing of the macaron wall sconce, 23 cm tall, 12 cm plate, 11.5 cm deep",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703800572"
+  },
+  {
+   "key": "m14",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/72d1276a-24b8-44d8-a4e4-884294576223.jpg?v=1785082293",
+   "position": 5,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep, glossy shade and arm close-up",
+   "alt": "Close view of the cream upper shade and black arm of the macaron sconce",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703866108"
+  },
+  {
+   "key": "m15",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/aeb73541-4fc6-46cd-bcce-76677bbbf1ce.jpg?v=1785082293",
+   "position": 6,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Close view of the cream and olive shades meeting at the black arm",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703898876"
+  },
+  {
+   "key": "m16",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ef9e6c0e-1318-493e-919d-46e8924878fd.jpg?v=1785082293",
+   "position": 7,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep, shows the bulb under the shade",
+   "alt": "Close view of the olive lower shade with the bulb inside",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703931644"
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/fe77541e-26f2-4f22-a049-249aa2c5606f.jpg?v=1785082293",
+   "position": 8,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, Brick Red & Black photo",
+   "alt": "Brick red and black macaron wall sconce on a warm white wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703505660"
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/86ebc4695ed8d215d41d32d4af5941f7.jpg?v=1785082293",
+   "position": 9,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, Brick Red & Olive photo",
+   "alt": "Brick red and olive macaron wall sconce on a warm white wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703603964"
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy_1.jpg?v=1785082293",
+   "position": 10,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Salmon Pink photo",
+   "alt": "Salmon pink macaron wall sconce with two pink shades on a warm white wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703636732"
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy_4.jpg?v=1785082293",
+   "position": 11,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Brick Red photo",
+   "alt": "Brick red macaron wall sconce with two red shades on a warm white wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703669500"
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy.jpg?v=1785082293",
+   "position": 12,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Cream photo",
+   "alt": "Cream macaron wall sconce with two cream shades on a warm white wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703702268"
+  },
+  {
+   "key": "m10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy_2.jpg?v=1785082293",
+   "position": 13,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Olive Green photo",
+   "alt": "Olive green macaron wall sconce with two green shades on a warm white wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703735036"
+  },
+  {
+   "key": "m11",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy_3.jpg?v=1785082293",
+   "position": 14,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Black photo",
+   "alt": "Black macaron wall sconce with two black shades on a warm white wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702703767804"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702703538428",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/960422.jpg?v=1785082293",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: red over cream is not a colour on the page",
+   "review": true
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702703571196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5cd7c429fbcfe71e75795f2242802e7e.jpg?v=1785082293",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: pink over red is not a colour on the page",
+   "review": true
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/39702703964412",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S1669d6c807e947479a3fa3a5f2e464af2.webp?v=1785082293",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: Chinese text, beige plate not sold, 25.5 cm differs from the 23 cm drawing",
+   "review": true
+  }
+ ]
+}

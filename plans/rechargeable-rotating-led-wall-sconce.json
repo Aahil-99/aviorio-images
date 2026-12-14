@@ -1,0 +1,105 @@
+{
+ "product": "rechargeable-rotating-led-wall-sconce",
+ "product_id": "gid://shopify/Product/15397299028220",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 7,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594984358140",
+   "title": "Default Title",
+   "media_id": null,
+   "key": "m07"
+  }
+ ],
+ "images": [
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c76a4401-e68f-496a-b00f-531760385832.jpg?v=1790566072",
+   "position": 1,
+   "role": "hero",
+   "action": "cream+upscale",
+   "call": "keep, main photo: whole sconce, white goes cream. No room photo fills the frame",
+   "alt": "Black rechargeable LED wall sconce with a slim light bar on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46211754983676"
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/d5e5e8dd-3967-4fe9-9c9a-21d3111b6f46.jpg?v=1790566072",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Black LED wall sconce lit warm above a side table and armchair",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46211754787068"
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/0f4f700a-2d00-41f8-bc05-05629c9d5ef5.jpg?v=1790566072",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Black LED wall sconce lit white above a bedside shelf in a bedroom",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46211755016444"
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/26f54c7f-d55e-431b-841c-c3c7775dd894.jpg?v=1790566072",
+   "position": 4,
+   "role": "dimensions",
+   "action": "cream_chart+upscale",
+   "call": "keep, 20.5 in bar, 6.3 x 2.4 in base, matches the page",
+   "alt": "Size photo of the LED wall sconce, 20.5 in tall with a 6.3 by 2.4 in base",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46211754885372"
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/d42b27dd-3e26-4bd6-8c4d-79a9aec317ca.jpg?v=1790566072",
+   "position": 5,
+   "role": "light colour",
+   "action": "upscale",
+   "call": "keep, white, neutral and warm light with the remote",
+   "alt": "LED wall sconce lit white, neutral and warm, with its dimming remote",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46211754819836"
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/368fb5ff-b7bc-4924-b227-e6c598d35f1e.jpg?v=1790566072",
+   "position": 6,
+   "role": "feature",
+   "action": "cream_chart+upscale",
+   "call": "keep, flat grey goes cream, 360 degree turning bar",
+   "alt": "LED wall sconce with the light bar turning 360 degrees on its base",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46211754852604"
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/76c9bfc1-a51b-4b5a-a5fe-d95e84eef44c.jpg?v=1790566072",
+   "position": 7,
+   "role": "detail",
+   "action": "upscale",
+   "call": "keep, USB-C port and magnetic mount",
+   "alt": "USB-C charging port and magnetic wall plate of the LED wall sconce",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46211754918140"
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/833f983b-2bb3-4b5d-9959-1618c621bd56.jpg?v=1790566072",
+   "position": 8,
+   "role": "detail",
+   "action": "upscale",
+   "call": "keep, iron and aluminium body",
+   "alt": "Close view of the black iron and aluminium base and switch of the sconce",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46211754950908"
+  }
+ ]
+}
