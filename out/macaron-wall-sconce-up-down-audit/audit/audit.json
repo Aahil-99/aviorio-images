@@ -1,0 +1,189 @@
+[
+ {
+  "key": "m01",
+  "w": 1600,
+  "h": 1600,
+  "sharpness": 129,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 0
+ },
+ {
+  "key": "m02",
+  "w": 951,
+  "h": 951,
+  "sharpness": 284,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 2,
+  "text": "FULL | STOP.",
+  "dup_group": 1
+ },
+ {
+  "key": "m03",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 99,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m04",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 111,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "U",
+  "dup_group": 2
+ },
+ {
+  "key": "m05",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 105,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m06",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 114,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "U",
+  "dup_group": 2
+ },
+ {
+  "key": "m07",
+  "w": 1200,
+  "h": 1200,
+  "sharpness": 102,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m08",
+  "w": 1200,
+  "h": 1200,
+  "sharpness": 113,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "U",
+  "dup_group": 2
+ },
+ {
+  "key": "m09",
+  "w": 1200,
+  "h": 1200,
+  "sharpness": 110,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m10",
+  "w": 1200,
+  "h": 1200,
+  "sharpness": 112,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 2
+ },
+ {
+  "key": "m11",
+  "w": 1200,
+  "h": 1200,
+  "sharpness": 87,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 1,
+  "text": "U",
+  "dup_group": 2
+ },
+ {
+  "key": "m12",
+  "w": 800,
+  "h": 800,
+  "sharpness": 1794,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 3,
+  "text": "23cm | 012cm | 11.5cm",
+  "dup_group": 11
+ },
+ {
+  "key": "m13",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 328,
+  "white_border": 0.0,
+  "blown": 0.05,
+  "text_boxes": 2,
+  "text": "FULL | STOP.",
+  "dup_group": 12
+ },
+ {
+  "key": "m14",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 30,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 13
+ },
+ {
+  "key": "m15",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 36,
+  "white_border": 0.01,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 14
+ },
+ {
+  "key": "m16",
+  "w": 2000,
+  "h": 2000,
+  "sharpness": 28,
+  "white_border": 0.0,
+  "blown": 0.0,
+  "text_boxes": 0,
+  "text": "",
+  "dup_group": 15
+ },
+ {
+  "key": "m17",
+  "w": 1240,
+  "h": 1920,
+  "sharpness": 1033,
+  "white_border": 1.0,
+  "blown": 0.0,
+  "text_boxes": 9,
+  "text": "INFORMATION | \u4ea7\u54c1\u53c2\u6570\u89e3\u6790 | Aimtocreateacomfortablelightinglifeforyou | InnorthernEurope | ProductSize | D | Unit:cm | 25.5cm | 12cm",
+  "dup_group": 16
+ }
+]

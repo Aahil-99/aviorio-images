@@ -1,0 +1,178 @@
+{
+ "product": "macaron-wall-sconce-up-down-src",
+ "product_id": "gid://shopify/Product/9405213049084",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702703440124",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/256c000d-8132-424e-b24d-58c48a68122c.jpg?v=1785082293",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702703472892",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8d355ef4-d443-4b1d-b08f-837bd318cd08.jpg?v=1785082293",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702703505660",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/fe77541e-26f2-4f22-a049-249aa2c5606f.jpg?v=1785082293",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702703538428",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/960422.jpg?v=1785082293",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702703571196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5cd7c429fbcfe71e75795f2242802e7e.jpg?v=1785082293",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702703603964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/86ebc4695ed8d215d41d32d4af5941f7.jpg?v=1785082293",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "output": "06-src-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702703636732",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy_1.jpg?v=1785082293",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "output": "07-src-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702703669500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy_4.jpg?v=1785082293",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "output": "08-src-m08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702703702268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy.jpg?v=1785082293",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "output": "09-src-m09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/39702703735036",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy_2.jpg?v=1785082293",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "output": "10-src-m10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/39702703767804",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/VintageShortDoubleHeadCreativeHomestayWallLight-Homdiy_3.jpg?v=1785082293",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "output": "11-src-m11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/39702703800572",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WL0042_c1c87bc7-0fb8-4183-91fa-13a0f64a82f2.png?v=1785082293",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "output": "12-src-m12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/39702703833340",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/CouleurDoubleWallLamp_3.jpg?v=1785082293",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "output": "13-src-m13.jpg",
+   "review_no": 13
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/39702703866108",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/72d1276a-24b8-44d8-a4e4-884294576223.jpg?v=1785082293",
+   "position": 14,
+   "role": "src",
+   "action": "keep",
+   "output": "14-src-m14.jpg",
+   "review_no": 14
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/39702703898876",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/aeb73541-4fc6-46cd-bcce-76677bbbf1ce.jpg?v=1785082293",
+   "position": 15,
+   "role": "src",
+   "action": "keep",
+   "output": "15-src-m15.jpg",
+   "review_no": 15
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/39702703931644",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ef9e6c0e-1318-493e-919d-46e8924878fd.jpg?v=1785082293",
+   "position": 16,
+   "role": "src",
+   "action": "keep",
+   "output": "16-src-m16.jpg",
+   "review_no": 16
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/39702703964412",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S1669d6c807e947479a3fa3a5f2e464af2.webp?v=1785082293",
+   "position": 17,
+   "role": "src",
+   "action": "keep",
+   "output": "17-src-m17.jpg",
+   "review_no": 17
+  }
+ ]
+}

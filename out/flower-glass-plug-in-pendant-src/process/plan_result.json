@@ -1,0 +1,338 @@
+{
+ "product": "flower-glass-plug-in-pendant-src",
+ "product_id": "gid://shopify/Product/15398653133052",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/47236725768444",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/flower-glass-pendant-light-rose-petal.jpg?v=1796945007",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/47236725801212",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/flower-glass-pendant-light-crystal-clear.jpg?v=1796945007",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/47236725833980",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/flower-glass-pendant-light-emerald-petal.jpg?v=1796945007",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46223894380796",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_3.jpg?v=1790627516",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46223894413564",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_7.jpg?v=1790627516",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46223894479100",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Pendant_Lamp_19.jpg?v=1790627516",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "output": "06-src-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46223894511868",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_9.jpg?v=1790627517",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "output": "07-src-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46223894610172",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_2.jpg?v=1790627517",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "output": "08-src-m08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46223894708476",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_26.jpg?v=1790627516",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "output": "09-src-m09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46223894774012",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/FlowerGlassPlugInPendantLamp_1.png?v=1790627517",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "output": "10-src-m10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/46223894839548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_32.jpg?v=1790627516",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "output": "11-src-m11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/46223894872316",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_31.jpg?v=1790627516",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "output": "12-src-m12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/46223894937852",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_30.jpg?v=1790627516",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "output": "13-src-m13.jpg",
+   "review_no": 13
+  },
+  {
+   "key": "m14",
+   "media_id": "gid://shopify/MediaImage/46223894970620",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_27.jpg?v=1790627517",
+   "position": 14,
+   "role": "src",
+   "action": "keep",
+   "output": "14-src-m14.jpg",
+   "review_no": 14
+  },
+  {
+   "key": "m15",
+   "media_id": "gid://shopify/MediaImage/46223895003388",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_28.jpg?v=1790627516",
+   "position": 15,
+   "role": "src",
+   "action": "keep",
+   "output": "15-src-m15.jpg",
+   "review_no": 15
+  },
+  {
+   "key": "m16",
+   "media_id": "gid://shopify/MediaImage/46223895036156",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_29.jpg?v=1790627516",
+   "position": 16,
+   "role": "src",
+   "action": "keep",
+   "output": "16-src-m16.jpg",
+   "review_no": 16
+  },
+  {
+   "key": "m17",
+   "media_id": "gid://shopify/MediaImage/46223895068924",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_4.jpg?v=1790627516",
+   "position": 17,
+   "role": "src",
+   "action": "keep",
+   "output": "17-src-m17.jpg",
+   "review_no": 17
+  },
+  {
+   "key": "m18",
+   "media_id": "gid://shopify/MediaImage/46223895101692",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_5.jpg?v=1790627516",
+   "position": 18,
+   "role": "src",
+   "action": "keep",
+   "output": "18-src-m18.jpg",
+   "review_no": 18
+  },
+  {
+   "key": "m19",
+   "media_id": "gid://shopify/MediaImage/46223895134460",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_6.jpg?v=1790627517",
+   "position": 19,
+   "role": "src",
+   "action": "keep",
+   "output": "19-src-m19.jpg",
+   "review_no": 19
+  },
+  {
+   "key": "m20",
+   "media_id": "gid://shopify/MediaImage/46223895167228",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_10.jpg?v=1790627517",
+   "position": 20,
+   "role": "src",
+   "action": "keep",
+   "output": "20-src-m20.jpg",
+   "review_no": 20
+  },
+  {
+   "key": "m21",
+   "media_id": "gid://shopify/MediaImage/46223895199996",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_11.jpg?v=1790627517",
+   "position": 21,
+   "role": "src",
+   "action": "keep",
+   "output": "21-src-m21.jpg",
+   "review_no": 21
+  },
+  {
+   "key": "m22",
+   "media_id": "gid://shopify/MediaImage/46223895232764",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_13.jpg?v=1790627516",
+   "position": 22,
+   "role": "src",
+   "action": "keep",
+   "output": "22-src-m22.jpg",
+   "review_no": 22
+  },
+  {
+   "key": "m23",
+   "media_id": "gid://shopify/MediaImage/46223895331068",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Flower_Glass_Plug_In_Pendant_Lamp_18.jpg?v=1790627516",
+   "position": 23,
+   "role": "src",
+   "action": "keep",
+   "output": "23-src-m23.jpg",
+   "review_no": 23
+  },
+  {
+   "key": "m24",
+   "media_id": "gid://shopify/MediaImage/46223895527676",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_7.jpg?v=1790627517",
+   "position": 24,
+   "role": "src",
+   "action": "keep",
+   "output": "24-src-m24.jpg",
+   "review_no": 24
+  },
+  {
+   "key": "m25",
+   "media_id": "gid://shopify/MediaImage/46223895560444",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_12.jpg?v=1790627516",
+   "position": 25,
+   "role": "src",
+   "action": "keep",
+   "output": "25-src-m25.jpg",
+   "review_no": 25
+  },
+  {
+   "key": "m26",
+   "media_id": "gid://shopify/MediaImage/46223895658748",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_9.jpg?v=1790627516",
+   "position": 26,
+   "role": "src",
+   "action": "keep",
+   "output": "26-src-m26.jpg",
+   "review_no": 26
+  },
+  {
+   "key": "m27",
+   "media_id": "gid://shopify/MediaImage/46223895691516",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_6.jpg?v=1790627516",
+   "position": 27,
+   "role": "src",
+   "action": "keep",
+   "output": "27-src-m27.jpg",
+   "review_no": 27
+  },
+  {
+   "key": "m28",
+   "media_id": "gid://shopify/MediaImage/46223895855356",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_5.jpg?v=1790627517",
+   "position": 28,
+   "role": "src",
+   "action": "keep",
+   "output": "28-src-m28.jpg",
+   "review_no": 28
+  },
+  {
+   "key": "m29",
+   "media_id": "gid://shopify/MediaImage/46223895953660",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_1.jpg?v=1790627517",
+   "position": 29,
+   "role": "src",
+   "action": "keep",
+   "output": "29-src-m29.jpg",
+   "review_no": 29
+  },
+  {
+   "key": "m30",
+   "media_id": "gid://shopify/MediaImage/46223895986428",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_19.jpg?v=1790627517",
+   "position": 30,
+   "role": "src",
+   "action": "keep",
+   "output": "30-src-m30.jpg",
+   "review_no": 30
+  },
+  {
+   "key": "m31",
+   "media_id": "gid://shopify/MediaImage/46223896019196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_2.jpg?v=1790627516",
+   "position": 31,
+   "role": "src",
+   "action": "keep",
+   "output": "31-src-m31.jpg",
+   "review_no": 31
+  },
+  {
+   "key": "m32",
+   "media_id": "gid://shopify/MediaImage/46223896051964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_22.jpg?v=1790627516",
+   "position": 32,
+   "role": "src",
+   "action": "keep",
+   "output": "32-src-m32.jpg",
+   "review_no": 32
+  },
+  {
+   "key": "m33",
+   "media_id": "gid://shopify/MediaImage/46223896084732",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Docos_Flower_Glass_Plug_In_Pendant_Lamp_3.jpg?v=1790627517",
+   "position": 33,
+   "role": "src",
+   "action": "keep",
+   "output": "33-src-m33.jpg",
+   "review_no": 33
+  }
+ ]
+}
