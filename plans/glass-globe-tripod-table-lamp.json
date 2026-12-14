@@ -114,60 +114,55 @@
    "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/5d25b991-f261-45ab-82b0-6ebea4d3dec9.jpg",
    "position": 7,
    "role": "finish",
-   "action": "cream_flood+upscale",
-   "call": "add from CJ: real Ivory Cream colour, reads paler yellow than the renders, now the Ivory Cream photo",
-   "alt": "Ivory cream glass globe lamp on a chrome tripod on a cream background",
+   "action": "upscale",
+   "call": "add from CJ: real Ivory Cream colour, reads paler yellow than the renders, now the Ivory Cream photo. Grey stays: shaded backdrop, cream left blotches",
+   "alt": "Ivory cream glass globe lamp on a chrome tripod on a soft grey backdrop",
    "review": true,
-   "source": "cj",
-   "flood_tol": 20
+   "source": "cj"
   },
   {
    "key": "g07",
    "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/0c50b786-60d6-41a2-9747-9bf30ad4e758.jpg",
    "position": 8,
    "role": "finish",
-   "action": "cream_flood+upscale",
-   "call": "add from CJ: real Poppy Red photo",
-   "alt": "Poppy red glass globe lamp on a chrome tripod on a cream background",
+   "action": "upscale",
+   "call": "add from CJ: real Poppy Red photo, grey backdrop stays",
+   "alt": "Poppy red glass globe lamp on a chrome tripod on a soft grey backdrop",
    "review": true,
-   "source": "cj",
-   "flood_tol": 20
+   "source": "cj"
   },
   {
    "key": "m06",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/0c0e72d6-ce2a-44be-9a25-b47ebed55701.png?v=1796792883",
    "position": 9,
    "role": "finish",
-   "action": "cream_flood+upscale",
-   "call": "keep, grey goes cream, Tangerine photo",
-   "alt": "Tangerine glass globe lamp on a chrome tripod on a cream background",
+   "action": "upscale",
+   "call": "keep, Tangerine photo. Grey stays: shaded backdrop, cream left blotches",
+   "alt": "Tangerine glass globe lamp on a chrome tripod on a soft grey backdrop",
    "review": true,
-   "media_id": "gid://shopify/MediaImage/47176457584892",
-   "flood_tol": 20
+   "media_id": "gid://shopify/MediaImage/47176457584892"
   },
   {
    "key": "m07",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4907c6da-47f6-4bfa-97d9-87f500d85e07.png?v=1796792882",
    "position": 10,
    "role": "finish",
-   "action": "cream_flood+upscale",
-   "call": "keep, grey goes cream, globe must stay white, Milk White photo",
-   "alt": "Milk white glass globe lamp on a chrome tripod on a cream background",
+   "action": "upscale",
+   "call": "keep, Milk White photo. Grey stays: shaded backdrop, cream left blotches",
+   "alt": "Milk White glass globe lamp on a chrome tripod on a soft grey backdrop",
    "review": true,
-   "media_id": "gid://shopify/MediaImage/47176457617660",
-   "flood_tol": 12
+   "media_id": "gid://shopify/MediaImage/47176457617660"
   },
   {
    "key": "m08",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/858c4d45-5800-490f-84e9-5a2342543fd7.png?v=1796792883",
    "position": 11,
    "role": "finish",
-   "action": "cream_flood+upscale",
-   "call": "keep, grey goes cream, Blush Pink photo",
-   "alt": "Blush pink glass globe lamp on a chrome tripod on a cream background",
+   "action": "upscale",
+   "call": "keep, Blush Pink photo. Grey stays: shaded backdrop, cream left blotches",
+   "alt": "Blush Pink glass globe lamp on a chrome tripod on a soft grey backdrop",
    "review": true,
-   "media_id": "gid://shopify/MediaImage/47176457650428",
-   "flood_tol": 20
+   "media_id": "gid://shopify/MediaImage/47176457650428"
   }
  ]
 }
