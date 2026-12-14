@@ -1,0 +1,88 @@
+{
+ "product": "tiered-glass-beehive-pendant-light-src",
+ "product_id": "gid://shopify/Product/15397199249660",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209674412284",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-03_1.png?v=1790560358",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209674445052",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/O1CN01p0cobR1vqdwtTeSLa__2211624196224-0-cib.jpg?v=1790560357",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209674477820",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-04_0332fdb0-8cb0-40e3-a3fd-590a0d9f6fb3.png?v=1790560359",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209674510588",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-02_1.png?v=1790560359",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209674543356",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_39fa9add-00ef-4591-9f96-6dd3f1d78ea2.webp?v=1790560357",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209674576124",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/O1CN01SdlRUn1vqdx2XWdlc__2211624196224-0-cib.jpg?v=1790560357",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209674608892",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/O1CN01Qnme4y1vqdx567Q9R__2211624196224-0-cib.jpg?v=1790560357",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209674641660",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-06_43d7eca6-93cd-4a51-96d8-0e930a45a033.png?v=1790560358",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209674674428",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432_Tekengebied1_1.png?v=1790560358",
+   "position": 9,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46209674707196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-05_811e7aee-10db-4420-94e9-7d32e56def98.png?v=1790560358",
+   "position": 10,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}

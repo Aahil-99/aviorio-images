@@ -1,0 +1,88 @@
+{
+ "product": "travertine-up-down-wall-sconce-src",
+ "product_id": "gid://shopify/Product/15397202559228",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209708359932",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-2.jpg?v=1790560607",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209708392700",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-3.png?v=1790560606",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209708425468",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-4.jpg?v=1790560606",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209708458236",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-5.jpg?v=1790560606",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209708491004",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-6.jpg?v=1790560606",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209708523772",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-7.jpg?v=1790560606",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209708556540",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-8.png?v=1790560606",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/47196799992060",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/travertine-wall-sconce-23cm-src_ae1dddb0-f2f2-4f6e-9a0d-2976e14d0346.jpg?v=1796866736",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/47196800024828",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/e2b26392-45fc-4e8a-b7bc-06d71c53bb40.jpg?v=1796866736",
+   "position": 9,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/47196800057596",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/travertine-wall-sconce-32cm-src_ec9c4787-8fc3-4e36-8c81-ef0b79d03d4a.jpg?v=1796866736",
+   "position": 10,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}

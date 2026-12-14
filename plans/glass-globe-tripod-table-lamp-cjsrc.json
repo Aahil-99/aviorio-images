@@ -1,0 +1,190 @@
+{
+ "product": "glass-globe-tripod-table-lamp-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://cf.cjdropshipping.com/quick/product/5ee23445-66f0-4be4-b2d1-17cd99b8958b.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery"
+  },
+  {
+   "key": "g02",
+   "url": "https://cf.cjdropshipping.com/quick/product/547dbb20-aa22-49ba-a8b4-bfabd4adeb0b.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery"
+  },
+  {
+   "key": "g03",
+   "url": "https://cf.cjdropshipping.com/quick/product/1405a98a-0bd8-4d4b-bc3b-d40de56ce229.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery"
+  },
+  {
+   "key": "g04",
+   "url": "https://cf.cjdropshipping.com/quick/product/3042e900-f932-4f05-a6e8-0cd68b5a69bd.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery"
+  },
+  {
+   "key": "g05",
+   "url": "https://cf.cjdropshipping.com/quick/product/54b974ad-b0a2-42bd-9dc9-3763e73fb4d9.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery"
+  },
+  {
+   "key": "g06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/4907c6da-47f6-4bfa-97d9-87f500d85e07.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery variant White"
+  },
+  {
+   "key": "g07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/0c50b786-60d6-41a2-9747-9bf30ad4e758.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery variant Red"
+  },
+  {
+   "key": "g08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/858c4d45-5800-490f-84e9-5a2342543fd7.jpg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery variant Pink"
+  },
+  {
+   "key": "g09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/0c0e72d6-ce2a-44be-9a25-b47ebed55701.jpg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery variant Orange"
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/5d25b991-f261-45ab-82b0-6ebea4d3dec9.jpg",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 gallery variant Cream"
+  },
+  {
+   "key": "g11",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/86b529d2-1ce0-46f3-85e7-c3bcb6f17489_trans.jpeg",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g12",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/0aa07286-3ed9-4560-a2cd-0acdb46028f4_trans.jpeg",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g13",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/d8de73fe-b0f7-4bb4-ad6d-7e9c4cc4c418_trans.jpeg",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g14",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/df1c553a-dce7-42f2-9ccd-1902be56bac6_trans.jpeg",
+   "position": 14,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g15",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/cbddd49f-bdc0-4fe8-aeae-fec5c7c918dd_trans.jpeg",
+   "position": 15,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g16",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/981d3357-0aed-4598-bdb1-ab61a64669b0_trans.jpeg",
+   "position": 16,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g17",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/af3cd5fe-339d-4d5b-a836-ca24546f8a72_trans.jpeg",
+   "position": 17,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g18",
+   "url": "https://cf.cjdropshipping.com/quick/product/46dcd4c5-e4d2-4a72-84cc-2e951994ccff.jpg",
+   "position": 18,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g19",
+   "url": "https://cf.cjdropshipping.com/quick/product/278ec798-728d-42fa-ac59-5c9290bc6e2c.jpg",
+   "position": 19,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g20",
+   "url": "https://cf.cjdropshipping.com/quick/product/db299e5c-be77-4c00-a7af-e1454864f4cb.jpg",
+   "position": 20,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g21",
+   "url": "https://cf.cjdropshipping.com/quick/product/57a662ec-0780-444e-a4cf-3d5dcdbf15b9.jpg",
+   "position": 21,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g22",
+   "url": "https://cf.cjdropshipping.com/quick/product/1445a06d-bbaa-47aa-851f-00b475156675.jpg",
+   "position": 22,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  },
+  {
+   "key": "g23",
+   "url": "https://cf.cjdropshipping.com/quick/product/12486a02-e38d-4379-b1a1-46987f49308c.jpg",
+   "position": 23,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJT2136743 description"
+  }
+ ]
+}
