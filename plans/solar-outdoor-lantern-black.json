@@ -46,10 +46,10 @@
   {
    "key": "m01",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03-lit-cream-l3.jpg?v=1796009015",
-   "position": 1,
-   "role": "hero",
+   "position": 3,
+   "role": "lit",
    "action": "keep",
-   "call": "keep, main photo (your pick Nov 29)",
+   "call": "keep, moved to 3rd (Aahil Dec 14)",
    "alt": "Black solar lantern lit warm white on a cream backdrop",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46995933855996"
@@ -68,10 +68,10 @@
   {
    "key": "m04",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03-lit-m17.jpg?v=1795990048",
-   "position": 3,
-   "role": "lit",
+   "position": 1,
+   "role": "hero",
    "action": "keep",
-   "call": "keep",
+   "call": "keep, main photo (Aahil Dec 14: real, well lit, product big)",
    "alt": "Three black lanterns lit warm on a garden path by hydrangeas and patio chairs",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46994317082876"
@@ -129,7 +129,7 @@
   {
    "key": "m06",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/05-in-setting-m11.jpg?v=1795990048",
-   "position": 8,
+   "position": 9,
    "role": "in-room",
    "action": "keep",
    "call": "keep, ask: top shows no solar panel",
@@ -140,7 +140,7 @@
   {
    "key": "m08",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/07-unlit-m10.jpg?v=1795990048",
-   "position": 9,
+   "position": 10,
    "role": "unlit",
    "action": "keep",
    "call": "keep",
@@ -151,7 +151,7 @@
   {
    "key": "m09",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/08-detail-m05.jpg?v=1795990048",
-   "position": 10,
+   "position": 11,
    "role": "detail",
    "action": "keep",
    "call": "keep, ask: top shows no solar panel",
@@ -162,7 +162,7 @@
   {
    "key": "m02",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-m07.jpg?v=1795990048",
-   "position": 11,
+   "position": 12,
    "role": "finish",
    "action": "cream",
    "call": "keep, white background goes cream, Classic photo",
@@ -173,7 +173,7 @@
   {
    "key": "m10",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/09-size-m06.jpg?v=1795990048",
-   "position": 12,
+   "position": 13,
    "role": "finish",
    "action": "cream",
    "call": "keep, white background goes cream, Petite photo",
@@ -184,7 +184,7 @@
   {
    "key": "m11",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/10-size-m08.jpg?v=1795990048",
-   "position": 13,
+   "position": 14,
    "role": "finish",
    "action": "cream",
    "call": "keep, white background goes cream, Grand photo",
@@ -195,7 +195,7 @@
   {
    "key": "m16",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/15-lifestyle-m09.jpg?v=1795990048",
-   "position": 14,
+   "position": 15,
    "role": "lifestyle",
    "action": "keep",
    "call": "keep (your call Nov 29, real photo)",
@@ -206,7 +206,7 @@
   {
    "key": "m17",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/16-lifestyle-m04.jpg?v=1795990048",
-   "position": 15,
+   "position": 16,
    "role": "lifestyle",
    "action": "keep",
    "call": "keep (your call Nov 29)",
@@ -218,11 +218,12 @@
    "key": "m05",
    "media_id": "gid://shopify/MediaImage/46994317115644",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/04-in-setting-m13.jpg?v=1795990048",
-   "position": 0,
-   "role": "cut",
-   "action": "cut",
-   "call": "cut not CJ: power cable shows, CJ ships solar only",
-   "review": true
+   "position": 8,
+   "role": "lit",
+   "action": "keep",
+   "call": "keep (Aahil Dec 14: no cable visible to him)",
+   "review": true,
+   "alt": "Two black solar lanterns glowing warm beside a flower border along a stone path at dusk"
   },
   {
    "key": "m07",
@@ -231,7 +232,7 @@
    "position": 0,
    "role": "cut",
    "action": "cut",
-   "call": "cut not CJ: power cable shows, CJ ships solar only",
+   "call": "cut not CJ: power cable shows, CJ ships solar only (Aahil Dec 14 agreed)",
    "review": true
   },
   {
