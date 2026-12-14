@@ -125,7 +125,7 @@
    "position": 9,
    "role": "detail",
    "action": "upscale",
-   "call": "keep, view from below",
+   "call": "keep, view from below, tall shape kept: a square would cut the shade",
    "alt": "Clear flower glass shade seen from below with the bulb glowing",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46223895199996"
@@ -169,10 +169,16 @@
    "position": 13,
    "role": "lit",
    "action": "upscale",
-   "call": "keep, upscale from 900 px",
+   "call": "keep, upscale from 900 px, square crop",
    "alt": "Clear flower glass pendant light lit by a window with sheer curtains",
    "review": true,
-   "media_id": "gid://shopify/MediaImage/46223895331068"
+   "media_id": "gid://shopify/MediaImage/46223895331068",
+   "crop": [
+    0,
+    0,
+    900,
+    900
+   ]
   },
   {
    "key": "m24",
@@ -194,7 +200,13 @@
    "call": "keep",
    "alt": "Close view of the lit rose pink flower glass shade over a dresser",
    "review": true,
-   "media_id": "gid://shopify/MediaImage/46223895691516"
+   "media_id": "gid://shopify/MediaImage/46223895691516",
+   "crop": [
+    0,
+    0,
+    1500,
+    1500
+   ]
   },
   {
    "key": "m30",
@@ -249,7 +261,13 @@
    "call": "extra past 20: you choose, keep or cut",
    "alt": "Rose pink flower glass pendant light lit high above a dresser",
    "review": true,
-   "media_id": "gid://shopify/MediaImage/46223895855356"
+   "media_id": "gid://shopify/MediaImage/46223895855356",
+   "crop": [
+    0,
+    0,
+    1500,
+    1500
+   ]
   },
   {
    "key": "m25",
@@ -271,7 +289,13 @@
    "call": "extra past 20: you choose, keep or cut",
    "alt": "Rose pink flower glass shade lit above a wooden dresser",
    "review": true,
-   "media_id": "gid://shopify/MediaImage/46223895658748"
+   "media_id": "gid://shopify/MediaImage/46223895658748",
+   "crop": [
+    0,
+    375,
+    1500,
+    1875
+   ]
   },
   {
    "key": "m29",
