@@ -1,0 +1,270 @@
+{
+ "product": "wabi-sabi-ceramic-table-lamp",
+ "product_id": "gid://shopify/Product/15397196824828",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 7,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594450469116",
+   "title": "Charcoal / Small 13.8 in",
+   "media_id": "gid://shopify/MediaImage/47194687963388",
+   "key": "m10"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68144551198972",
+   "title": "Charcoal / Medium 16.5 in",
+   "media_id": "gid://shopify/MediaImage/46209641906428",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594450567420",
+   "title": "Charcoal / Large 19.7 in",
+   "media_id": "gid://shopify/MediaImage/47176820523260",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594450501884",
+   "title": "Ivory / Small 13.8 in",
+   "media_id": "gid://shopify/MediaImage/47194687996156",
+   "key": "m11"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68144551231740",
+   "title": "Ivory / Medium 16.5 in",
+   "media_id": "gid://shopify/MediaImage/46209642070268",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594450534652",
+   "title": "Ivory / Large 19.7 in",
+   "media_id": "gid://shopify/MediaImage/47176820556028",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68144551264508",
+   "title": "Sand / Medium 16.5 in",
+   "media_id": "gid://shopify/MediaImage/46780067414268",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68144551297276",
+   "title": "Sand / Large 19.7 in",
+   "media_id": "gid://shopify/MediaImage/46780067414268",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68144843096316",
+   "title": "Sand / Small 13.8 in",
+   "media_id": "gid://shopify/MediaImage/46780067414268",
+   "key": "m07"
+  }
+ ],
+ "images": [
+  {
+   "key": "g06",
+   "url": "https://cf.cjdropshipping.com/quick/product/7ef6365b-4303-4318-9196-d614be306c77.jpg",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "add from CJ, main photo: real photo, charcoal lamp fills the frame",
+   "alt": "Charcoal textured ceramic table lamp with a linen shade on a black desk",
+   "review": true,
+   "source": "cj",
+   "output": "01-hero-g06.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g12",
+   "url": "https://cf.cjdropshipping.com/quick/product/4234961f-fe4c-4874-adf8-c4f2987381a2.jpg",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "add from CJ: real photo, charcoal lamp lit on a nightstand, square crop",
+   "alt": "Charcoal ceramic table lamp lit warm on a wooden nightstand by a bed",
+   "review": true,
+   "source": "cj",
+   "crop": [
+    0,
+    0,
+    1170,
+    1170
+   ],
+   "output": "02-in-room-g12.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g11",
+   "url": "https://cf.cjdropshipping.com/quick/product/01bb763e-f6e5-47e4-b8b7-7524b64baf81.jpg",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "add from CJ: real photo, ivory lamp lit beside a sofa, square crop",
+   "alt": "Ivory ceramic table lamp lit warm on a black cube beside a grey sofa",
+   "review": true,
+   "source": "cj",
+   "crop": [
+    0,
+    200,
+    900,
+    1100
+   ],
+   "output": "03-in-room-g11.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g04",
+   "url": "https://cf.cjdropshipping.com/quick/product/90dd0d95-bdef-46da-a9fe-6b827065adbf.jpg",
+   "position": 4,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "add from CJ: real photo, ivory lamp lit by a bookshelf",
+   "alt": "Ivory ceramic table lamp lit on a silver side table by a bookshelf and plant",
+   "review": true,
+   "source": "cj",
+   "output": "04-in-room-g04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S9fbe7fb723ba44049ac9184cb451764ex.webp?v=1790560133",
+   "position": 5,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, render, no defects found. Real photos now lead",
+   "alt": "Ivory ceramic table lamp lit on a round wooden bedside table",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209641939196",
+   "output": "05-in-room-m02.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sb0c02db5c1d24e9b885834e1dc103dfeV.webp?v=1790560133",
+   "position": 6,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, render",
+   "alt": "Charcoal ceramic table lamp lit on a stone console in a hallway",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209641971964",
+   "output": "06-in-room-m03.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S0d452de691a846dca5ef27c9dc11b668j.webp?v=1790560133",
+   "position": 7,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, render",
+   "alt": "Ivory ceramic table lamp lit on a side table beside a bed",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209642004732",
+   "output": "07-in-room-m04.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S16af1b577b094c96a547dddfe9f86c16v.webp?v=1790560133",
+   "position": 8,
+   "role": "lit",
+   "action": "cream_wall+upscale",
+   "call": "keep, plain grey wall goes cream (your pendant rule), Charcoal Medium photo",
+   "alt": "Charcoal ceramic table lamp lit warm on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209641906428",
+   "output": "08-lit-m01.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sf9df148e40a140cc9d9faf4febbb25eaS_f8baf51f-6dce-4b6f-8e52-506614624bfc.webp?v=1796794406",
+   "position": 9,
+   "role": "dimensions",
+   "action": "cream_chart+upscale",
+   "call": "keep, 50 cm shade, Charcoal Large photo",
+   "alt": "Charcoal large ceramic table lamp with a 50 cm wide linen shade",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47176820523260",
+   "output": "09-dimensions-m08.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S881b76eb269b4925a578d52972804b32M_e34c2db6-04b7-45d1-bb14-c46cf188df16.webp?v=1796794406",
+   "position": 10,
+   "role": "dimensions",
+   "action": "cream_chart+upscale",
+   "call": "keep, 50 cm shade, Ivory Large photo",
+   "alt": "Ivory large ceramic table lamp with a 50 cm wide linen shade",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47176820556028",
+   "output": "10-dimensions-m09.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/S8a9a467e69c540239146b6cb4ff534bbt.webp?v=1790560133",
+   "position": 11,
+   "role": "finish",
+   "action": "cream_white+upscale",
+   "call": "keep, Ivory Medium photo, white goes cream, lamp stays ivory",
+   "alt": "Ivory ceramic table lamp lit with a linen shade on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209642070268",
+   "output": "11-finish-m06.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ceramic-table-lamp-charcoal-small.jpg?v=1796854711",
+   "position": 12,
+   "role": "finish",
+   "action": "cream+upscale",
+   "call": "keep, Charcoal Small photo",
+   "alt": "Charcoal small ceramic table lamp with a linen shade on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47194687963388",
+   "output": "12-finish-m10.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "m11",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ceramic-table-lamp-ivory-small.jpg?v=1796854711",
+   "position": 13,
+   "role": "finish",
+   "action": "cream_white+upscale",
+   "call": "keep, Ivory Small photo",
+   "alt": "Ivory small ceramic table lamp with a white shade on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47194687996156",
+   "output": "13-finish-m11.jpg",
+   "review_no": 13
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/b82c9e59-f272-47a8-a15c-1d756488750e.jpg?v=1794682564",
+   "position": 14,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Sand photo (Sand is sold out)",
+   "alt": "Sand ceramic table lamp with a white shade on a black stand outdoors",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46780067414268",
+   "output": "14-finish-m07.jpg",
+   "review_no": 14
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209642037500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Sed8a9a658b43485ab746963dc04f82525.webp?v=1790560133",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: shade and base cut off, soft crop of photo 6",
+   "review": true,
+   "review_no": 15
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "product": "solar-powered-motion-sensor-wall-light-ip65-waterproof-adjustable-angle-two-color-temperatures",
+ "product_id": "gid://shopify/Product/9438653481212",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 7,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/51003757658364",
+   "title": "Daylight White",
+   "media_id": "gid://shopify/MediaImage/39901272211708",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/51003757854972",
+   "title": "Warm Glow",
+   "media_id": "gid://shopify/MediaImage/39901272408316",
+   "key": "m06"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-s13.jpg?v=1795831613",
+   "position": 1,
+   "role": "hero",
+   "action": "cream",
+   "call": "keep, main photo: whole light, white goes cream. No real photo fills the frame",
+   "alt": "Silver solar motion sensor wall light with its wall bracket on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46968144855292",
+   "output": "01-hero-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-modern-house-entrance-dusk.jpg?v=1787374823",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, you kept it Nov 27, light matches the dusk scene",
+   "alt": "Two solar motion sensor wall lights lit on a grey garage wall at dusk",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39901272113404",
+   "output": "02-in-room-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-sleek-exterior-wall.jpg?v=1787374823",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, you kept it Nov 27",
+   "alt": "Two solar motion sensor wall lights lit warm on a grey house wall at dusk",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39901272146172",
+   "output": "03-in-room-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/05-dimensions-s14.jpg?v=1795831613",
+   "position": 4,
+   "role": "dimensions",
+   "action": "cream_flat",
+   "call": "keep, 6.1 x 4.3 x 2.7 in, matches the page and CJ (155 x 110 x 68 mm)",
+   "alt": "Size drawing of the solar wall light, 6.1 in wide, 4.3 in deep and 2.7 in tall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46968144888060",
+   "output": "04-dimensions-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-solar-panel-led-closeup.jpg?v=1787374823",
+   "position": 5,
+   "role": "light colour",
+   "action": "upscale",
+   "call": "keep, Daylight White photo, light falls off naturally",
+   "alt": "Solar wall light lit daylight white on a rough concrete wall at night",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39901272211708",
+   "output": "05-light-colour-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-bright-backyard-setting.jpg?v=1787374823",
+   "position": 6,
+   "role": "light colour",
+   "action": "upscale",
+   "call": "keep, Warm Glow photo. Wall stays: the yellow on it is the warm light itself, cream would hide it",
+   "alt": "Solar wall light lit warm glow, washing a pale wall with yellow light",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39901272408316",
+   "output": "06-light-colour-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-solar-panel-modern-design-closeup.jpg?v=1787374823",
+   "position": 7,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, grey stays: the light falls on the wall, cream would flatten it",
+   "alt": "Solar wall light lit cool white on a soft grey studio wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39901272441084",
+   "output": "07-lit-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/solar-powered-motion-sensor-wall-light-minimalist-brick-wall.jpg?v=1787374823",
+   "position": 8,
+   "role": "detail",
+   "action": "cream+upscale",
+   "call": "keep, close-up of the LEDs and sensor, white goes cream",
+   "alt": "Close view of the solar wall light LED panel and motion sensor on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39901272473852",
+   "output": "08-detail-m08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "g03",
+   "url": "https://cf.cjdropshipping.com/20200109/3813863761125.jpg",
+   "position": 9,
+   "role": "feature",
+   "action": "upscale",
+   "call": "add from CJ? the only photo of the turning head and the panel on top. Feature graphic, your call",
+   "alt": "Solar wall light head turning on its bracket, with front, side and solar panel views",
+   "review": true,
+   "source": "cj",
+   "output": "09-feature-g03.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "g05",
+   "url": "https://cf.cjdropshipping.com/20200109/12885819136761.png",
+   "position": 10,
+   "role": "feature",
+   "action": "cream+upscale",
+   "call": "add from CJ? 120 degree sensor angle graphic. Your call",
+   "alt": "Solar wall light from the side with its 120 degree motion sensor angle",
+   "review": true,
+   "source": "cj",
+   "output": "10-feature-g05.jpg",
+   "review_no": 10
+  }
+ ]
+}
