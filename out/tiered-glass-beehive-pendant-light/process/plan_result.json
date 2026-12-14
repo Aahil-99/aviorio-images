@@ -1,0 +1,195 @@
+{
+ "product": "tiered-glass-beehive-pendant-light",
+ "product_id": "gid://shopify/Product/15397199249660",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 6,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594453123324",
+   "title": "Amber",
+   "media_id": "gid://shopify/MediaImage/46209674707196",
+   "key": "m10"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594453156092",
+   "title": "Smoked Grey",
+   "media_id": "gid://shopify/MediaImage/46209674674428",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594453188860",
+   "title": "Rose Pink",
+   "media_id": "gid://shopify/MediaImage/46209674641660",
+   "key": "m08"
+  }
+ ],
+ "images": [
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/O1CN01p0cobR1vqdwtTeSLa__2211624196224-0-cib.jpg?v=1790560357",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep, main photo: amber shade fills the frame, lit",
+   "alt": "Amber tiered glass pendant light glowing warm above a dining room sideboard",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674445052",
+   "output": "01-hero-m02.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-03_1.png?v=1790560358",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Amber tiered glass pendant light hung over a round marble dining table",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674412284",
+   "output": "02-in-room-m01.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-04_0332fdb0-8cb0-40e3-a3fd-590a0d9f6fb3.png?v=1790560359",
+   "position": 3,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Smoky grey tiered glass pendant light above an oval wooden dining table",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674477820",
+   "output": "03-in-room-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-02_1.png?v=1790560359",
+   "position": 4,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Smoky grey tiered glass pendant light over a wooden dining table with white chairs",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674510588",
+   "output": "04-in-room-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/d629b832-002f-45fc-80a5-e81f84f91906_trans.jpeg",
+   "position": 5,
+   "role": "dimensions",
+   "action": "cream_chart",
+   "call": "add from CJ: 22 x 25 cm, 2 m wire, matches the page",
+   "alt": "Size chart for the tiered glass pendant, 22 cm wide, 25 cm high, on a 2 m wire",
+   "review": true,
+   "source": "cj",
+   "output": "05-dimensions-g07.jpg",
+   "edge_check": "look: 8% of the short side has no edge in the photo",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/O1CN01SdlRUn1vqdx2XWdlc__2211624196224-0-cib.jpg?v=1790560357",
+   "position": 6,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, two shades over a table (page says it works in multiples)",
+   "alt": "Two smoky grey tiered glass pendant lights over a dining table",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674576124",
+   "output": "06-in-room-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_39fa9add-00ef-4591-9f96-6dd3f1d78ea2.webp?v=1790560357",
+   "position": 7,
+   "role": "detail",
+   "action": "upscale",
+   "call": "keep, close-up of the ribbed glass",
+   "alt": "Close view of the ribbed smoky grey glass tiers lit from inside",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674543356",
+   "output": "07-detail-m05.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/O1CN01Qnme4y1vqdx567Q9R__2211624196224-0-cib.jpg?v=1790560357",
+   "position": 8,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, lit on a warm wall (lighting in the background, stays)",
+   "alt": "Amber tiered glass pendant light lit warm against a beige wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674608892",
+   "output": "08-lit-m07.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "g16",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/69772cf4-3e6c-47d2-8e26-a0c3b56bc3c7_trans.jpeg",
+   "position": 9,
+   "role": "unlit",
+   "action": "upscale",
+   "call": "add from CJ: the only switched-off photo, text strip cropped off",
+   "alt": "Amber tiered glass pendant light switched off against a light grey wall",
+   "review": true,
+   "source": "cj",
+   "crop": [
+    0,
+    100,
+    790,
+    890
+   ],
+   "output": "09-unlit-g16.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-05_811e7aee-10db-4420-94e9-7d32e56def98.png?v=1790560358",
+   "position": 10,
+   "role": "finish",
+   "action": "cream_flood",
+   "call": "keep, white goes cream, Amber photo",
+   "alt": "Amber tiered glass pendant light with brass cap on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674707196",
+   "flood_tol": 10,
+   "output": "10-finish-m10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432_Tekengebied1_1.png?v=1790560358",
+   "position": 11,
+   "role": "finish",
+   "action": "cream_flood",
+   "call": "keep, white goes cream, Smoked Grey photo",
+   "alt": "Smoky grey tiered glass pendant light with brass cap on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674674428",
+   "flood_tol": 10,
+   "output": "11-finish-m09.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/23432-06_43d7eca6-93cd-4a51-96d8-0e930a45a033.png?v=1790560358",
+   "position": 12,
+   "role": "finish",
+   "action": "cream_flood",
+   "call": "keep, white goes cream, Rose Pink photo",
+   "alt": "Rose pink tiered glass pendant light with brass cap on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209674641660",
+   "flood_tol": 10,
+   "output": "12-finish-m08.jpg",
+   "review_no": 12
+  }
+ ]
+}

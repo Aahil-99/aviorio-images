@@ -1,0 +1,293 @@
+{
+ "product": "moon-led-flush-mount-ceiling-light",
+ "product_id": "gid://shopify/Product/15397202166012",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 6,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594472947964",
+   "title": "Warm Glow (3000K) / Natural Oak Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703837948",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473046268",
+   "title": "Warm Glow (3000K) / Natural Oak Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703837948",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473144572",
+   "title": "Warm Glow (3000K) / Natural Oak Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703837948",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473242876",
+   "title": "Warm Glow (3000K) / Dark Walnut Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473341180",
+   "title": "Warm Glow (3000K) / Dark Walnut Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473439484",
+   "title": "Warm Glow (3000K) / Dark Walnut Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748545276",
+   "title": "Natural White (4000K) / Natural Oak Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/47196580118780",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748610812",
+   "title": "Natural White (4000K) / Natural Oak Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/47196580118780",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748676348",
+   "title": "Natural White (4000K) / Natural Oak Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/47196580118780",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748741884",
+   "title": "Natural White (4000K) / Dark Walnut Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748807420",
+   "title": "Natural White (4000K) / Dark Walnut Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748872956",
+   "title": "Natural White (4000K) / Dark Walnut Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594472980732",
+   "title": "Daylight White (6000K) / Natural Oak Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703936252",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473079036",
+   "title": "Daylight White (6000K) / Natural Oak Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703936252",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473177340",
+   "title": "Daylight White (6000K) / Natural Oak Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703936252",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473275644",
+   "title": "Daylight White (6000K) / Dark Walnut Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703969020",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473373948",
+   "title": "Daylight White (6000K) / Dark Walnut Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703969020",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473472252",
+   "title": "Daylight White (6000K) / Dark Walnut Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703969020",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473013500",
+   "title": "3-Tone Switchable (3000K/4000K/6000K) / Natural Oak Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/47196634710268",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473111804",
+   "title": "3-Tone Switchable (3000K/4000K/6000K) / Natural Oak Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/47196634710268",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473210108",
+   "title": "3-Tone Switchable (3000K/4000K/6000K) / Natural Oak Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/47196634710268",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473308412",
+   "title": "3-Tone Switchable (3000K/4000K/6000K) / Dark Walnut Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703969020",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473406716",
+   "title": "3-Tone Switchable (3000K/4000K/6000K) / Dark Walnut Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703969020",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594473505020",
+   "title": "3-Tone Switchable (3000K/4000K/6000K) / Dark Walnut Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703969020",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748578044",
+   "title": "Stepless Dimmable with Remote / Natural Oak Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/47196580151548",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748643580",
+   "title": "Stepless Dimmable with Remote / Natural Oak Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/47196580151548",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748709116",
+   "title": "Stepless Dimmable with Remote / Natural Oak Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/47196580151548",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748774652",
+   "title": "Stepless Dimmable with Remote / Dark Walnut Tone / 10.2 in (26 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748840188",
+   "title": "Stepless Dimmable with Remote / Dark Walnut Tone / 15 in (38 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68662748905724",
+   "title": "Stepless Dimmable with Remote / Dark Walnut Tone / 18.9 in (48 cm)",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "key": "m03"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF-05.png?v=1790560580",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main photo: real lit room shot, light fills the frame",
+   "alt": "Moon ceiling light with natural oak rim glowing warm on a ceiling above curtains",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209703837948",
+   "output": "01-hero-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF-04.png?v=1790560580",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Moon ceiling light with natural oak rim lit warm in a room with a window",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209703870716",
+   "output": "02-in-room-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF-02.png?v=1790560581",
+   "position": 3,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, Dark Walnut warm photo",
+   "alt": "Moon ceiling light with dark walnut rim lit warm above a bedroom with a brown bed",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "output": "03-finish-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF_Tekengebied1.png?v=1790560580",
+   "position": 4,
+   "role": "light colour",
+   "action": "keep",
+   "call": "keep, Daylight White oak photo",
+   "alt": "Moon ceiling light with natural oak rim lit daylight white in a wood panelled bedroom",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209703936252",
+   "output": "04-light-colour-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF-03.png?v=1790560580",
+   "position": 5,
+   "role": "light colour",
+   "action": "keep",
+   "call": "keep, Daylight White walnut photo",
+   "alt": "Moon ceiling light with dark walnut rim lit daylight white on a ceiling by a curtain",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209703969020",
+   "output": "05-light-colour-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/moon-ceiling-light-stepless-tones_e3349414-fd9d-49a5-93f7-a83b8861b44f.jpg?v=1796865414",
+   "position": 6,
+   "role": "light colour",
+   "action": "upscale",
+   "call": "keep, upscale from 625 px, now also the Natural White oak photo (shows 4000K)",
+   "alt": "Moon ceiling light shown in 6000K daylight, 4000K natural and 3000K warm white",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47196634710268",
+   "output": "06-light-colour-m08.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/moon-ceiling-light-stepless-tones_c820c12d-0565-4065-8974-1e07c48b9699.jpg?v=1796864752",
+   "position": 7,
+   "role": "feature",
+   "action": "upscale",
+   "call": "keep, upscale, Stepless Dimmable photo",
+   "alt": "Stepless dimming and remote control for the moon ceiling light from warm to white",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47196580151548",
+   "output": "07-feature-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/47196580118780",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/moon-ceiling-light-stepless-tones_a76e55e0-c768-4f2c-b912-2202dd4cd070.jpg?v=1796864752",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: 212 px strip cropped from photo 6, under 400 px",
+   "review": true,
+   "review_no": 8
+  }
+ ]
+}
