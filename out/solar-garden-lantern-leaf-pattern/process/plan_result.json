@@ -56,11 +56,12 @@
    "url": "https://oss-cf.cjdropshipping.com/product/2025/02/27/03/58443616-f718-4e7e-b2a3-a0f978667378_trans.jpeg",
    "position": 3,
    "role": "dimensions",
-   "action": "cream_chart+upscale",
+   "action": "cream_flood+upscale",
    "call": "add from CJ: 10.5 x 14.5 cm size chart, matches the page",
    "alt": "Size chart for the leaf pattern solar lantern, 14.5 cm wide and 10.5 cm high",
    "review": true,
    "source": "cj",
+   "flood_tol": 30,
    "output": "03-dimensions-g10.jpg",
    "review_no": 3
   },
@@ -100,6 +101,7 @@
    "alt": "Antique bronze leaf pattern solar lantern on a cream background",
    "review": true,
    "media_id": "gid://shopify/MediaImage/47242393747708",
+   "flood_tol": 25,
    "output": "06-finish-m06.jpg",
    "review_no": 6
   },
