@@ -1,0 +1,175 @@
+{
+ "product": "travertine-up-down-wall-sconce",
+ "product_id": "gid://shopify/Product/15397202559228",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 6,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/68665395871996",
+   "title": "9 in (23 cm) / Warm Glow",
+   "media_id": "gid://shopify/MediaImage/47196799992060",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68665395937532",
+   "title": "9 in (23 cm) / 3-Tone Switchable",
+   "media_id": "gid://shopify/MediaImage/47196799992060",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474062076",
+   "title": "11 in (28 cm) / Warm Glow",
+   "media_id": "gid://shopify/MediaImage/47196800024828",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68665395970300",
+   "title": "11 in (28 cm) / 3-Tone Switchable",
+   "media_id": "gid://shopify/MediaImage/47196800024828",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594474094844",
+   "title": "12.6 in (32 cm) / Warm Glow",
+   "media_id": "gid://shopify/MediaImage/47196800057596",
+   "key": "m10"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68665395904764",
+   "title": "12.6 in (32 cm) / 3-Tone Switchable",
+   "media_id": "gid://shopify/MediaImage/47196800057596",
+   "key": "m10"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-2.jpg?v=1790560607",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main photo: lit sconce fills the frame",
+   "alt": "Travertine up and down wall sconce lit warm on a cream wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209708359932"
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-7.jpg?v=1790560606",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Travertine wall sconce lit on a concrete wall in a hallway",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209708523772"
+  },
+  {
+   "key": "g03",
+   "url": "https://cf.cjdropshipping.com/quick/product/56e5393e-85ea-4df4-9e01-fd2027f26acb.jpg",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "add from CJ: only shot with furniture for scale, a pair beside a TV",
+   "alt": "Two travertine wall sconces lit either side of a wall mounted TV",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-5.jpg?v=1790560606",
+   "position": 4,
+   "role": "lit",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Travertine wall sconce washing light up and down a pale wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209708458236"
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-6.jpg?v=1790560606",
+   "position": 5,
+   "role": "lit",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Travertine wall sconce lit above a grey armchair",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209708491004"
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-4.jpg?v=1790560606",
+   "position": 6,
+   "role": "detail",
+   "action": "keep",
+   "call": "keep, close-up of the stone and down light",
+   "alt": "Close view of the travertine cylinder and its down light",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209708425468"
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-3.png?v=1790560606",
+   "position": 7,
+   "role": "unlit",
+   "action": "cream_flood+upscale",
+   "call": "keep, plain background goes cream, only switched-off photo",
+   "alt": "Travertine wall sconce with walnut wall plate switched off on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209708392700",
+   "flood_tol": 10
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/elegante-travertin-wandlamp-met-warme-led-verlichting-ideaal-voor-sfeervolle-ruimtes-maatopties-28-c-8.png?v=1790560606",
+   "position": 8,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, white frame cropped off",
+   "alt": "Travertine wall sconce lit up and down on a light grey wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209708556540",
+   "crop": [
+    24,
+    18,
+    736,
+    896
+   ]
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/travertine-wall-sconce-23cm-src_ae1dddb0-f2f2-4f6e-9a0d-2976e14d0346.jpg?v=1796866736",
+   "position": 9,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "keep, 9 in size photo, 23 x 6.5 cm matches the page",
+   "alt": "Size photo of the 9 in travertine sconce, 23 cm tall and 6.5 cm wide",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47196799992060"
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/e2b26392-45fc-4e8a-b7bc-06d71c53bb40.jpg?v=1796866736",
+   "position": 10,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "keep, 11 in size photo, 28 x 6.5 cm matches the page",
+   "alt": "Size photo of the 11 in travertine sconce, 28 cm tall and 6.5 cm wide",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47196800024828"
+  },
+  {
+   "key": "m10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/travertine-wall-sconce-32cm-src_ec9c4787-8fc3-4e36-8c81-ef0b79d03d4a.jpg?v=1796866736",
+   "position": 11,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "keep, 12.6 in size photo, 32 x 6.5 cm matches the page",
+   "alt": "Size photo of the 12.6 in travertine sconce, 32 cm tall and 6.5 cm wide",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47196800057596"
+  }
+ ]
+}

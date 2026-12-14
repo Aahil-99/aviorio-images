@@ -1,0 +1,173 @@
+{
+ "product": "glass-globe-tripod-table-lamp",
+ "product_id": "gid://shopify/Product/15397196071164",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 6,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594441916668",
+   "title": "Ivory Cream",
+   "media_id": "gid://shopify/MediaImage/46209632829692",
+   "key": "g10"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594441949436",
+   "title": "Poppy Red",
+   "media_id": "gid://shopify/MediaImage/46209632764156",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68559476293884",
+   "title": "Tangerine",
+   "media_id": "gid://shopify/MediaImage/47176457584892",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68559476326652",
+   "title": "Milk White",
+   "media_id": "gid://shopify/MediaImage/47176457617660",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68559476359420",
+   "title": "Blush Pink",
+   "media_id": "gid://shopify/MediaImage/47176457650428",
+   "key": "m08"
+  }
+ ],
+ "images": [
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug22_2026_01_47_50PM.png?v=1790560071",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main photo: lit globe fills the frame. Polished render like the mushroom and dome you kept",
+   "alt": "Ivory cream glass globe table lamp lit warm on a wooden shelf by a window",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209632862460"
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug22_2026_01_50_06PM.png?v=1790560071",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, render, no defects found",
+   "alt": "Ivory cream glass globe lamp lit on a wire side table beside a bed",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209632829692"
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Gemini_Generated_Image_2nfk4v2nfk4v2nfk.jpg?v=1790560070",
+   "position": 3,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, render, no defects found",
+   "alt": "Ivory cream glass globe lamp lit warm on a walnut pedestal",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209632731388"
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug22_2026_01_58_05PM.png?v=1790560071",
+   "position": 4,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, render, Poppy Red photo",
+   "alt": "Poppy red glass globe table lamp on a walnut nightstand beside a bed",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209632764156"
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug22_2026_02_01_13PM.png?v=1790560070",
+   "position": 5,
+   "role": "lit",
+   "action": "keep",
+   "call": "keep, render",
+   "alt": "Poppy red glass globe lamp glowing on a stack of books on a desk",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209632796924"
+  },
+  {
+   "key": "g12",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/0aa07286-3ed9-4560-a2cd-0acdb46028f4_trans.jpeg",
+   "position": 6,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "add from CJ: 20 x 28 cm, matches the page, switch row cropped off",
+   "alt": "Size photo of the glass globe tripod lamp, 20 cm wide and 28 cm tall",
+   "review": true,
+   "source": "cj",
+   "crop": [
+    25,
+    45,
+    850,
+    420
+   ]
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/5d25b991-f261-45ab-82b0-6ebea4d3dec9.jpg",
+   "position": 7,
+   "role": "finish",
+   "action": "cream_flood+upscale",
+   "call": "add from CJ: real Ivory Cream colour, reads paler yellow than the renders, now the Ivory Cream photo",
+   "alt": "Ivory cream glass globe lamp on a chrome tripod on a cream background",
+   "review": true,
+   "source": "cj",
+   "flood_tol": 20
+  },
+  {
+   "key": "g07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/09/13/07/0c50b786-60d6-41a2-9747-9bf30ad4e758.jpg",
+   "position": 8,
+   "role": "finish",
+   "action": "cream_flood+upscale",
+   "call": "add from CJ: real Poppy Red photo",
+   "alt": "Poppy red glass globe lamp on a chrome tripod on a cream background",
+   "review": true,
+   "source": "cj",
+   "flood_tol": 20
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/0c0e72d6-ce2a-44be-9a25-b47ebed55701.png?v=1796792883",
+   "position": 9,
+   "role": "finish",
+   "action": "cream_flood+upscale",
+   "call": "keep, grey goes cream, Tangerine photo",
+   "alt": "Tangerine glass globe lamp on a chrome tripod on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47176457584892",
+   "flood_tol": 20
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4907c6da-47f6-4bfa-97d9-87f500d85e07.png?v=1796792882",
+   "position": 10,
+   "role": "finish",
+   "action": "cream_flood+upscale",
+   "call": "keep, grey goes cream, globe must stay white, Milk White photo",
+   "alt": "Milk white glass globe lamp on a chrome tripod on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47176457617660",
+   "flood_tol": 12
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/858c4d45-5800-490f-84e9-5a2342543fd7.png?v=1796792883",
+   "position": 11,
+   "role": "finish",
+   "action": "cream_flood+upscale",
+   "call": "keep, grey goes cream, Blush Pink photo",
+   "alt": "Blush pink glass globe lamp on a chrome tripod on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47176457650428",
+   "flood_tol": 20
+  }
+ ]
+}

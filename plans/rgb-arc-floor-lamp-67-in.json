@@ -1,0 +1,259 @@
+{
+ "product": "rgb-arc-floor-lamp-67-in",
+ "product_id": "gid://shopify/Product/15398646120700",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 6,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67602249023740",
+   "title": "Remote Dimmable / Matte Black",
+   "media_id": "gid://shopify/MediaImage/46223849160956",
+   "key": "m08"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67602249056508",
+   "title": "Remote Dimmable / Satin White",
+   "media_id": "gid://shopify/MediaImage/46223849095420",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669590780",
+   "title": "Warm White 3000K / Matte Black",
+   "media_id": "gid://shopify/MediaImage/46223848931580",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669623548",
+   "title": "Warm White 3000K / Satin White",
+   "media_id": "gid://shopify/MediaImage/46223849095420",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669656316",
+   "title": "Warm White 3000K / Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/47208363229436",
+   "key": "m11"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669689084",
+   "title": "Neutral White 4200K / Matte Black",
+   "media_id": "gid://shopify/MediaImage/46223848997116",
+   "key": "m03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669721852",
+   "title": "Neutral White 4200K / Satin White",
+   "media_id": "gid://shopify/MediaImage/46223849095420",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669754620",
+   "title": "Neutral White 4200K / Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/47208363229436",
+   "key": "m11"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669787388",
+   "title": "Daylight 6000K / Matte Black",
+   "media_id": "gid://shopify/MediaImage/46223849029884",
+   "key": "m04"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669820156",
+   "title": "Daylight 6000K / Satin White",
+   "media_id": "gid://shopify/MediaImage/47208363196668",
+   "key": "m10"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669852924",
+   "title": "Daylight 6000K / Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/47208363229436",
+   "key": "m11"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669885692",
+   "title": "RGB Touch Remote / Matte Black",
+   "media_id": "gid://shopify/MediaImage/46223848964348",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669918460",
+   "title": "RGB Touch Remote / Satin White",
+   "media_id": "gid://shopify/MediaImage/47208363163900",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669951228",
+   "title": "RGB Touch Remote / Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/47208363229436",
+   "key": "m11"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694669983996",
+   "title": "RGB + Warm & White Remote / Matte Black",
+   "media_id": "gid://shopify/MediaImage/46223849128188",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694670016764",
+   "title": "RGB + Warm & White Remote / Satin White",
+   "media_id": "gid://shopify/MediaImage/47208363163900",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694670049532",
+   "title": "RGB + Warm & White Remote / Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/47208363229436",
+   "key": "m11"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68694670082300",
+   "title": "Remote Dimmable / Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/47208363229436",
+   "key": "m11"
+  }
+ ],
+ "images": [
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/arc-floor-lamp-casa-di-lumo-2.jpg?v=1790627295",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep, main photo: lamp fills the frame over two lounge chairs",
+   "alt": "Matte black arc floor lamp lit warm over two grey lounge chairs",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46223848964348"
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/arc-floor-lamp-casa-di-lumo-3.jpg?v=1790627295",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Matte black arc floor lamp lit beside a TV wall and gold side table",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46223848997116"
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/arc-floor-lamp-casa-di-lumo-7.jpg?v=1790627295",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Matte black arc floor lamp lit warm over a sofa in a living room",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46223849128188"
+  },
+  {
+   "key": "g08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/6dd77b78-a751-4380-85d1-4cb6bc38d52e.jpg",
+   "position": 4,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "add from CJ: the only size photo, 170 cm tall, 120 cm reach, 32 cm base, matches the page (400 px, upscaled)",
+   "alt": "Size photo of the black arc floor lamp, 170 cm tall with 120 cm reach and 32 cm base",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/arc-floor-lamp-casa-di-lumo-1.jpg?v=1790627295",
+   "position": 5,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Matte black arc floor lamp lit over a grey sofa against a textured wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46223848931580"
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/arc-floor-lamp-casa-di-lumo-4.jpg?v=1790627295",
+   "position": 6,
+   "role": "in-room",
+   "action": "detext+upscale",
+   "call": "keep, small grey wall text removed",
+   "alt": "Matte black arc floor lamp lit beside a navy armchair and gold side table",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46223849029884",
+   "text_boxes": [
+    [
+     100,
+     255,
+     345,
+     295
+    ]
+   ]
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/arc-floor-lamp-casa-di-lumo-5.jpg?v=1790627295",
+   "position": 7,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, upscale from 517 px",
+   "alt": "Matte black arc floor lamp arching over a cream loveseat by a window",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46223849062652"
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5056720f-0d61-406e-9adf-e82b3b4ce40d.jpg?v=1796885555",
+   "position": 8,
+   "role": "feature",
+   "action": "upscale",
+   "call": "keep, RGB remote photo (feature graphic, real remote)",
+   "alt": "Satin white arc floor lamp glowing in rainbow RGB colours with its touch remote",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47208363163900"
+  },
+  {
+   "key": "m10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4623344c-0e57-4787-afaa-09ebbab12971.jpg?v=1796885556",
+   "position": 9,
+   "role": "light colour",
+   "action": "upscale",
+   "call": "keep, Satin White daylight photo",
+   "alt": "Satin white arc floor lamp lit white beside a blue sofa and side table",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47208363196668"
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/arc-floor-lamp-casa-di-lumo-6.jpg?v=1790627295",
+   "position": 10,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Satin White warm photo",
+   "alt": "Satin white arc floor lamp lit warm over a bed in a panelled bedroom",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46223849095420"
+  },
+  {
+   "key": "m11",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/41c89631-c126-4c89-8273-a95dfa6e6a56.jpg?v=1796885555",
+   "position": 11,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Brushed Gold photo",
+   "alt": "Brushed gold arc floor lamp lit over a teal armchair in a dark living room",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47208363229436"
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/arc-floor-lamp-casa-di-lumo-8.jpg?v=1790627295",
+   "position": 12,
+   "role": "unlit",
+   "action": "cream_flood+upscale",
+   "call": "keep, white background goes cream",
+   "alt": "Matte black arc floor lamp switched off on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46223849160956"
+  }
+ ]
+}
