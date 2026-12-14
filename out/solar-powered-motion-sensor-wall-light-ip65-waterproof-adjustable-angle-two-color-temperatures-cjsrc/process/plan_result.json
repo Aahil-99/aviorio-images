@@ -1,0 +1,56 @@
+{
+ "product": "solar-powered-motion-sensor-wall-light-ip65-waterproof-adjustable-angle-two-color-temperatures-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://cf.cjdropshipping.com/20200109/1050351876123.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZHWTY00100 gallery variant Warm white light/White light",
+   "output": "01-src-g01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g02",
+   "url": "https://cf.cjdropshipping.com/20200109/1738163466413.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZHWTY00100 gallery",
+   "output": "02-src-g02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g03",
+   "url": "https://cf.cjdropshipping.com/20200109/3813863761125.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZHWTY00100 gallery",
+   "output": "03-src-g03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g04",
+   "url": "https://cf.cjdropshipping.com/20200109/1299854573838.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZHWTY00100 gallery",
+   "output": "04-src-g04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g05",
+   "url": "https://cf.cjdropshipping.com/20200109/12885819136761.png",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJJZHWTY00100 gallery",
+   "output": "05-src-g05.jpg",
+   "review_no": 5
+  }
+ ]
+}
