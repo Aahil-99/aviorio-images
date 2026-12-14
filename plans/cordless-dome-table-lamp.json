@@ -52,11 +52,12 @@
    "url": "https://cf.cjdropshipping.com/25d9c17b-56bc-424e-8f8d-b9e848fc8f1d.jpg",
    "position": 3,
    "role": "dimensions",
-   "action": "cream_chart+upscale",
+   "action": "cream_flood+upscale",
    "call": "add from CJ: 18 x 30 cm size chart, matches the page (shows charging cable)",
    "alt": "Size chart for the black cordless dome lamp, 18 cm wide and 30 cm tall",
    "review": true,
-   "source": "cj"
+   "source": "cj",
+   "flood_tol": 30
   },
   {
    "key": "m03",

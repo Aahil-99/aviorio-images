@@ -197,6 +197,25 @@ def cream_flood(im, tol=6):
     shade = np.clip(px / np.maximum(ref, 1), 0, 1.02)
     return Image.fromarray(np.clip(px * (1 - w) + shade * target * w, 0, 255).astype('uint8'))
 
+def dehalo(im, min_area=0.002):
+    """After cream: a white glow or cut-out rim the product mask kept (a framed lantern's outline in a size chart) is left as
+    a pure white strip. Recolour each near-white patch bigger than min_area of the image that touches the cream background.
+    Opt-in per photo, never on a white product, and check clear glass after (it tinted a white glass sleeve on a
+    lantern product shot, fine on the size chart) (Aahil, Dec 13, framed solar lantern chart)."""
+    import cv2
+    px = np.asarray(im.convert('RGB')).astype(float); H, W = px.shape[:2]
+    m = ((px.min(2) > 236) & ((px.max(2) - px.min(2)) < 14)).astype(np.uint8)
+    t = np.linspace(0, 1, H)[:, None, None]; target = np.array(CREAM[0]) * (1 - t) + np.array(CREAM[1]) * t
+    creamish = (np.abs(px - target).max(2) < 18).astype(np.uint8)
+    near = cv2.dilate(creamish, np.ones((5, 5), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m, connectivity=8)
+    big = [i for i in range(1, n) if st[i, cv2.CC_STAT_AREA] >= min_area * H * W and (near[lab == i] > 0).any()]
+    halo = np.isin(lab, big).astype(np.uint8)
+    halo = cv2.dilate(halo, np.ones((3, 3), np.uint8))
+    w = cv2.GaussianBlur(halo.astype(float), (0, 0), 1.0)[:, :, None]
+    shade = np.clip(px / 255.0, 0, 1.02)
+    return Image.fromarray(np.clip(px * (1 - w) + shade * target * w, 0, 255).astype('uint8'))
+
 def product_mask_mirror(im, box):
     """Mask of a left-right symmetric product inside box (current pixels): its clearly visible outline joined with
     that outline mirrored, so a side washed out by a reflection keeps its real shape (Aahil, Dec 12, white pendant)."""
@@ -334,6 +353,7 @@ def process(plan_path, src, out):
             elif step == 'cream_flat': res = cream(res, False)  # a pure line drawing, recoloured as a whole
             elif step == 'cream_chart': res = cream(res, 'chart')  # a size chart with a real product photo: the product's own white stays white
             elif step == 'cream_white': res = cream(res, 'white')  # a white product on white: every object protected, only edge-joined background recoloured
+            elif step == 'dehalo': res = dehalo(res)  # after cream: removes a white rim the mask kept (Aahil, Dec 13)
             elif step == 'cream_flood': res = cream_flood(res, it.get('flood_tol', 6))  # white product in a size chart on white: edge-joined background only, no mask (Aahil, Dec 12). Raise flood_tol (25 to 35) when a white or light grey halo is left round the product
             elif step == 'cream_mirror':  # a symmetric product with one side washed out: needs "product_box" in source pixels
                 k = res.size[0] / im.size[0]; res = cream_mirror(res, [round(v * k) for v in it['product_box']])
