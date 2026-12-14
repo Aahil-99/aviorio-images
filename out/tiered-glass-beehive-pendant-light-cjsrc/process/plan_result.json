@@ -1,0 +1,166 @@
+{
+ "product": "tiered-glass-beehive-pendant-light-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://cf.cjdropshipping.com/quick/product/c99e8c53-afe8-46bc-89e5-31c930bd5d14.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 gallery",
+   "output": "01-src-g01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g02",
+   "url": "https://cf.cjdropshipping.com/quick/product/4afad0ec-9a67-4bbc-a83c-a1a5d097e991.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 gallery",
+   "output": "02-src-g02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g03",
+   "url": "https://cf.cjdropshipping.com/quick/product/e4d5dba2-7554-414d-9301-b1e635147bfb.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 gallery",
+   "output": "03-src-g03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g04",
+   "url": "https://cf.cjdropshipping.com/quick/product/a73caa5f-74ea-478e-bd62-47e4f457e3e6.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 gallery",
+   "output": "04-src-g04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g05",
+   "url": "https://cf.cjdropshipping.com/quick/product/1bc62947-1213-4287-a089-dea956994ec8.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 gallery variant Amber",
+   "output": "05-src-g05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/8cf3ed7e-5308-4bbb-891d-c3c69fcf417e_trans.jpeg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 gallery variant Smoky Gray",
+   "output": "06-src-g06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "g07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/d629b832-002f-45fc-80a5-e81f84f91906_trans.jpeg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 gallery",
+   "output": "07-src-g07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "g08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/07/17/09/c08474ca-62fe-4ed4-8b53-a0b6515b03e9.jpg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 gallery variant Pink",
+   "output": "08-src-g08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "g09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/28/02/c3be7cad-c55b-4429-ae2c-4b89e091f58f.jpg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 description",
+   "output": "09-src-g09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/28/02/f53b0072-6f01-434b-822b-7768f807b360.jpg",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 description",
+   "output": "10-src-g10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "g11",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/9f8fa4da-afd1-4e6f-848c-31c9fc9aa2a7_trans.jpeg",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 description",
+   "output": "11-src-g11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "g12",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/7da0b295-2c9c-430d-a33d-39f87dfe4bf1_trans.jpeg",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 description",
+   "output": "12-src-g12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "g13",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/ba26bc94-d2e6-4baf-ae5a-bdbbf9ba4de7_trans.jpeg",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 description",
+   "output": "13-src-g13.jpg",
+   "review_no": 13
+  },
+  {
+   "key": "g14",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/28/02/6fd7e88f-7602-491d-8d7d-d77b6e0c8438.jpg",
+   "position": 14,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 description",
+   "output": "14-src-g14.jpg",
+   "review_no": 14
+  },
+  {
+   "key": "g15",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/35c97c3b-d4a4-4f2c-92bb-d4fd13f02f52_trans.jpeg",
+   "position": 15,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 description",
+   "output": "15-src-g15.jpg",
+   "review_no": 15
+  },
+  {
+   "key": "g16",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/27/08/69772cf4-3e6c-47d2-8e26-a0c3b56bc3c7_trans.jpeg",
+   "position": 16,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2469908 description",
+   "output": "16-src-g16.jpg",
+   "review_no": 16
+  }
+ ]
+}

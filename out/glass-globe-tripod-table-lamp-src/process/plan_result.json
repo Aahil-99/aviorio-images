@@ -1,0 +1,88 @@
+{
+ "product": "glass-globe-tripod-table-lamp-src",
+ "product_id": "gid://shopify/Product/15397196071164",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209632731388",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Gemini_Generated_Image_2nfk4v2nfk4v2nfk.jpg?v=1790560070",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209632764156",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug22_2026_01_58_05PM.png?v=1790560071",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209632796924",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug22_2026_02_01_13PM.png?v=1790560070",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209632829692",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug22_2026_01_50_06PM.png?v=1790560071",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209632862460",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPTImageAug22_2026_01_47_50PM.png?v=1790560071",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/47176457584892",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/0c0e72d6-ce2a-44be-9a25-b47ebed55701.png?v=1796792883",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "output": "06-src-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/47176457617660",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4907c6da-47f6-4bfa-97d9-87f500d85e07.png?v=1796792882",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "output": "07-src-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/47176457650428",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/858c4d45-5800-490f-84e9-5a2342543fd7.png?v=1796792883",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "output": "08-src-m08.jpg",
+   "review_no": 8
+  }
+ ]
+}

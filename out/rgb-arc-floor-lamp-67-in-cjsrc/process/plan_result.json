@@ -1,0 +1,186 @@
+{
+ "product": "rgb-arc-floor-lamp-67-in-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://cf.cjdropshipping.com/quick/product/5056720f-0d61-406e-9adf-e82b3b4ce40d.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 gallery",
+   "output": "01-src-g01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g02",
+   "url": "https://cf.cjdropshipping.com/quick/product/5b27a681-6d91-47a8-813d-d4f4a3ea1ddd.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 gallery",
+   "output": "02-src-g02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g03",
+   "url": "https://cf.cjdropshipping.com/quick/product/4623344c-0e57-4787-afaa-09ebbab12971.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 gallery",
+   "output": "03-src-g03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g04",
+   "url": "https://cf.cjdropshipping.com/quick/product/41c89631-c126-4c89-8273-a95dfa6e6a56.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 gallery",
+   "output": "04-src-g04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g05",
+   "url": "https://cf.cjdropshipping.com/quick/product/52bdb3c4-8f16-4a50-bf7f-0d1d2a2574fb.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 gallery",
+   "output": "05-src-g05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/22179951-0693-4c97-b85f-9a92c9630b7d.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 gallery variant Neutral Light 4200K-Golden Lamp Body-US/Neutral Light 4200K-Golden Lamp Body-EU/Neutral Light 4200K-Golden Lamp Body-AU/Neutral Light 4200K-Golden Lamp Body-UK/RGB Magic Touch Remote Control-Golden Lamp Body-US/RGB Magic Touch Remote Control-Golden Lamp Body-EU/RGB Magic Touch Remote Control-Golden Lamp Body-AU/RGB Magic Touch Remote Control-Golden Lamp Body-UK/RGB White Light Warm Light-Golden Lamp Body-US/RGB White Light Warm Light-Golden Lamp Body-EU/RGB White Light Warm Light-Golden Lamp Body-AU/RGB White Light Warm Light-Golden Lamp Body-UK/Remote Control Dimming-Golden Lamp Body-US/Remote Control Dimming-Golden Lamp Body-EU/Remote Control Dimming-Golden Lamp Body-AU/Remote Control Dimming-Golden Lamp Body-UK/Warm Light 3000K-Golden Lamp Body-US/Warm Light 3000K-Golden Lamp Body-EU/Warm Light 3000K-Golden Lamp Body-AU/Warm Light 3000K-Golden Lamp Body-UK/White Light 6000K-Golden Lamp Body-US/White Light 6000K-Golden Lamp Body-EU/White Light 6000K-Golden Lamp Body-AU/White Light 6000K-Golden Lamp Body-UK",
+   "output": "06-src-g06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "g07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/7def0ca7-51e3-4994-b97a-893dfc919215.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 gallery variant Neutral Light 4200K-White Lamp Body-US/Neutral Light 4200K-White Lamp Body-EU/Neutral Light 4200K-White Lamp Body-AU/Neutral Light 4200K-White Lamp Body-UK/RGB Magic Touch Remote Control-White Lamp Body-US/RGB Magic Touch Remote Control-White Lamp Body-EU/RGB Magic Touch Remote Control-White Lamp Body-AU/RGB Magic Touch Remote Control-White Lamp Body-UK/RGB White Light Warm Light-White Lamp Body-US/RGB White Light Warm Light-White Lamp Body-EU/RGB White Light Warm Light-White Lamp Body-AU/RGB White Light Warm Light-White Lamp Body-UK/Remote Control Dimming-White Lamp Body-US/Remote Control Dimming-White Lamp Body-EU/Remote Control Dimming-White Lamp Body-AU/Remote Control Dimming-White Lamp Body-UK/Warm Light 3000K-White Lamp Body-US/Warm Light 3000K-White Lamp Body-EU/Warm Light 3000K-White Lamp Body-AU/Warm Light 3000K-White Lamp Body-UK/White Light 6000K-White Lamp Body-US/White Light 6000K-White Lamp Body-EU/White Light 6000K-White Lamp Body-AU/White Light 6000K-White Lamp Body-UK",
+   "output": "07-src-g07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "g08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/6dd77b78-a751-4380-85d1-4cb6bc38d52e.jpg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 gallery variant Neutral Light 4200K-Black Lamp Body-US/Neutral Light 4200K-Black Lamp Body-EU/Neutral Light 4200K-Black Lamp Body-AU/Neutral Light 4200K-Black Lamp Body-UK/RGB Magic Touch Remote Control-Black Lamp Body-US/RGB Magic Touch Remote Control-Black Lamp Body-EU/RGB Magic Touch Remote Control-Black Lamp Body-AU/RGB Magic Touch Remote Control-Black Lamp Body-UK/RGB White Light Warm Light-Black Lamp Body-US/RGB White Light Warm Light-Black Lamp Body-EU/RGB White Light Warm Light-Black Lamp Body-AU/RGB White Light Warm Light-Black Lamp Body-UK/Remote Control Dimming-Black Lamp Body-US/Remote Control Dimming-Black Lamp Body-EU/Remote Control Dimming-Black Lamp Body-AU/Remote Control Dimming-Black Lamp Body-UK/Warm Light 3000K-Black Lamp Body-US/Warm Light 3000K-Black Lamp Body-EU/Warm Light 3000K-Black Lamp Body-AU/Warm Light 3000K-Black Lamp Body-UK/White Light 6000K-Black Lamp Body-US/White Light 6000K-Black Lamp Body-EU/White Light 6000K-Black Lamp Body-AU/White Light 6000K-Black Lamp Body-UK",
+   "output": "08-src-g08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "g09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/d3e14897-9a30-49e0-b9a6-5ca350c2f135_trans.jpeg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "09-src-g09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/5634fbb8-8b6b-44ea-879a-05c6560b50e2_trans.jpeg",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "10-src-g10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "g11",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/54fe4272-7a4e-4cd9-97ba-b41dd4e014a3_trans.jpeg",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "11-src-g11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "g12",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/fe8bbf32-63e4-4d10-9b47-9e4ccae3afea_trans.jpeg",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "12-src-g12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "g13",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/41caecaa-6235-401b-8dca-c3da369a0a80_trans.jpeg",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "13-src-g13.jpg",
+   "review_no": 13
+  },
+  {
+   "key": "g14",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/e43ab5de-d4ff-4e9a-ba7c-a7cd757cf77f_trans.jpeg",
+   "position": 14,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "14-src-g14.jpg",
+   "review_no": 14
+  },
+  {
+   "key": "g15",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/3e45688a-7b41-471c-98bc-d4186e2768c6_trans.jpeg",
+   "position": 15,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "15-src-g15.jpg",
+   "review_no": 15
+  },
+  {
+   "key": "g16",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/87bfdada-96a1-47e2-98d6-40723f481a68_trans.jpeg",
+   "position": 16,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "16-src-g16.jpg",
+   "review_no": 16
+  },
+  {
+   "key": "g17",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/82a3aa48-9f82-43ec-81b3-9e62640651bc_trans.jpeg",
+   "position": 17,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "17-src-g17.jpg",
+   "review_no": 17
+  },
+  {
+   "key": "g18",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/29/09/d648105d-d547-4f7d-af76-221805717403_trans.jpeg",
+   "position": 18,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2388876 description",
+   "output": "18-src-g18.jpg",
+   "review_no": 18
+  }
+ ]
+}

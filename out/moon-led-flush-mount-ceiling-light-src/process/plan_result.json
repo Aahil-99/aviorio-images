@@ -1,0 +1,88 @@
+{
+ "product": "moon-led-flush-mount-ceiling-light-src",
+ "product_id": "gid://shopify/Product/15397202166012",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209703837948",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF-05.png?v=1790560580",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "output": "01-src-m01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209703870716",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF-04.png?v=1790560580",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "output": "02-src-m02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209703903484",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF-02.png?v=1790560581",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "output": "03-src-m03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209703936252",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF_Tekengebied1.png?v=1790560580",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "output": "04-src-m04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209703969020",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/MOONFF-03.png?v=1790560580",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "output": "05-src-m05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/47196580118780",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/moon-ceiling-light-stepless-tones_a76e55e0-c768-4f2c-b912-2202dd4cd070.jpg?v=1796864752",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "output": "06-src-m06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/47196580151548",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/moon-ceiling-light-stepless-tones_c820c12d-0565-4065-8974-1e07c48b9699.jpg?v=1796864752",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "output": "07-src-m07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/47196634710268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/moon-ceiling-light-stepless-tones_e3349414-fd9d-49a5-93f7-a83b8861b44f.jpg?v=1796865414",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "output": "08-src-m08.jpg",
+   "review_no": 8
+  }
+ ]
+}
