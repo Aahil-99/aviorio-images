@@ -172,6 +172,22 @@ def cream(im, product=True):
     out = px * (1 - w) + shade * target * w
     return Image.fromarray(np.clip(out, 0, 255).astype('uint8'))
 
+def cream_wall(im):
+    """A plain wall with a colour of its own (beige, tan) behind a product: cream() skips it because the wall is too
+    saturated and leaves patches. Recolour everything outside the product mask to cream, keeping the wall's brightness
+    so a lamp's glow and soft shadows stay (Aahil, Dec 14: tiered pendant lit photo on a beige wall should be cream).
+    Only for a plain wall with no props: the mask treats anything that isn't the product as background."""
+    global _rembg
+    from rembg import remove, new_session
+    _rembg = _rembg or new_session('birefnet-general')
+    px = np.asarray(im.convert('RGB')).astype(float); H, W = px.shape[:2]; b = max(4, min(H, W) // 50)
+    a = np.asarray(remove(im, session=_rembg, only_mask=True)).astype(float) / 255.0
+    lum = px.mean(2)
+    ref = np.median(np.concatenate([lum[:b].ravel(), lum[-b:].ravel(), lum[:, :b].ravel(), lum[:, -b:].ravel()]))
+    t = np.linspace(0, 1, H)[:, None, None]; target = np.array(CREAM[0]) * (1 - t) + np.array(CREAM[1]) * t
+    shade = np.clip(lum / max(ref, 1), 0, 1.15)[:, :, None]; w = (1 - a)[:, :, None]
+    return Image.fromarray(np.clip(px * (1 - w) + np.clip(shade * target, 0, 255) * w, 0, 255).astype('uint8'))
+
 _esr = {}
 def cream_flood(im, tol=6):
     """Recolour only the old pure background joined to the image edge, with no product mask, so a white product with
@@ -352,6 +368,7 @@ def process(plan_path, src, out):
             elif step == 'cream': res = cream(res)  # white or grey background to cream, photo kept
             elif step == 'cream_flat': res = cream(res, False)  # a pure line drawing, recoloured as a whole
             elif step == 'cream_chart': res = cream(res, 'chart')  # a size chart with a real product photo: the product's own white stays white
+            elif step == 'cream_wall': res = cream_wall(res)  # tinted plain wall (beige, tan) that cream() leaves patchy: all but the product to cream, brightness kept (Aahil, Dec 14)
             elif step == 'cream_white': res = cream(res, 'white')  # a white product on white: every object protected, only edge-joined background recoloured
             elif step == 'dehalo': res = dehalo(res)  # after cream: removes a white rim the mask kept (Aahil, Dec 13)
             elif step == 'cream_flood': res = cream_flood(res, it.get('flood_tol', 6))  # white product in a size chart on white: edge-joined background only, no mask (Aahil, Dec 12). Raise flood_tol (25 to 35) when a white or light grey halo is left round the product
