@@ -1,0 +1,342 @@
+{
+ "product": "macaron-wall-sconce-up-down-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://cf.cjdropshipping.com/quick/product/b3e385ed-41d4-4b74-bfeb-6f1e8eecf1c3.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 variant Brick Red & Olive (31EV)"
+  },
+  {
+   "key": "g02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/04/03/05/d3b71d08-5911-49ea-9f55-f7f54cd6983f.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 variant Cream (40NM)"
+  },
+  {
+   "key": "g03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/23/03/6d838fb6-5dd7-4bac-a116-6893799987f9.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 variant Brick Red (47UF)"
+  },
+  {
+   "key": "g04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/14/01/14b2da0a-3431-4de3-a8b1-93b16b445948.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 variant Brick Red & Black (65MN)"
+  },
+  {
+   "key": "g05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/14/01/e58b9b6f-71a6-4eb3-a27a-e25f99b78126.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 variant Cream & Olive (66NM)"
+  },
+  {
+   "key": "g06",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238130329100.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g07",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238140321400.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g08",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238140323800.jpg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g09",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238140326300.jpg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g10",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238140328100.jpg",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g11",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238140329700.jpg",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g12",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238150323600.jpg",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g13",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238150325700.jpg",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g14",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238150327400.jpg",
+   "position": 14,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g15",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238150329100.jpg",
+   "position": 15,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g16",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238160321200.jpg",
+   "position": 16,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g17",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238160324600.jpg",
+   "position": 17,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g18",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238160326500.jpg",
+   "position": 18,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g19",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238160329000.jpg",
+   "position": 19,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g20",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238170320600.jpg",
+   "position": 20,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g21",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238170323300.jpg",
+   "position": 21,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g22",
+   "url": "https://cf.cjdropshipping.com/17119296/2404011238170325200.jpg",
+   "position": 22,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2001048 description"
+  },
+  {
+   "key": "g23",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/1773bda7-eb7d-41c0-94a2-c40af3e4aa23.jpg",
+   "position": 23,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery variant Pink (Salmon Pink, linked)"
+  },
+  {
+   "key": "g24",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/10cbc7bf-ef6b-412a-9397-131432659242.jpg",
+   "position": 24,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery variant Wine Red"
+  },
+  {
+   "key": "g25",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/4e502424-2be0-4ade-8c4d-81c1bc0680f1.jpg",
+   "position": 25,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery variant Army Green"
+  },
+  {
+   "key": "g26",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/aa4c2014-8318-439c-a2fe-344d813b3d31.jpg",
+   "position": 26,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery variant Beige"
+  },
+  {
+   "key": "g27",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/2fe062ff-0e02-4a5a-a9c0-b9a0c3890b0e.jpg",
+   "position": 27,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery variant Black (linked)"
+  },
+  {
+   "key": "g28",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/04/03/04/0214dcc0-23a5-4d59-b159-8664f8e03156.jpg",
+   "position": 28,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery"
+  },
+  {
+   "key": "g29",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/05/30/03/afb55de1-7ed3-4204-9741-c1761454c012.jpg",
+   "position": 29,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery"
+  },
+  {
+   "key": "g30",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/04/08/f3c0c63d-b945-4389-bf97-75ec6b731c90.jpg",
+   "position": 30,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery variant Green and green (Olive Green, linked)"
+  },
+  {
+   "key": "g31",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/06/03/2a221b8e-bb14-4633-821b-c96fe542e151.jpg",
+   "position": 31,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery"
+  },
+  {
+   "key": "g32",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/06/03/5a5bbd53-18fb-4022-be6e-4946c0bb670a.jpg",
+   "position": 32,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery"
+  },
+  {
+   "key": "g33",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/06/03/818f3bca-1f93-45eb-912e-8e1b3f30c9e9.jpg",
+   "position": 33,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery"
+  },
+  {
+   "key": "g34",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/06/03/83ed6cc6-9ae5-43c3-aaf6-792e2c6fc910.jpg",
+   "position": 34,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery"
+  },
+  {
+   "key": "g35",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/06/03/01e8dbd4-5979-4c3e-afbd-1ae97a98b1a0.jpg",
+   "position": 35,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 gallery"
+  },
+  {
+   "key": "g36",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/fccd4fe8-cb45-4b9a-9cac-3714bfee1e89.jpg",
+   "position": 36,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 description"
+  },
+  {
+   "key": "g37",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/477ea120-0276-480c-bf1f-9459a2034d7d.jpg",
+   "position": 37,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 description"
+  },
+  {
+   "key": "g38",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/eb2150e0-596d-451f-927b-0126d0afcee6.jpg",
+   "position": 38,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 description"
+  },
+  {
+   "key": "g39",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/c17c4a26-5383-4611-9498-f32c207ee993.jpg",
+   "position": 39,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 description"
+  },
+  {
+   "key": "g40",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/9b02d803-78db-4ad1-9810-d0ba05599616.jpg",
+   "position": 40,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 description"
+  },
+  {
+   "key": "g41",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/084a6f77-e5c9-49b7-8bcb-5e51a1fc307f.jpg",
+   "position": 41,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 description"
+  },
+  {
+   "key": "g42",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/02/28/05/283db3f5-d7ff-4ab4-9ec2-271f537c8133.jpg",
+   "position": 42,
+   "role": "src",
+   "action": "keep",
+   "note": "keep CJ CJYD2770272 description"
+  }
+ ]
+}
