@@ -1,0 +1,94 @@
+{
+ "product": "b5-cream-test",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m02a",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-m07.jpg?v=1795990048",
+   "position": 1,
+   "role": "test",
+   "action": "cream",
+   "output": "01-test-m02a.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m02b",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-m07.jpg?v=1795990048",
+   "position": 2,
+   "role": "test",
+   "action": "cream_white",
+   "output": "02-test-m02b.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m10a",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/09-size-m06.jpg?v=1795990048",
+   "position": 3,
+   "role": "test",
+   "action": "cream",
+   "output": "03-test-m10a.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g26a",
+   "url": "https://cf.cjdropshipping.com/quick/product/0a6d0a99-9da8-4816-a702-6e1829784fd2.jpg",
+   "position": 4,
+   "role": "test",
+   "action": "cream+upscale",
+   "crop": [
+    0,
+    450,
+    790,
+    1135
+   ],
+   "output": "04-test-g26a.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g26b",
+   "url": "https://cf.cjdropshipping.com/quick/product/0a6d0a99-9da8-4816-a702-6e1829784fd2.jpg",
+   "position": 5,
+   "role": "test",
+   "action": "cream_chart+upscale",
+   "crop": [
+    0,
+    450,
+    790,
+    1135
+   ],
+   "output": "05-test-g26b.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g18a",
+   "url": "https://cf.cjdropshipping.com/25d9c17b-56bc-424e-8f8d-b9e848fc8f1d.jpg",
+   "position": 6,
+   "role": "test",
+   "action": "cream_flood+upscale",
+   "flood_tol": 30,
+   "output": "06-test-g18a.jpg",
+   "edge_check": "look: 5% of the short side has no edge in the photo",
+   "review_no": 6
+  },
+  {
+   "key": "g10a",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/02/27/03/58443616-f718-4e7e-b2a3-a0f978667378_trans.jpeg",
+   "position": 7,
+   "role": "test",
+   "action": "cream_flood+upscale",
+   "flood_tol": 30,
+   "output": "07-test-g10a.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m06a",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/086bd6ea-560c-438f-ae6f-e88d0b526866_trans.jpg?v=1796969164",
+   "position": 8,
+   "role": "test",
+   "action": "cream_flood+upscale",
+   "flood_tol": 25,
+   "output": "08-test-m06a.jpg",
+   "review_no": 8
+  }
+ ]
+}
