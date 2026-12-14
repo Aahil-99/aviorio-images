@@ -130,6 +130,11 @@ Every photo, chart and spec must match the product CJ actually ships (Aahil, Dec
    - CJ photos the store lacks that pass the fake-photo check: add them as new plan images with `"media_id": ""` when they fill a gap (More real photos).
 6. CJ's photos only show what ships. They never override Aahil's keep on a store photo that shows the same product.
 7. Page vs CJ (Aahil, Dec 14: photos congruent with the page, the page congruent with CJ). Compare the live title, description and options with CJ's description and variants: material, every dimension, IP rating, wattage, lumens, battery, voltage, light tones and which variants CJ makes. aviorio-product-checklist C-24 owns this, but products certified before C-24 compared copy with CJ were never checked: their registry Notes (column O) have no "copy to CJ spec" or C-24 entry (Solar Outdoor Lantern, certified 26 to 29 Nov, page said aluminum and IP65 while CJ says stainless steel). List every mismatch in the preview with the page's words and CJ's words, propose the description change (CJ wins, as in C-24), and apply it only on his yes. Variants CJ doesn't make go in the preview as a question, never removed here.
+   Before calling anything a mismatch (Dec 14, batch 6: three wrong flags on the moon light and travertine sconce):
+   - Read the registry Notes (column O) first. A CJ ticket answer recorded there (sconce J-059: 110-240V, E27, bulbs included) outranks CJ's listing text. A "copy rewritten to CJ spec" or C-24 entry means the copy was already checked, so only check what changed since.
+   - Compare only with the CJ variants that Variant links routes to, never other variants on the same listing (the sconce's slotted 28 cm card says G9, the moon's older 36W size photo).
+   - A page line about a variant that is sold out with route none is not a mismatch.
+   - A spec that matches CJ is congruent even if it looks wrong for the US (220V). Raise that as its own question to Aahil, never as a page mismatch.
 
 ## Variant photo check
 A required check (Aahil, Nov 30). When a shopper picks an option, the gallery jumps to that variant's photo, so every variant must open on a photo of itself. Products with only "Default Title" pass with nothing to do.
