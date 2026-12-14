@@ -14,7 +14,7 @@
    "id": "gid://shopify/ProductVariant/50652372992252",
    "title": "White / 2 Pieces",
    "media_id": "gid://shopify/MediaImage/39702683058428",
-   "key": "m03"
+   "key": "m02"
   },
   {
    "id": "gid://shopify/ProductVariant/68805486215420",
@@ -36,7 +36,7 @@
    "position": 1,
    "role": "hero",
    "action": "upscale",
-   "call": "ask H1: whole owl evenly lit in a night scene",
+   "call": "keep (Aahil Dec 14)",
    "alt": "White solar owl garden light glowing on a lawn in front of a house at night",
    "review": true,
    "media_id": "gid://shopify/MediaImage/39702683025660"
@@ -44,10 +44,10 @@
   {
    "key": "m03",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_f8c024a1-f867-43e7-bbf7-68768ca71715.png?v=1785082203",
-   "position": 2,
+   "position": 0,
    "role": "lit",
-   "action": "upscale",
-   "call": "ask: night scene looks pasted together, proposed White 2 Pieces photo",
+   "action": "cut",
+   "call": "cut: looks pasted together, m02 kept for the pair instead (Aahil Dec 14)",
    "alt": "Two white solar owl garden lights glowing at night",
    "review": true,
    "media_id": "gid://shopify/MediaImage/39702683091196"
@@ -79,11 +79,12 @@
    "key": "m02",
    "media_id": "gid://shopify/MediaImage/39702683058428",
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_9636d8c7-f84d-4def-a9d6-302af827bb53.png?v=1785082204",
-   "position": 0,
-   "role": "cut",
-   "action": "cut",
-   "call": "cut H1: owls glow in full daylight (White 2 Pieces photo)",
-   "review": true
+   "position": 2,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep (Aahil Dec 14: only pair photo, least pasted in)",
+   "review": true,
+   "alt": "Two white solar owl garden lights glowing beside a tulip bed and lawn"
   },
   {
    "key": "m04",
