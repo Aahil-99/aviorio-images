@@ -40,7 +40,7 @@
   },
   {
    "key": "c06",
-   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/0c60a9bb-49de-42cd-bfd9-547429b50ddd_trans.jpeg",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/38b0e731-9cdd-4ab8-909e-5fedcacb5b0e_trans.jpeg",
    "position": 2,
    "role": "lit in-room",
    "action": "keep",
@@ -64,14 +64,14 @@
   },
   {
    "key": "d05",
-   "url": "https://cf.cjdropshipping.com/17220384/2407270226020323400.jpg",
+   "url": "https://cf.cjdropshipping.com/17220384/2407270226010327800.jpg",
    "position": 4,
    "role": "finish options",
    "action": "cream",
    "call": "keep, both finishes lit, 1800mAh and 480 minutes as on CJ",
    "alt": "Matte black and satin white accent spotlights lit side by side, 1800 mAh battery",
    "output": "04-finish-options-d05.jpg",
-   "edge_check": "look: 26% of the short side has no edge in the photo",
+   "edge_check": "look: 19% of the short side has no edge in the photo",
    "review_no": 4
   },
   {
@@ -87,30 +87,31 @@
   },
   {
    "key": "c04",
-   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/38b0e731-9cdd-4ab8-909e-5fedcacb5b0e_trans.jpeg",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/0c60a9bb-49de-42cd-bfd9-547429b50ddd_trans.jpeg",
    "position": 6,
    "role": "detail",
    "action": "cream_white",
    "call": "keep, front view with touch button and USB-C port",
    "alt": "Front view of the white spotlight showing the LED lens, touch button and USB-C charging port",
    "output": "06-detail-c04.jpg",
-   "edge_check": "look: 7% of the short side has no edge in the photo",
+   "edge_check": "look: 14% of the short side has no edge in the photo",
    "review_no": 6
   },
   {
    "key": "d07",
-   "url": "https://cf.cjdropshipping.com/17220384/2407270226020324700.jpg",
+   "url": "https://cf.cjdropshipping.com/17220384/2407270226020323400.jpg",
    "position": 7,
    "role": "detail",
    "action": "cream",
    "call": "keep, aluminum housing card as on CJ",
    "alt": "White accent spotlight with its aluminum housing and baked matte finish, lit warm",
    "output": "07-detail-d07.jpg",
+   "edge_check": "look: 26% of the short side has no edge in the photo",
    "review_no": 7
   },
   {
    "key": "d08",
-   "url": "https://cf.cjdropshipping.com/17220384/2407270226010320000.jpg",
+   "url": "https://cf.cjdropshipping.com/17220384/2407270226020324700.jpg",
    "position": 8,
    "role": "in-room",
    "action": "keep",
@@ -246,5 +247,6 @@
    "call": "cut, black photo is not CJ's lamp",
    "review_no": 20
   }
- ]
+ ],
+ "batch": "cj-switch"
 }
