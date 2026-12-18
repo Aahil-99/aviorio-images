@@ -1,0 +1,151 @@
+{
+ "product": "spec-desklamp",
+ "mode": "grid",
+ "variants": [],
+ "images": [
+  {
+   "key": "s01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3e67c14d-c5e3-4f04-911b-53c44163daef.jpg?v=1785082248",
+   "action": "keep",
+   "call": "S01"
+  },
+  {
+   "key": "s02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/08ab6062-f93c-4432-9d31-8b0498447ae6.jpg?v=1785082248",
+   "action": "keep",
+   "call": "S02"
+  },
+  {
+   "key": "s03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/19259fe9-0869-4036-aeb2-529d4b2b6cc3.jpg?v=1785082248",
+   "action": "keep",
+   "call": "S03"
+  },
+  {
+   "key": "s04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2a3c6689-9789-40d5-9ede-b1a45252cb83.jpg?v=1785082248",
+   "action": "keep",
+   "call": "S04"
+  },
+  {
+   "key": "s05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/87ce5d6c-071b-44f7-8111-48b7771ea222_43b641a9-22c3-4ca9-8380-7739951ad20c.jpg?v=1785082248",
+   "action": "keep",
+   "call": "S05"
+  },
+  {
+   "key": "s06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5bb37c44-db89-4a6d-a3d4-00a13127ca90_20ac43a8-bea1-42d0-b493-427e083028ae.jpg?v=1785082248",
+   "action": "keep",
+   "call": "S06"
+  },
+  {
+   "key": "c01",
+   "url": "https://cf.cjdropshipping.com/7862edc3-08ac-4a25-8b79-58818887b85d.jpg",
+   "action": "keep",
+   "call": "C01 CJSN1830256"
+  },
+  {
+   "key": "c02",
+   "url": "https://cf.cjdropshipping.com/1b4f4bf0-856f-4991-b796-0813fe302b47_trans.jpeg",
+   "action": "keep",
+   "call": "C02 CJSN1830256"
+  },
+  {
+   "key": "c03",
+   "url": "https://cf.cjdropshipping.com/5b5d42e5-3814-46ae-a891-029f4af0b2c1.jpg",
+   "action": "keep",
+   "call": "C03 CJSN1830256"
+  },
+  {
+   "key": "c04",
+   "url": "https://cf.cjdropshipping.com/7dfeb22f-f00d-4e6d-be43-4e7108ad1a5b_trans.jpeg",
+   "action": "keep",
+   "call": "C04 CJSN1830256"
+  },
+  {
+   "key": "c05",
+   "url": "https://cf.cjdropshipping.com/373daab2-0f87-426f-ab73-ff5b3f7de314_trans.jpeg",
+   "action": "keep",
+   "call": "C05 CJSN1830256"
+  },
+  {
+   "key": "c06",
+   "url": "https://cf.cjdropshipping.com/ea374a0f-d21b-488d-b0fe-786b72a21404_trans.jpeg",
+   "action": "keep",
+   "call": "C06 CJSN1830256"
+  },
+  {
+   "key": "c07",
+   "url": "https://cf.cjdropshipping.com/d85581cf-97eb-4eba-abe9-3f81949caec6.jpg",
+   "action": "keep",
+   "call": "C07 CJSN1830256"
+  },
+  {
+   "key": "c08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/10/07/06/7857f22c-b6ac-434e-ac8d-6f331a186a68_trans.jpeg",
+   "action": "keep",
+   "call": "C08 CJSN1830256"
+  },
+  {
+   "key": "d01",
+   "url": "https://cf.cjdropshipping.com/7660b7ed-26e9-4f68-8e52-43f9f76936ee_trans.jpeg",
+   "action": "keep",
+   "call": "D01 CJSN1830256"
+  },
+  {
+   "key": "d02",
+   "url": "https://cf.cjdropshipping.com/c99f967d-1951-4d99-a1fe-4e5152423732_trans.jpeg",
+   "action": "keep",
+   "call": "D02 CJSN1830256"
+  },
+  {
+   "key": "d03",
+   "url": "https://cf.cjdropshipping.com/01a92d4e-5f1d-40cf-a087-200d10bbd1db_trans.jpeg",
+   "action": "keep",
+   "call": "D03 CJSN1830256"
+  },
+  {
+   "key": "d04",
+   "url": "https://cf.cjdropshipping.com/a3e92a0d-bb19-4aa2-9dda-b49b17f3f477_trans.jpeg",
+   "action": "keep",
+   "call": "D04 CJSN1830256"
+  },
+  {
+   "key": "d05",
+   "url": "https://cf.cjdropshipping.com/866f6ccb-8950-4014-b388-eeb28867a53b_trans.jpeg",
+   "action": "keep",
+   "call": "D05 CJSN1830256"
+  },
+  {
+   "key": "d06",
+   "url": "https://cf.cjdropshipping.com/f60cb313-5eaa-473c-8aeb-ffc0c6e44527_trans.jpeg",
+   "action": "keep",
+   "call": "D06 CJSN1830256"
+  },
+  {
+   "key": "d07",
+   "url": "https://cf.cjdropshipping.com/f40e9265-aa59-4305-a8a4-81da75530676.jpg",
+   "action": "keep",
+   "call": "D07 CJSN1830256"
+  },
+  {
+   "key": "d08",
+   "url": "https://cf.cjdropshipping.com/772b364b-f87d-426d-9411-2f78f388732c.jpg",
+   "action": "keep",
+   "call": "D08 CJSN1830256"
+  },
+  {
+   "key": "d09",
+   "url": "https://cf.cjdropshipping.com/7cb87ced-ee8e-4cbc-9cff-1f857f45cbb1.jpg",
+   "action": "keep",
+   "call": "D09 CJSN1830256"
+  },
+  {
+   "key": "d10",
+   "url": "https://cf.cjdropshipping.com/5fafebe2-bc9c-4b2f-8509-65e0e4a8cfc0.jpg",
+   "action": "keep",
+   "call": "D10 CJSN1830256"
+  }
+ ]
+}

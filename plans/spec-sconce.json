@@ -1,0 +1,151 @@
+{
+ "product": "spec-sconce",
+ "mode": "grid",
+ "variants": [],
+ "images": [
+  {
+   "key": "s01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-m01_6548fb11-6b09-4ff9-b54e-be3d242ff34a.jpg?v=1797115113",
+   "action": "keep",
+   "call": "S01"
+  },
+  {
+   "key": "s02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3105514871159595934.jpg?v=1797276524",
+   "action": "keep",
+   "call": "S02"
+  },
+  {
+   "key": "s03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/02-finish-m08.jpg?v=1797115113",
+   "action": "keep",
+   "call": "S03"
+  },
+  {
+   "key": "s04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ec5ea24e8d944a1b9d2bb383235c9a99.webp?v=1790626947",
+   "action": "keep",
+   "call": "S04"
+  },
+  {
+   "key": "s05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/7e66e3494270441fa9b84077b715b50c.webp?v=1790626948",
+   "action": "keep",
+   "call": "S05"
+  },
+  {
+   "key": "s06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c3ab35a690fa4182bc6f52318d93775e.webp?v=1790626947",
+   "action": "keep",
+   "call": "S06"
+  },
+  {
+   "key": "s07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/a9642e39f1dd4fbab798f09dcfd6939d.webp?v=1790626948",
+   "action": "keep",
+   "call": "S07"
+  },
+  {
+   "key": "s08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/a203081d6ce24791b3036db40889017c.webp?v=1790626948",
+   "action": "keep",
+   "call": "S08"
+  },
+  {
+   "key": "s09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1d58007d-a31d-4b7c-b033-2d21d2e42537.png?v=1796281716",
+   "action": "keep",
+   "call": "S09"
+  },
+  {
+   "key": "s10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ef3a0b7a-758d-424a-84da-15a4ccaa0d88.png?v=1796281716",
+   "action": "keep",
+   "call": "S10"
+  },
+  {
+   "key": "c01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/579e0188-14b6-44ec-b778-0a24b1048d6d.jpg",
+   "action": "keep",
+   "call": "C01 CJJT2461674"
+  },
+  {
+   "key": "c02",
+   "url": "https://cf.cjdropshipping.com/quick/product/39b2977f-761d-47c2-8ed3-f75de455d281.jpg",
+   "action": "keep",
+   "call": "C02 CJJT2461674"
+  },
+  {
+   "key": "c03",
+   "url": "https://cf.cjdropshipping.com/quick/product/98121f49-4695-4532-ac51-c19771b4c7dc.jpg",
+   "action": "keep",
+   "call": "C03 CJJT2461674"
+  },
+  {
+   "key": "c04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/1d58007d-a31d-4b7c-b033-2d21d2e42537.jpg",
+   "action": "keep",
+   "call": "C04 CJJT2461674"
+  },
+  {
+   "key": "c05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/31197a62-4485-47dc-8109-3aba9adb2216_trans.jpeg",
+   "action": "keep",
+   "call": "C05 CJJT2461674"
+  },
+  {
+   "key": "c06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/ef3a0b7a-758d-424a-84da-15a4ccaa0d88.jpg",
+   "action": "keep",
+   "call": "C06 CJJT2461674"
+  },
+  {
+   "key": "c07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/14272767-5fba-4a5d-80a2-5e4ffe52ad24.jpg",
+   "action": "keep",
+   "call": "C07 CJJT2461674"
+  },
+  {
+   "key": "c08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/c1641191-9019-4ef1-a536-3714611a2527_trans.jpeg",
+   "action": "keep",
+   "call": "C08 CJJT2461674"
+  },
+  {
+   "key": "d01",
+   "url": "https://cf.cjdropshipping.com/quick/product/b3fce967-8526-42e9-b863-65c55eb2de82.jpg",
+   "action": "keep",
+   "call": "D01 CJJT2461674"
+  },
+  {
+   "key": "d02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/6d21409a-6a5a-4a92-9e43-9b3f5f71ea61_trans.jpeg",
+   "action": "keep",
+   "call": "D02 CJJT2461674"
+  },
+  {
+   "key": "d03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/2e550cf8-294c-4f51-b14c-53b1244f95cd_trans.jpeg",
+   "action": "keep",
+   "call": "D03 CJJT2461674"
+  },
+  {
+   "key": "d04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/07006c21-89bb-4016-b1fc-7b1121019da6_trans.jpeg",
+   "action": "keep",
+   "call": "D04 CJJT2461674"
+  },
+  {
+   "key": "d05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/00087cb0-1dd2-45e8-b147-5c6a4d999fc5.jpg",
+   "action": "keep",
+   "call": "D05 CJJT2461674"
+  },
+  {
+   "key": "d06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/08/19/08/15b33e59-6555-4f29-9495-a42f38cbfc9a.jpg",
+   "action": "keep",
+   "call": "D06 CJJT2461674"
+  }
+ ]
+}

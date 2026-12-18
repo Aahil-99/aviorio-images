@@ -1,0 +1,127 @@
+{
+ "product": "spec-books",
+ "mode": "grid",
+ "variants": [],
+ "images": [
+  {
+   "key": "s01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/glassnovel-buntglas-buecherlampe-mehrfarbig-tischlampe-539_6cd0dfdb-0bd0-4c72-ac50-c21bfb209263.webp?v=1785082200",
+   "action": "keep",
+   "call": "S01"
+  },
+  {
+   "key": "s02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8129317775943917028.jpg?v=1797201871",
+   "action": "keep",
+   "call": "S02"
+  },
+  {
+   "key": "s03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/02-studio-m03.jpg?v=1796029951",
+   "action": "keep",
+   "call": "S03"
+  },
+  {
+   "key": "s04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03-unlit-m02.jpg?v=1796029951",
+   "action": "keep",
+   "call": "S04"
+  },
+  {
+   "key": "s05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/04-angle-m04.jpg?v=1796029952",
+   "action": "keep",
+   "call": "S05"
+  },
+  {
+   "key": "c01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/27/12/54a95a65-6b5c-4be1-a5c0-849f5696e1fd.jpg",
+   "action": "keep",
+   "call": "C01 CJJT1868063"
+  },
+  {
+   "key": "c02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/11/07/5a44f8df-8a0c-45f9-8b0d-88d50da4953f.jpg",
+   "action": "keep",
+   "call": "C02 CJJT1868063"
+  },
+  {
+   "key": "c03",
+   "url": "https://cf.cjdropshipping.com/quick/product/b26ce999-9705-4cc8-afa7-79e5b8146840.jpg",
+   "action": "keep",
+   "call": "C03 CJJT1868063"
+  },
+  {
+   "key": "c04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/11/07/147f6a2c-2e90-4348-a8ef-16ffce82f6a0.jpg",
+   "action": "keep",
+   "call": "C04 CJJT1868063"
+  },
+  {
+   "key": "c05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/11/07/4f59bfa4-6501-4e44-91cd-69e3ea0a1c40.jpg",
+   "action": "keep",
+   "call": "C05 CJJT1868063"
+  },
+  {
+   "key": "c06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/11/07/ab1e1c3a-ea77-4f08-9a69-0391d7a72d97.jpg",
+   "action": "keep",
+   "call": "C06 CJJT1868063"
+  },
+  {
+   "key": "c07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/11/07/fbb26d01-7989-42f8-ae8d-1af7e88a1868.jpg",
+   "action": "keep",
+   "call": "C07 CJJT1868063"
+  },
+  {
+   "key": "c08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/27/13/501a5144-25be-4264-a0ba-e35e00686f0f.jpg",
+   "action": "keep",
+   "call": "C08 CJJT1868063"
+  },
+  {
+   "key": "c09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/27/12/fbfbfb70-90ff-4352-b72c-83c150b9a32d.jpg",
+   "action": "keep",
+   "call": "C09 CJJT1868063"
+  },
+  {
+   "key": "c10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/27/13/20d0e807-7447-42b0-9c8c-40ce38444cb4.jpg",
+   "action": "keep",
+   "call": "C10 CJJT1868063"
+  },
+  {
+   "key": "d01",
+   "url": "https://cf.cjdropshipping.com/17070912/2402050942260325400.jpg",
+   "action": "keep",
+   "call": "D01 CJJT1868063"
+  },
+  {
+   "key": "d02",
+   "url": "https://cf.cjdropshipping.com/17070912/2402050942260326000.jpg",
+   "action": "keep",
+   "call": "D02 CJJT1868063"
+  },
+  {
+   "key": "d03",
+   "url": "https://cf.cjdropshipping.com/17070912/2402050942260326500.jpg",
+   "action": "keep",
+   "call": "D03 CJJT1868063"
+  },
+  {
+   "key": "d04",
+   "url": "https://cf.cjdropshipping.com/17070912/2402050942260326800.jpg",
+   "action": "keep",
+   "call": "D04 CJJT1868063"
+  },
+  {
+   "key": "d05",
+   "url": "https://cf.cjdropshipping.com/17070912/2402050942260327600.jpg",
+   "action": "keep",
+   "call": "D05 CJJT1868063"
+  }
+ ]
+}
