@@ -1,0 +1,216 @@
+{
+ "product": "spotlight-cj-switch",
+ "product_id": "gid://shopify/Product/15397194727676",
+ "status": "ACTIVE",
+ "mode": "process",
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594439393532",
+   "title": "Satin White",
+   "key": "c02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594439491836",
+   "title": "Matte Black",
+   "key": "c03"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594439295228",
+   "title": "Brushed Gold",
+   "key": "s01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594439590140",
+   "title": "Color-Changing RGB",
+   "key": "s12"
+  }
+ ],
+ "images": [
+  {
+   "key": "c02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/f66ba48b-42c5-4809-b1e3-237611786b87_trans.jpeg",
+   "position": 1,
+   "role": "hero",
+   "action": "cream_white",
+   "call": "keep, main photo: CJ's white lamp fills the frame, white bg to cream",
+   "alt": "Satin white wireless accent spotlight on its round magnetic wall mount, on a cream backdrop"
+  },
+  {
+   "key": "c06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/0c60a9bb-49de-42cd-bfd9-547429b50ddd_trans.jpeg",
+   "position": 2,
+   "role": "lit in-room",
+   "action": "keep",
+   "call": "keep, lit on a bedroom wall, real scene",
+   "alt": "White accent spotlight lit on a bedroom wall above a bedside table",
+   "review": true
+  },
+  {
+   "key": "c01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/8d28fa2c-8de8-49e1-a261-adb56c0f8d31_trans.jpeg",
+   "position": 3,
+   "role": "feature",
+   "action": "keep",
+   "call": "keep, touch switch shown lit by a real hand",
+   "alt": "Hand tapping the touch switch on a lit white wireless spotlight mounted on a wall",
+   "review": true
+  },
+  {
+   "key": "d05",
+   "url": "https://cf.cjdropshipping.com/17220384/2407270226020323400.jpg",
+   "position": 4,
+   "role": "finish options",
+   "action": "cream",
+   "call": "keep, both finishes lit, 1800mAh and 480 minutes as on CJ",
+   "alt": "Matte black and satin white accent spotlights lit side by side, 1800 mAh battery"
+  },
+  {
+   "key": "c03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/481b0d3f-b52f-496c-8adb-dbfd941d1370_trans.jpeg",
+   "position": 5,
+   "role": "finish black",
+   "action": "cream",
+   "call": "keep, black variant photo, grey bg to cream",
+   "alt": "Matte black wireless accent spotlight standing on its round base, lit warm, on a cream backdrop"
+  },
+  {
+   "key": "c04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/07/26/03/38b0e731-9cdd-4ab8-909e-5fedcacb5b0e_trans.jpeg",
+   "position": 6,
+   "role": "detail",
+   "action": "cream_white",
+   "call": "keep, front view with touch button and USB-C port",
+   "alt": "Front view of the white spotlight showing the LED lens, touch button and USB-C charging port"
+  },
+  {
+   "key": "d07",
+   "url": "https://cf.cjdropshipping.com/17220384/2407270226020324700.jpg",
+   "position": 7,
+   "role": "detail",
+   "action": "cream",
+   "call": "keep, aluminum housing card as on CJ",
+   "alt": "White accent spotlight with its aluminum housing and baked matte finish, lit warm"
+  },
+  {
+   "key": "d08",
+   "url": "https://cf.cjdropshipping.com/17220384/2407270226010320000.jpg",
+   "position": 8,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, bedside and desk use",
+   "alt": "White spotlight lit beside a bed for reading and above a desk with a laptop",
+   "review": true
+  },
+  {
+   "key": "s01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-m01_4a0edc26-7d72-4017-b326-bbd47d578a9f.jpg?v=1796055426",
+   "media_id": "gid://shopify/MediaImage/47005924491516",
+   "position": 9,
+   "role": "finish gold (sold out)",
+   "action": "keep",
+   "call": "keep, sold-out gold variant photo",
+   "alt": "Brushed gold wireless accent spotlight with its remote and USB-C cable on a cream backdrop"
+  },
+  {
+   "key": "s02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/12646720306094980113.jpg?v=1797276524",
+   "media_id": "gid://shopify/MediaImage/47317973008636",
+   "position": 10,
+   "role": "gold scene (sold out)",
+   "action": "keep",
+   "call": "keep, gold variant scene",
+   "alt": "Wireless Accent Spotlight Brushed Gold on a shelf lighting a painting"
+  },
+  {
+   "key": "s12",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/11-finish-m10.jpg?v=1796055426",
+   "media_id": "gid://shopify/MediaImage/47005924589820",
+   "position": 11,
+   "role": "finish RGB (sold out)",
+   "action": "keep",
+   "call": "keep, sold-out RGB variant photo",
+   "alt": "Color-changing RGB accent spotlight in black with its colour remote and red, green and blue light"
+  },
+  {
+   "key": "s03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_5d578e6a-a57b-430e-b123-282bf7f53f74.jpg?v=1790559960",
+   "media_id": "gid://shopify/MediaImage/46209616445692",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut? remote shows timer, 3 colour temps: CJ has neither"
+  },
+  {
+   "key": "s04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_92a317e2-02b7-4473-ab8e-20139b68f809.jpg?v=1790559960",
+   "media_id": "gid://shopify/MediaImage/46209616576764",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut? 350/90 and tape or screw mount, not CJ's lamp"
+  },
+  {
+   "key": "s05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_86b8df98-9db5-4b5f-87cb-a2b0b0f28e06.jpg?v=1790559960",
+   "media_id": "gid://shopify/MediaImage/46209616511228",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut? 3.66 in size chart of the store lamp"
+  },
+  {
+   "key": "s06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_e3e74548-70b2-4756-871a-d244611e4b2c.jpg?v=1790559960",
+   "media_id": "gid://shopify/MediaImage/46209616478460",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut? beam chart of the store lamp"
+  },
+  {
+   "key": "s07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_fdaa258f-595c-44fc-a71f-53c7fd822b65.jpg?v=1790559960",
+   "media_id": "gid://shopify/MediaImage/46209616412924",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut? 3000/4200/5200K, CJ lists none"
+  },
+  {
+   "key": "s08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_f3906793-6c8f-4528-94b5-3d73b888fdaf.jpg?v=1790559960",
+   "media_id": "gid://shopify/MediaImage/46209616380156",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut? 5500mAh vs CJ 1800mAh"
+  },
+  {
+   "key": "s09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/7_a5e0e490-3db4-4fa6-af32-9b5f1b7109fb.jpg?v=1790559960",
+   "media_id": "gid://shopify/MediaImage/46209616543996",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut? 24 to 150 h vs CJ 480 min"
+  },
+  {
+   "key": "s10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/09-finish-m04.jpg?v=1796055426",
+   "media_id": "gid://shopify/MediaImage/47005924524284",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut, white photo is not CJ's lamp (flat wide base, no USB-C front)"
+  },
+  {
+   "key": "s11",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/10-finish-m07.jpg?v=1796055426",
+   "media_id": "gid://shopify/MediaImage/47005924557052",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut, black photo is not CJ's lamp"
+  }
+ ]
+}
