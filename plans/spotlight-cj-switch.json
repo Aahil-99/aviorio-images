@@ -212,5 +212,6 @@
    "action": "cut",
    "call": "cut, black photo is not CJ's lamp"
   }
- ]
+ ],
+ "batch": "cj-switch"
 }
