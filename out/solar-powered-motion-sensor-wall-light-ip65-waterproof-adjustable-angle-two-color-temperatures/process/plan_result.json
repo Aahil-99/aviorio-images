@@ -122,19 +122,6 @@
    "media_id": "gid://shopify/MediaImage/39901272473852",
    "output": "08-detail-m08.jpg",
    "review_no": 8
-  },
-  {
-   "key": "g03",
-   "url": "https://cf.cjdropshipping.com/20200109/3813863761125.jpg",
-   "position": 9,
-   "role": "feature",
-   "action": "upscale",
-   "call": "add from CJ? the only photo of the turning head and the panel on top. Feature graphic, your call",
-   "alt": "Solar wall light head turning on its bracket, with front, side and solar panel views",
-   "review": true,
-   "source": "cj",
-   "output": "09-feature-g03.jpg",
-   "review_no": 9
   }
  ]
 }
