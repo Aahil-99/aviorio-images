@@ -1,0 +1,224 @@
+{
+ "product": "spec-reading",
+ "mode": "grid",
+ "variants": [],
+ "images": [
+  {
+   "key": "s01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-m13.jpg?v=1796055428",
+   "action": "keep",
+   "call": "S01",
+   "review_no": 1
+  },
+  {
+   "key": "s02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_sconce_10.jpg?v=1790559666",
+   "action": "keep",
+   "call": "S02",
+   "review_no": 2
+  },
+  {
+   "key": "s03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_0cd8f523-b921-4381-9d8b-ef80090515e8.jpg?v=1790559666",
+   "action": "keep",
+   "call": "S03",
+   "review_no": 3
+  },
+  {
+   "key": "s04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/04-in-room-m03_5074a926-e6fb-4fe9-b9c9-152828ca2dc5.jpg?v=1796055428",
+   "action": "keep",
+   "call": "S04",
+   "review_no": 4
+  },
+  {
+   "key": "s05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/05-dimensions-m16.jpg?v=1796055428",
+   "action": "keep",
+   "call": "S05",
+   "review_no": 5
+  },
+  {
+   "key": "s06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/06-angle-m07.jpg?v=1796055428",
+   "action": "keep",
+   "call": "S06",
+   "review_no": 6
+  },
+  {
+   "key": "s07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_2.jpg?v=1790559666",
+   "action": "keep",
+   "call": "S07",
+   "review_no": 7
+  },
+  {
+   "key": "s08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_1.jpg?v=1790559667",
+   "action": "keep",
+   "call": "S08",
+   "review_no": 8
+  },
+  {
+   "key": "s09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Enna_Recess_Wall_Lamp_3.jpg?v=1790559666",
+   "action": "keep",
+   "call": "S09",
+   "review_no": 9
+  },
+  {
+   "key": "s10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_1ebca846-1742-41f6-a01c-5463cbc596b9.jpg?v=1790559666",
+   "action": "keep",
+   "call": "S10",
+   "review_no": 10
+  },
+  {
+   "key": "s11",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_0c5d0576-0fde-46d9-9e85-1cd60a22d2cd.jpg?v=1790559666",
+   "action": "keep",
+   "call": "S11",
+   "review_no": 11
+  },
+  {
+   "key": "s12",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/12-finish-m09.jpg?v=1796055428",
+   "action": "keep",
+   "call": "S12",
+   "review_no": 12
+  },
+  {
+   "key": "s13",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/13-finish-m14.jpg?v=1796055428",
+   "action": "keep",
+   "call": "S13",
+   "review_no": 13
+  },
+  {
+   "key": "s14",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/14-finish-m15.jpg?v=1796055428",
+   "action": "keep",
+   "call": "S14",
+   "review_no": 14
+  },
+  {
+   "key": "c01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/c8ab9316-2d5a-4e37-afb2-7402d602d392_trans.jpeg",
+   "action": "keep",
+   "call": "C01 CJYD2738680",
+   "review_no": 15
+  },
+  {
+   "key": "c02",
+   "url": "https://cf.cjdropshipping.com/quick/product/c9a7c005-ed14-472d-80c4-6a6e31f068c0.jpg",
+   "action": "keep",
+   "call": "C02 CJYD2738680",
+   "review_no": 16
+  },
+  {
+   "key": "c03",
+   "url": "https://cf.cjdropshipping.com/quick/product/e4c301e9-e116-4183-9491-a3dc19d4c798.jpg",
+   "action": "keep",
+   "call": "C03 CJYD2738680",
+   "review_no": 17
+  },
+  {
+   "key": "c04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/e78719a1-85dc-4fce-b7e5-4203e6a2d0e2_trans.jpeg",
+   "action": "keep",
+   "call": "C04 CJYD2738680",
+   "review_no": 18
+  },
+  {
+   "key": "c05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/a2bc5a4f-dc74-4757-9528-9713de5e41a3_trans.jpeg",
+   "action": "keep",
+   "call": "C05 CJYD2738680",
+   "review_no": 19
+  },
+  {
+   "key": "c06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/e94bf8bb-6d1b-48cf-8948-84ad5a757d95_trans.jpeg",
+   "action": "keep",
+   "call": "C06 CJYD2738680",
+   "review_no": 20
+  },
+  {
+   "key": "c07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/1ad6a8ef-a76d-439e-8729-8203597ae984_trans.jpeg",
+   "action": "keep",
+   "call": "C07 CJYD2738680",
+   "review_no": 21
+  },
+  {
+   "key": "c08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/3f1dd2fb-4e12-4da0-b08e-0770e9bd6696_trans.jpeg",
+   "action": "keep",
+   "call": "C08 CJYD2738680",
+   "review_no": 22
+  },
+  {
+   "key": "d01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/9a941eff-fe3f-47ab-9599-53986a65f0b0_trans.jpeg",
+   "action": "keep",
+   "call": "D01 CJYD2738680",
+   "review_no": 23
+  },
+  {
+   "key": "d02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/4fd9e8e8-222f-4c94-aa62-088a4bd908b9_trans.jpeg",
+   "action": "keep",
+   "call": "D02 CJYD2738680",
+   "review_no": 24
+  },
+  {
+   "key": "d03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/8933e5ae-259a-4702-9139-bf948cb85680_trans.jpeg",
+   "action": "keep",
+   "call": "D03 CJYD2738680",
+   "review_no": 25
+  },
+  {
+   "key": "d04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/c4a132e8-8374-466d-8153-94de199fe8c4_trans.jpeg",
+   "action": "keep",
+   "call": "D04 CJYD2738680",
+   "review_no": 26
+  },
+  {
+   "key": "d05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/14c3b36a-19ca-4d99-b794-962b3120fb85_trans.jpeg",
+   "action": "keep",
+   "call": "D05 CJYD2738680",
+   "review_no": 27
+  },
+  {
+   "key": "d06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/45297d71-c5bd-4bcc-9e28-f91e09adc55d_trans.jpeg",
+   "action": "keep",
+   "call": "D06 CJYD2738680",
+   "review_no": 28
+  },
+  {
+   "key": "d07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/441d440e-b200-44b4-8468-0ccd7c2e1cc9_trans.jpeg",
+   "action": "keep",
+   "call": "D07 CJYD2738680",
+   "review_no": 29
+  },
+  {
+   "key": "d08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/82b0fd78-82c7-4604-91b8-2ed2626d30cc_trans.jpeg",
+   "action": "keep",
+   "call": "D08 CJYD2738680",
+   "review_no": 30
+  },
+  {
+   "key": "d09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/01/22/03/e7637485-c12a-4f6d-ba1e-88288e010543_trans.jpeg",
+   "action": "keep",
+   "call": "D09 CJYD2738680",
+   "review_no": 31
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "product": "spec-splitter",
+ "mode": "grid",
+ "variants": [],
+ "images": [
+  {
+   "key": "s01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/01-hero-m05_b247174c-b160-4a3c-aae7-52e25fd488f7.jpg?v=1796059030",
+   "action": "keep",
+   "call": "S01",
+   "review_no": 1
+  },
+  {
+   "key": "s02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2408337384597111583.jpg?v=1797201870",
+   "action": "keep",
+   "call": "S02",
+   "review_no": 2
+  },
+  {
+   "key": "s03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/KindlingCutter___Durable_Wall_Mounted_Firewood_Splitter___High_Carbon_Steel__Portable_2.webp?v=1785281960",
+   "action": "keep",
+   "call": "S03",
+   "review_no": 3
+  },
+  {
+   "key": "s04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/03-angle-m02.jpg?v=1796059030",
+   "action": "keep",
+   "call": "S04",
+   "review_no": 4
+  },
+  {
+   "key": "c01",
+   "url": "https://cf.cjdropshipping.com/quick/product/a07f2f6c-971f-4be6-802a-fc214195577b.jpg",
+   "action": "keep",
+   "call": "C01 CJYD1909604",
+   "review_no": 5
+  },
+  {
+   "key": "c02",
+   "url": "https://cf.cjdropshipping.com/quick/product/f8e36fc2-a439-4a92-8af4-3910c1cc4ffa.jpg",
+   "action": "keep",
+   "call": "C02 CJYD1909604",
+   "review_no": 6
+  },
+  {
+   "key": "c03",
+   "url": "https://cf.cjdropshipping.com/quick/product/d577cf36-b139-437e-9fb3-f3e0ad1f2d22.jpg",
+   "action": "keep",
+   "call": "C03 CJYD1909604",
+   "review_no": 7
+  },
+  {
+   "key": "c04",
+   "url": "https://cf.cjdropshipping.com/quick/product/2c23aec7-bf16-4f05-b8ca-661662722eb2.jpg",
+   "action": "keep",
+   "call": "C04 CJYD1909604",
+   "review_no": 8
+  },
+  {
+   "key": "c05",
+   "url": "https://cf.cjdropshipping.com/17013024/1730042977583239168.jpg",
+   "action": "keep",
+   "call": "C05 CJYD1909604",
+   "review_no": 9
+  },
+  {
+   "key": "c06",
+   "url": "https://cf.cjdropshipping.com/quick/product/5723cacc-f47d-49bc-a462-6a605462da13.jpg",
+   "action": "keep",
+   "call": "C06 CJYD1909604",
+   "review_no": 10
+  },
+  {
+   "key": "c07",
+   "url": "https://cf.cjdropshipping.com/17013024/1730042977394495488.jpg",
+   "action": "keep",
+   "call": "C07 CJYD1909604",
+   "review_no": 11
+  },
+  {
+   "key": "c08",
+   "url": "https://cf.cjdropshipping.com/quick/product/d05aac33-fd39-4d88-ba21-fe3cdb4f1f05.jpg",
+   "action": "keep",
+   "call": "C08 CJYD1909604",
+   "review_no": 12
+  },
+  {
+   "key": "c09",
+   "url": "https://cf.cjdropshipping.com/17013024/1730042977709068288.jpg",
+   "action": "keep",
+   "call": "C09 CJYD1909604",
+   "review_no": 13
+  },
+  {
+   "key": "c10",
+   "url": "https://cf.cjdropshipping.com/17013024/1730042977260277760.jpg",
+   "action": "keep",
+   "call": "C10 CJYD1909604",
+   "review_no": 14
+  },
+  {
+   "key": "c11",
+   "url": "https://cf.cjdropshipping.com/17013024/1730042977948143616.jpg",
+   "action": "keep",
+   "call": "C11 CJYD1909604",
+   "review_no": 15
+  },
+  {
+   "key": "c12",
+   "url": "https://cf.cjdropshipping.com/17013024/1730042977172197376.jpg",
+   "action": "keep",
+   "call": "C12 CJYD1909604",
+   "review_no": 16
+  },
+  {
+   "key": "c13",
+   "url": "https://cf.cjdropshipping.com/quick/product/73d270a0-1670-4ed3-a0a2-d157e90aa6e9.jpg",
+   "action": "keep",
+   "call": "C13 CJYD1909604",
+   "review_no": 17
+  },
+  {
+   "key": "d01",
+   "url": "https://cf.cjdropshipping.com/17037216/1740259414805450752.jpg",
+   "action": "keep",
+   "call": "D01 CJYD1909604",
+   "review_no": 18
+  },
+  {
+   "key": "d02",
+   "url": "https://cf.cjdropshipping.com/17037216/1740259415086469120.jpg",
+   "action": "keep",
+   "call": "D02 CJYD1909604",
+   "review_no": 19
+  },
+  {
+   "key": "d03",
+   "url": "https://cf.cjdropshipping.com/17037216/1740259415401041920.jpg",
+   "action": "keep",
+   "call": "D03 CJYD1909604",
+   "review_no": 20
+  },
+  {
+   "key": "d04",
+   "url": "https://cf.cjdropshipping.com/17037216/1740259415778529280.jpg",
+   "action": "keep",
+   "call": "D04 CJYD1909604",
+   "review_no": 21
+  },
+  {
+   "key": "d05",
+   "url": "https://cf.cjdropshipping.com/17037216/1740259416126656512.jpg",
+   "action": "keep",
+   "call": "D05 CJYD1909604",
+   "review_no": 22
+  },
+  {
+   "key": "d06",
+   "url": "https://cf.cjdropshipping.com/17037216/1740259416361537536.jpg",
+   "action": "keep",
+   "call": "D06 CJYD1909604",
+   "review_no": 23
+  }
+ ]
+}
