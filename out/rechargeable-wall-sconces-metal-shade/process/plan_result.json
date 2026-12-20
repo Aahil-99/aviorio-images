@@ -63,14 +63,14 @@
    "position": 3,
    "role": "in-room",
    "action": "upscale",
-   "call": "keep, cropped just under the slogan along the top, black pair by a bathroom mirror",
+   "call": "keep, cropped below the slogan along the top (a square would cut a sconce), black pair by a bathroom mirror",
    "alt": "Two matte black rechargeable wall sconces lit either side of a bathroom mirror",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46209486815484",
    "crop": [
-    45,
-    90,
-    1155,
+    0,
+    150,
+    1200,
     1200
    ],
    "output": "03-in-room-m03.jpg",
