@@ -1,0 +1,213 @@
+{
+ "product": "fabric-shade-rechargeable-wall-sconces",
+ "product_id": "gid://shopify/Product/15397193515260",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 8,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594437656828",
+   "title": "Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/46209601011964",
+   "key": "m10"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594437722364",
+   "title": "Brushed Silver",
+   "media_id": "gid://shopify/MediaImage/47194407731452",
+   "key": "m12"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594437787900",
+   "title": "Matte Black",
+   "media_id": "gid://shopify/MediaImage/46209601077500",
+   "key": "m11"
+  }
+ ],
+ "images": [
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_13f40865-2d70-487e-8ac2-d8cc9ba24299.jpg?v=1790559847",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main photo: lit gold sconce fills the frame",
+   "alt": "Brushed gold fabric shade wall sconce lit warm on a cream wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600782588",
+   "output": "01-hero-m05.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_ada7ccf5-ccce-4f2f-a3e0-42a50e034b66.jpg?v=1790559847",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, gold pair either side of a framed print",
+   "alt": "Two brushed gold fabric shade wall sconces lit either side of a framed print",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600717052",
+   "output": "02-in-room-m03.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_ed31d7ce-fbbf-462a-a7ee-59c602515d75.jpg?v=1790559848",
+   "position": 3,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, scale in a living room",
+   "alt": "Two brushed gold fabric shade sconces lit beside a fireplace in a living room",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600848124",
+   "output": "03-in-room-m07.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_dc51387e-68a6-4444-9ed5-1d992e270b25.jpg?v=1790559847",
+   "position": 4,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, gold pair by a double vanity",
+   "alt": "Two brushed gold fabric shade wall sconces above a double bathroom vanity",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600618748",
+   "output": "04-in-room-m01.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_601c26c1-0266-4f78-b3f1-9a46c90799d8.jpg?v=1790559847",
+   "position": 5,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, gold pair by a bathroom mirror",
+   "alt": "Two brushed gold fabric shade wall sconces lit either side of a bathroom mirror",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600749820",
+   "output": "05-in-room-m04.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/0c9f9f8e-9cb8-4088-8a7c-b8d8f1e4d84c.jpg",
+   "position": 6,
+   "role": "feature",
+   "action": "keep",
+   "call": "add from CJ: remote and 4 brightness levels, as on the page",
+   "alt": "Brushed gold fabric sconces by a TV with the remote and four brightness levels",
+   "review": true,
+   "source": "cj",
+   "output": "06-feature-g04.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "m13",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/090010b7-7614-41e3-9f0a-a18ca2e789b9.png?v=1796854011",
+   "position": 7,
+   "role": "light colour",
+   "action": "keep",
+   "call": "keep, warm white and RGB colours",
+   "alt": "Matte black fabric shade sconces lit warm, with white, red, green and blue colour options",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47194407764220",
+   "output": "07-light-colour-m13.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_e3d4f8c6-2e7c-4057-8212-7533ffb19568.jpg?v=1790559847",
+   "position": 8,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Brushed gold fabric shade wall sconce on a white panelled wall",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600684284",
+   "output": "08-in-room-m02.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/7_bfff8774-bb7d-4f6e-b41c-bfbe54f25199.jpg?v=1790559847",
+   "position": 9,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep",
+   "alt": "Brushed gold fabric shade wall sconce above a console with flowers",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600815356",
+   "output": "09-in-room-m06.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPT_Image_Apr_19_2025_at_05_59_13_PM.png?v=1790559847",
+   "position": 10,
+   "role": "finish",
+   "action": "cream_white",
+   "call": "keep, Brushed Gold photo, white goes cream with the shades kept white",
+   "alt": "Pair of brushed gold fabric shade wall sconces on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209601011964",
+   "output": "10-finish-m10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Black_Wireless_Lamp.jpg?v=1790559847",
+   "position": 11,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, Matte Black pair by a framed print",
+   "alt": "Two matte black fabric shade wall sconces lit either side of a framed print",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600913660",
+   "output": "11-finish-m08.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Black_1_pcs.jpg?v=1790559847",
+   "position": 12,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Matte Black by a dark fireplace, upscale from 800 px",
+   "alt": "Matte black fabric shade wall sconce lit beside a dark fireplace and round mirror",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209600979196",
+   "output": "12-finish-m09.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "m11",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPT_Image_Apr_19_2025_at_05_53_09_PM_23d10afb-4c87-44d4-a081-b62b9d741212.png?v=1790559848",
+   "position": 13,
+   "role": "finish",
+   "action": "cream_white",
+   "call": "keep, Matte Black photo",
+   "alt": "Pair of matte black fabric shade wall sconces on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209601077500",
+   "output": "13-finish-m11.jpg",
+   "edge_check": "look: 100% of the short side has no edge in the photo",
+   "review_no": 13
+  },
+  {
+   "key": "m12",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/dcd582c1-671f-4871-9a9c-5609c499e169.png?v=1796854011",
+   "position": 14,
+   "role": "finish",
+   "action": "cream_white",
+   "call": "keep, Brushed Silver photo with bulbs and remote",
+   "alt": "Pair of brushed silver fabric shade sconces with RGB bulbs and remote on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47194407731452",
+   "output": "14-finish-m12.jpg",
+   "edge_check": "look: 11% of the short side has no edge in the photo",
+   "review_no": 14
+  }
+ ]
+}

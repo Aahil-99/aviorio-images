@@ -1,0 +1,185 @@
+{
+ "product": "murano-style-glass-table-lamp-usb-powered-swirl",
+ "product_id": "gid://shopify/Product/9405212033276",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 8,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50652450455804",
+   "title": "Opal White",
+   "media_id": "gid://shopify/MediaImage/39702699016444",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652450488572",
+   "title": "Rose Swirl",
+   "media_id": "gid://shopify/MediaImage/39702699049212",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652450521340",
+   "title": "Champagne Swirl",
+   "media_id": "gid://shopify/MediaImage/39702699081980",
+   "key": "m07"
+  }
+ ],
+ "images": [
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4c0fba7ae153888514831cbc91935f0f.jpg?v=1785082273",
+   "position": 1,
+   "role": "hero",
+   "action": "keep",
+   "call": "keep, main photo: lit white swirl lamp fills the frame",
+   "alt": "Opal white swirl glass mushroom lamp lit warm with flowers in a vase on top",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699114748",
+   "output": "01-hero-m08.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5c4bcd0690143045ff82416d4b8b6625.jpg?v=1785082273",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, real photo, lit on a mirror tray",
+   "alt": "Opal white swirl glass mushroom lamp lit on a mirror tray beside tulips",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699147516",
+   "output": "02-in-room-m09.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/52171ce7-3f32-4489-a83e-140cd7f5fdb6.jpg?v=1785082273",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, Rose Swirl in daylight",
+   "alt": "Rose swirl glass mushroom lamp on a white shelf in soft daylight",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702698885372",
+   "output": "03-in-room-m01.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g08",
+   "url": "https://cf.cjdropshipping.com/cb5b9993-ab57-41a5-8a0a-edf81a651772.jpg",
+   "position": 4,
+   "role": "dimensions",
+   "action": "upscale",
+   "call": "add from CJ: 19 cm tall, 14 cm wide, as on the page",
+   "alt": "Rose swirl glass mushroom lamp with its size, 19 cm tall and 14 cm wide",
+   "review": true,
+   "source": "cj",
+   "output": "04-dimensions-g08.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/f7a75413-db15-4cce-9bd7-b7ffd78b47bd.jpg?v=1785082273",
+   "position": 5,
+   "role": "lit",
+   "action": "upscale",
+   "call": "keep, Rose Swirl lit",
+   "alt": "Rose swirl glass mushroom lamp lit pink beside a poster",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702698918140",
+   "output": "05-lit-m02.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/b893f5e9-e990-4868-a7d1-b073e3c72e78.jpg?v=1785082273",
+   "position": 6,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep",
+   "alt": "Rose swirl glass mushroom lamp beside an Art and Life print",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702698983676",
+   "output": "06-in-room-m04.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "g15",
+   "url": "https://oss-cf.cjdropshipping.com/product/2023/10/11/03/ba39aca1-a4a1-44d7-85f5-8977aa0cd6bb.jpg",
+   "position": 7,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "add from CJ: real photo, Champagne Swirl on rattan",
+   "alt": "Champagne swirl glass mushroom lamp on a rattan table",
+   "review": true,
+   "source": "cj",
+   "output": "07-in-room-g15.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "g01",
+   "url": "https://cf.cjdropshipping.com/7b9dcbb4-6564-4d5d-9e76-d37dd629e882.jpg",
+   "position": 8,
+   "role": "lit",
+   "action": "upscale",
+   "call": "add from CJ: Opal White lit, real photo",
+   "alt": "Opal white glass mushroom lamp lit warm on a rattan cabinet",
+   "review": true,
+   "source": "cj",
+   "output": "08-lit-g01.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c4ff9afb7394cee6a53de5d7c2875949.jpg?v=1785082273",
+   "position": 9,
+   "role": "finish",
+   "action": "cream_white",
+   "call": "keep, Opal White photo, white goes cream with the glass kept white",
+   "alt": "Opal white swirl glass mushroom lamp on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699016444",
+   "output": "09-finish-m05.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/9a058e8411195f45f43e2cd9334c1a31.jpg?v=1785082273",
+   "position": 10,
+   "role": "finish",
+   "action": "cream",
+   "call": "keep, Rose Swirl photo",
+   "alt": "Rose swirl glass mushroom lamp on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699049212",
+   "output": "10-finish-m06.jpg",
+   "edge_check": "look: 33% of the short side has no edge in the photo",
+   "review_no": 10
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/b168dac2a21b0d6cd21ebf411880c614.jpg?v=1785082273",
+   "position": 11,
+   "role": "finish",
+   "action": "cream",
+   "call": "keep, Champagne Swirl photo",
+   "alt": "Champagne swirl glass mushroom lamp on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699081980",
+   "output": "11-finish-m07.jpg",
+   "edge_check": "look: 20% of the short side has no edge in the photo",
+   "review_no": 11
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702698950908",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4f50cdc5255f5fcb2ac76e110bab8336.jpg?v=1785082273",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: says 180 mm tall, CJ lists the white at 19 cm",
+   "review": true,
+   "review_no": 12
+  }
+ ]
+}
