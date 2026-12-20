@@ -58,18 +58,16 @@
    "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless2.webp?v=1790559098",
    "position": 3,
    "role": "in-room",
-   "action": "detext+upscale",
-   "call": "keep, slogan across the top taken out, black pair by a bathroom mirror",
+   "action": "upscale",
+   "call": "keep, cropped just under the slogan along the top, black pair by a bathroom mirror",
    "alt": "Two matte black rechargeable wall sconces lit either side of a bathroom mirror",
    "review": true,
    "media_id": "gid://shopify/MediaImage/46209486815484",
-   "text_boxes": [
-    [
-     600,
-     0,
-     1200,
-     90
-    ]
+   "crop": [
+    45,
+    90,
+    1155,
+    1200
    ]
   },
   {
