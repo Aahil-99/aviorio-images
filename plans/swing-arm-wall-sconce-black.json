@@ -1,0 +1,178 @@
+{
+ "product": "swing-arm-wall-sconce-black",
+ "product_id": "gid://shopify/Product/15397181620476",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 8,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594361897212",
+   "title": "Matte Black & Brass, Hardwired",
+   "media_id": "gid://shopify/MediaImage/46209443397884",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68438427828476",
+   "title": "Brushed Gold, Hardwired",
+   "media_id": "gid://shopify/MediaImage/47144632549628",
+   "key": "m05"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68438427861244",
+   "title": "Antique Rust, Hardwired",
+   "media_id": "gid://shopify/MediaImage/47144632582396",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68438427894012",
+   "title": "Gloss Black, Hardwired",
+   "media_id": "gid://shopify/MediaImage/47144632615164",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594361864444",
+   "title": "Matte Black & Brass, Plug-In",
+   "media_id": "gid://shopify/MediaImage/46209443299580",
+   "key": "m09"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594361831676",
+   "title": "Matte Black & Brass, EU Plug",
+   "media_id": "gid://shopify/MediaImage/46209443332348",
+   "key": "m10"
+  }
+ ],
+ "images": [
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079050.jpg?v=1790558811",
+   "position": 1,
+   "role": "hero",
+   "action": "cream+upscale",
+   "call": "keep, main photo: whole sconce fills the frame, white goes cream",
+   "alt": "Matte black and brass swing arm wall sconce with an iron cone shade on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209443397884"
+  },
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079031.jpg?v=1790558810",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, real photo, two lit sconces on a wood wall",
+   "alt": "Two black swing arm wall sconces lit on a wooden wall beside a window",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209443234044"
+  },
+  {
+   "key": "g03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/10/ffbac2cc-53ae-48b9-b11f-df09c68175c0_fine.jpeg",
+   "position": 3,
+   "role": "in-room",
+   "action": "keep",
+   "call": "add from CJ: real photo, lit black sconce in a hallway",
+   "alt": "Matte black swing arm wall sconce lit on a white hallway wall",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079053.jpg?v=1790558810",
+   "position": 4,
+   "role": "dimensions",
+   "action": "cream_chart+upscale",
+   "call": "keep, arms 7.9 in each, shade 7.1 in, base 3.9 in, 180 degree joints",
+   "alt": "Size photo of the swing arm sconce: 7.9 in arm sections, 7.1 in shade and 3.9 in base",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209443430652"
+  },
+  {
+   "key": "m04",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079035.jpg?v=1790558810",
+   "position": 5,
+   "role": "detail",
+   "action": "cream+upscale",
+   "call": "keep, parts and mounting hardware, flat grey goes cream",
+   "alt": "Parts of the swing arm sconce: shade, arm, wall plate and mounting screws",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209443266812"
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/swing-arm-wall-sconce-brushed-gold.jpg?v=1796689625",
+   "position": 6,
+   "role": "finish",
+   "action": "cream+upscale",
+   "call": "keep, Brushed Gold photo",
+   "alt": "Brushed gold swing arm wall sconce with a gold cone shade on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47144632549628"
+  },
+  {
+   "key": "g01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/10/09ba53da-3dcc-47c2-b124-f53d8a0707f3_fine.jpeg",
+   "position": 7,
+   "role": "finish",
+   "action": "keep",
+   "call": "add from CJ: real photo, gold sconce on a grey wall",
+   "alt": "Brushed gold swing arm wall sconce on a pale grey wall",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/swing-arm-wall-sconce-antique-rust.jpg?v=1796689625",
+   "position": 8,
+   "role": "finish",
+   "action": "cream+upscale",
+   "call": "keep, Antique Rust photo",
+   "alt": "Antique rust swing arm wall sconce with a rust cone shade on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47144632582396"
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/swing-arm-wall-sconce-gloss-black.jpg?v=1796689625",
+   "position": 9,
+   "role": "finish",
+   "action": "keep",
+   "call": "keep, Gloss Black photo, real kitchen corner",
+   "alt": "Gloss black swing arm wall sconce above a kitchen counter",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47144632615164"
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079038.jpg?v=1790558809",
+   "position": 10,
+   "role": "finish",
+   "action": "cream+upscale",
+   "call": "keep at the end, Plug-In photo (sold out)",
+   "alt": "Matte black swing arm sconce with a plug-in cord and US plug",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209443299580"
+  },
+  {
+   "key": "m10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079042.jpg?v=1790558809",
+   "position": 11,
+   "role": "finish",
+   "action": "cream+upscale",
+   "call": "keep at the end, EU Plug photo (sold out)",
+   "alt": "Matte black swing arm sconce with a plug-in cord and EU plug",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209443332348"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209443365116",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079046.jpg?v=1790558810",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: two plug-in sconces, the plug-in version is sold out and m09 already shows it",
+   "review": true
+  }
+ ]
+}

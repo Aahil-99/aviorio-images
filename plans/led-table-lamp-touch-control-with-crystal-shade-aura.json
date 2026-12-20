@@ -1,0 +1,187 @@
+{
+ "product": "led-table-lamp-touch-control-with-crystal-shade-aura",
+ "product_id": "gid://shopify/Product/9405212295420",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 8,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/50652456222972",
+   "title": "Brushed Gold",
+   "media_id": "gid://shopify/MediaImage/39702699573500",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652456255740",
+   "title": "Matte Black",
+   "media_id": "gid://shopify/MediaImage/39702699737340",
+   "key": "g02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/50652456288508",
+   "title": "Satin White",
+   "media_id": "gid://shopify/MediaImage/39702699507964",
+   "key": "m02"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68362430251260",
+   "title": "Brushed Silver",
+   "media_id": "gid://shopify/MediaImage/47072874856700",
+   "key": "m10"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/35c1470e-f5a7-4ae1-84a2-f4db2e584039.jpg?v=1785082279",
+   "position": 1,
+   "role": "hero",
+   "action": "upscale",
+   "call": "keep, main photo: lit gold lamp fills the frame",
+   "alt": "Brushed gold crystal-style table lamp lit warm on a wooden desk",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699475196"
+  },
+  {
+   "key": "m10",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/300e5de6-128c-405d-b316-1da707512c1e.png?v=1796281600",
+   "position": 2,
+   "role": "in-room",
+   "action": "keep",
+   "call": "keep, Brushed Silver photo, real",
+   "alt": "Brushed silver crystal-style table lamp lit on a gold side table by a window",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/47072874856700"
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1b1b0a4c-16ab-41d8-bdff-d41abbd43ddf.jpg?v=1785082279",
+   "position": 3,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, gold lamp on a cafe table",
+   "alt": "Brushed gold crystal-style table lamp lit on an outdoor cafe table with pastries",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699639036"
+  },
+  {
+   "key": "g09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/12/04/06/596f50c3-7c0f-4f29-ac37-c17d797cfe92_trans.jpeg",
+   "position": 4,
+   "role": "dimensions",
+   "action": "cream_flat",
+   "call": "add from CJ: 30 cm tall, 11 cm base and shade",
+   "alt": "Size drawing of the crystal-style table lamp, 30 cm tall with an 11 cm base",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c6226b11-d136-4356-983f-8b045787f608.jpg?v=1785082279",
+   "position": 5,
+   "role": "light colour",
+   "action": "upscale",
+   "call": "keep, 2700K, 4000K and 5000K with the touch base",
+   "alt": "Finger on the touch base of the crystal-style lamp, lit warm, neutral and day light",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699540732"
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c622a439-41d4-4f29-856d-21d2fc048c79.jpg?v=1785082279",
+   "position": 6,
+   "role": "feature",
+   "action": "upscale",
+   "call": "keep, touch control and stepless dimming",
+   "alt": "Touch control on the crystal-style lamp with stepless dimming in three colours",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699704572"
+  },
+  {
+   "key": "g12",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/12/04/06/9aa5d941-35e4-4ae8-b2b5-0e0cdef415a1_trans.jpeg",
+   "position": 7,
+   "role": "detail",
+   "action": "cream",
+   "call": "add from CJ: USB-C port and touch dimmer, grey goes cream",
+   "alt": "USB-C charging port and touch dimmer on the base of the crystal-style lamp",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/acb5de5d-7f98-4a82-8f10-9e04f85399a2.jpg?v=1785082279",
+   "position": 8,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Satin White photo",
+   "alt": "Satin white crystal-style table lamp lit cool on a round table by an armchair",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699507964"
+  },
+  {
+   "key": "g01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/28/08/b1c259e2-f90e-4cd7-b306-92de2fc32cd6.jpg",
+   "position": 9,
+   "role": "finish",
+   "action": "keep",
+   "call": "add from CJ: real photo, Satin White lit",
+   "alt": "Satin white crystal-style table lamp lit warm on a wooden table by a curtain",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4c21ea79-5b93-469d-a094-d1a5ade04760.jpg?v=1785082279",
+   "position": 10,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, white lamp beside books",
+   "alt": "Satin white crystal-style table lamp lit on a white table beside books",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699671804"
+  },
+  {
+   "key": "g02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/28/08/97c44e57-6a89-41a1-a5f8-bb29e02a408a.jpg",
+   "position": 11,
+   "role": "finish",
+   "action": "keep",
+   "call": "add from CJ: real photo, Matte Black lit",
+   "alt": "Matte black crystal-style table lamp lit warm on a gold table by a curtain",
+   "review": true,
+   "source": "cj"
+  },
+  {
+   "key": "m09",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c40989a4-19e1-47a9-8a03-f8f601e20665.jpg?v=1785082279",
+   "position": 12,
+   "role": "finish",
+   "action": "upscale",
+   "call": "keep, Matte Black on a deck",
+   "alt": "Matte black crystal-style table lamp on a wooden deck in a forest",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/39702699737340"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702699573500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/35c1470e-f5a7-4ae1-84a2-f4db2e584039_e0e7b621-30ae-4b3d-b62f-1abc5abe5a27.jpg?v=1785082279",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: same photo as 1",
+   "review": true
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702699606268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c40989a4-19e1-47a9-8a03-f8f601e20665_7795dc2e-2420-4454-9240-574e11c3d81a.jpg?v=1785082279",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: same photo as 9, recropped",
+   "review": true
+  }
+ ]
+}

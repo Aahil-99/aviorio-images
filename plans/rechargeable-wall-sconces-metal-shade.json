@@ -1,0 +1,130 @@
+{
+ "product": "rechargeable-wall-sconces-metal-shade",
+ "product_id": "gid://shopify/Product/15397184864508",
+ "status": "ACTIVE",
+ "mode": "process",
+ "batch": 8,
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/67594390077692",
+   "title": "Matte Black / Pair",
+   "media_id": "gid://shopify/MediaImage/46209486913788",
+   "key": "m06"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594390110460",
+   "title": "Matte Black / Set of Four",
+   "media_id": "gid://shopify/MediaImage/46209486946556",
+   "key": "m07"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594390143228",
+   "title": "Brushed Gold / Pair",
+   "media_id": "gid://shopify/MediaImage/46209486749948",
+   "key": "m01"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/67594390175996",
+   "title": "Brushed Gold / Set of Four",
+   "media_id": "gid://shopify/MediaImage/46209486979324",
+   "key": "m08"
+  }
+ ],
+ "images": [
+  {
+   "key": "m01",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless1.webp?v=1790559098",
+   "position": 1,
+   "role": "hero",
+   "action": "cream+upscale",
+   "call": "keep, main photo: gold pair fills the frame, white goes cream. No room photo fills the frame",
+   "alt": "Pair of brushed gold rechargeable wall sconces with metal cone shades on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209486749948"
+  },
+  {
+   "key": "m02",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Wireless_Wall_Sconces_99.png?v=1790559098",
+   "position": 2,
+   "role": "in-room",
+   "action": "upscale",
+   "call": "keep, well-made render, black pair either side of a bed",
+   "alt": "Two matte black rechargeable wall sconces lit above a bed with white pillows",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209486782716"
+  },
+  {
+   "key": "m03",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless2.webp?v=1790559098",
+   "position": 3,
+   "role": "in-room",
+   "action": "detext+upscale",
+   "call": "keep, slogan across the top taken out, black pair by a bathroom mirror",
+   "alt": "Two matte black rechargeable wall sconces lit either side of a bathroom mirror",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209486815484",
+   "text_boxes": [
+    [
+     600,
+     0,
+     1200,
+     90
+    ]
+   ]
+  },
+  {
+   "key": "m05",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless4.webp?v=1790559098",
+   "position": 4,
+   "role": "feature",
+   "action": "keep",
+   "call": "keep, removable shade, 2700 to 6000K and 5 to 100% as on the page",
+   "alt": "Hand lifting the shade off a black rechargeable sconce, with its three light colours",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209486881020"
+  },
+  {
+   "key": "m06",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless5.webp?v=1790559099",
+   "position": 5,
+   "role": "finish",
+   "action": "cream+upscale",
+   "call": "keep, Matte Black pair photo, white goes cream",
+   "alt": "Pair of matte black rechargeable wall sconces with metal cone shades on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209486913788"
+  },
+  {
+   "key": "m07",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_Sconces_Black.png?v=1790559098",
+   "position": 6,
+   "role": "finish",
+   "action": "cream+upscale",
+   "call": "keep, Matte Black Set of Four photo",
+   "alt": "Set of four matte black rechargeable wall sconces on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209486946556"
+  },
+  {
+   "key": "m08",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_Sconces_Gold.png?v=1790559098",
+   "position": 7,
+   "role": "finish",
+   "action": "cream+upscale",
+   "call": "keep, Brushed Gold Set of Four photo",
+   "alt": "Set of four brushed gold rechargeable wall sconces on a cream background",
+   "review": true,
+   "media_id": "gid://shopify/MediaImage/46209486979324"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209486848252",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless3.webp?v=1790559098",
+   "position": 0,
+   "role": "cut",
+   "action": "cut",
+   "call": "cut: outdoor and garden panels for an indoor lamp, broken text (Bathroom/bathroom)",
+   "review": true
+  }
+ ]
+}
