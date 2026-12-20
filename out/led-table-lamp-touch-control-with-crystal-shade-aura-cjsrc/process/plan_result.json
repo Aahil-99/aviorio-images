@@ -1,0 +1,136 @@
+{
+ "product": "led-table-lamp-touch-control-with-crystal-shade-aura-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/28/08/b1c259e2-f90e-4cd7-b306-92de2fc32cd6.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Pumpkin white (linked Satin White)",
+   "output": "01-src-g01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/28/08/97c44e57-6a89-41a1-a5f8-bb29e02a408a.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Pumpkin black (linked Matte Black)",
+   "output": "02-src-g02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/08/28/08/300e5de6-128c-405d-b316-1da707512c1e.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Pumpkin Silver (linked Brushed Silver)",
+   "output": "03-src-g03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g04",
+   "url": "https://cf.cjdropshipping.com/quick/product/0334967c-678c-404e-8471-b3b61611f82c.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "variant A Pumpkin (linked Brushed Gold)",
+   "output": "04-src-g04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g05",
+   "url": "https://cf.cjdropshipping.com/quick/product/c6007c80-7428-49ed-82bd-2c365bbaedae.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "05-src-g05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g06",
+   "url": "https://cf.cjdropshipping.com/quick/product/3f2f21e1-f82c-4eee-a5fd-587fe0bf6434.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "06-src-g06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "g07",
+   "url": "https://cf.cjdropshipping.com/quick/product/d3618923-fcb4-4bb0-929a-7aa6d2067c61.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "07-src-g07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "g08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/12/04/06/56a71634-1cd1-42f1-a09c-df842f856a14_trans.jpeg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "08-src-g08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "g09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/12/04/06/596f50c3-7c0f-4f29-ac37-c17d797cfe92_trans.jpeg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "09-src-g09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/12/04/06/ec043e32-d4b8-4095-a929-efcd20c75273_trans.jpeg",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "10-src-g10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "g11",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/12/04/06/e13da54f-6d53-473c-a774-00faae43bf80_trans.jpeg",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "11-src-g11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "g12",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/12/04/06/9aa5d941-35e4-4ae8-b2b5-0e0cdef415a1_trans.jpeg",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "12-src-g12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "g13",
+   "url": "https://oss-cf.cjdropshipping.com/product/2024/12/04/06/e8f8ca56-e1b5-4f34-876d-f6694518fb63_trans.jpeg",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "13-src-g13.jpg",
+   "review_no": 13
+  }
+ ]
+}

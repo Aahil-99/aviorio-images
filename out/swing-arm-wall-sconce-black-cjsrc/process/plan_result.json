@@ -1,0 +1,136 @@
+{
+ "product": "swing-arm-wall-sconce-black-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/10/09ba53da-3dcc-47c2-b124-f53d8a0707f3_fine.jpeg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "01-src-g01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/10/bf2e8edb-f98d-4b54-8e47-8a1add4e58d6_fine.jpeg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "02-src-g02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/10/ffbac2cc-53ae-48b9-b11f-df09c68175c0_fine.jpeg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "03-src-g03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/11/26/07/de2b35eb-1acc-4c64-ac5c-0f911f7989f4.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Black high gloss (linked Gloss Black)",
+   "output": "04-src-g04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/11/26/07/3b1718e3-46af-4c06-a94a-1f8de1b7b5e6.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "05-src-g05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/10/e868e58e-1a67-4550-9282-81ca3dfd86a7_trans.jpeg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Gold (linked Brushed Gold)",
+   "output": "06-src-g06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "g07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/10/52272aca-8378-48aa-bb06-48b61e049bfa_trans.jpeg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Black (linked Matte Black & Brass)",
+   "output": "07-src-g07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "g08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/10/2484e266-2aff-41d8-a32f-f89534940503_trans.jpeg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Rust (linked Antique Rust)",
+   "output": "08-src-g08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "g09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/11/ac05d55f-81f8-4a1a-aaf1-5c8395921173.jpg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "09-src-g09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/11/20ab0439-048a-4284-9de7-98fd30135da9.jpg",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "10-src-g10.jpg",
+   "review_no": 10
+  },
+  {
+   "key": "g11",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/11/5549ae50-1d3d-4939-961a-3657d81b7237.jpg",
+   "position": 11,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "11-src-g11.jpg",
+   "review_no": 11
+  },
+  {
+   "key": "g12",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/11/90daa7fe-9c45-4eaf-bde8-3230031d52bc.jpg",
+   "position": 12,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "12-src-g12.jpg",
+   "review_no": 12
+  },
+  {
+   "key": "g13",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/09/17/11/ebf7c823-ba6c-411b-9ee8-4d55389ee1f0.jpg",
+   "position": 13,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "13-src-g13.jpg",
+   "review_no": 13
+  }
+ ]
+}

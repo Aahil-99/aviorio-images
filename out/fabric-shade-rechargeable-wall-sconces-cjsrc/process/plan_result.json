@@ -1,0 +1,106 @@
+{
+ "product": "fabric-shade-rechargeable-wall-sconces-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/0e654585-4178-494e-abee-27f8d524de29.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Copper (linked Brushed Gold)",
+   "output": "01-src-g01.jpg",
+   "review_no": 1
+  },
+  {
+   "key": "g02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/1bf8f8ea-e819-4cf3-a7a9-394c4fbed514.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Black (linked Matte Black)",
+   "output": "02-src-g02.jpg",
+   "review_no": 2
+  },
+  {
+   "key": "g03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/dcd582c1-671f-4871-9a9c-5609c499e169.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Silver (linked Brushed Silver)",
+   "output": "03-src-g03.jpg",
+   "review_no": 3
+  },
+  {
+   "key": "g04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/0c9f9f8e-9cb8-4088-8a7c-b8d8f1e4d84c.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "04-src-g04.jpg",
+   "review_no": 4
+  },
+  {
+   "key": "g05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/090010b7-7614-41e3-9f0a-a18ca2e789b9.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "gallery",
+   "output": "05-src-g05.jpg",
+   "review_no": 5
+  },
+  {
+   "key": "g06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/040dc720-1490-4dec-9518-8b0e6c782cc2.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "06-src-g06.jpg",
+   "review_no": 6
+  },
+  {
+   "key": "g07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/f2d347ce-0b93-4675-b0b7-e8417badfad9.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "07-src-g07.jpg",
+   "review_no": 7
+  },
+  {
+   "key": "g08",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/9d830f94-8499-4103-a5bd-6cd831a83e4b.jpg",
+   "position": 8,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "08-src-g08.jpg",
+   "review_no": 8
+  },
+  {
+   "key": "g09",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/7706a733-77e6-433f-b6e2-b869060eb80d.jpg",
+   "position": 9,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "09-src-g09.jpg",
+   "review_no": 9
+  },
+  {
+   "key": "g10",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/09/10/07/a3701dba-af91-4f2b-b66e-cab8f6de1404.jpg",
+   "position": 10,
+   "role": "src",
+   "action": "keep",
+   "note": "description",
+   "output": "10-src-g10.jpg",
+   "review_no": 10
+  }
+ ]
+}
