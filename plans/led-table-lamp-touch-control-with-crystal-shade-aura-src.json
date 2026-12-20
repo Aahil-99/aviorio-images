@@ -1,0 +1,88 @@
+{
+ "product": "led-table-lamp-touch-control-with-crystal-shade-aura-src",
+ "product_id": "gid://shopify/Product/9405212295420",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702699475196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/35c1470e-f5a7-4ae1-84a2-f4db2e584039.jpg?v=1785082279",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702699507964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/acb5de5d-7f98-4a82-8f10-9e04f85399a2.jpg?v=1785082279",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702699540732",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c6226b11-d136-4356-983f-8b045787f608.jpg?v=1785082279",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702699573500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/35c1470e-f5a7-4ae1-84a2-f4db2e584039_e0e7b621-30ae-4b3d-b62f-1abc5abe5a27.jpg?v=1785082279",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702699606268",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c40989a4-19e1-47a9-8a03-f8f601e20665_7795dc2e-2420-4454-9240-574e11c3d81a.jpg?v=1785082279",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702699639036",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1b1b0a4c-16ab-41d8-bdff-d41abbd43ddf.jpg?v=1785082279",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702699671804",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4c21ea79-5b93-469d-a094-d1a5ade04760.jpg?v=1785082279",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702699704572",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c622a439-41d4-4f29-856d-21d2fc048c79.jpg?v=1785082279",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702699737340",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c40989a4-19e1-47a9-8a03-f8f601e20665.jpg?v=1785082279",
+   "position": 9,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/47072874856700",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/300e5de6-128c-405d-b316-1da707512c1e.png?v=1796281600",
+   "position": 10,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}

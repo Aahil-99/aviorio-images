@@ -1,0 +1,112 @@
+{
+ "product": "fabric-shade-rechargeable-wall-sconces-src",
+ "product_id": "gid://shopify/Product/15397193515260",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209600618748",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/2_dc51387e-68a6-4444-9ed5-1d992e270b25.jpg?v=1790559847",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209600684284",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/1_e3d4f8c6-2e7c-4057-8212-7533ffb19568.jpg?v=1790559847",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209600717052",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/3_ada7ccf5-ccce-4f2f-a3e0-42a50e034b66.jpg?v=1790559847",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209600749820",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5_601c26c1-0266-4f78-b3f1-9a46c90799d8.jpg?v=1790559847",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209600782588",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/6_13f40865-2d70-487e-8ac2-d8cc9ba24299.jpg?v=1790559847",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209600815356",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/7_bfff8774-bb7d-4f6e-b41c-bfbe54f25199.jpg?v=1790559847",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209600848124",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/8_ed31d7ce-fbbf-462a-a7ee-59c602515d75.jpg?v=1790559848",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209600913660",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Black_Wireless_Lamp.jpg?v=1790559847",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209600979196",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Black_1_pcs.jpg?v=1790559847",
+   "position": 9,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46209601011964",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPT_Image_Apr_19_2025_at_05_59_13_PM.png?v=1790559847",
+   "position": 10,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m11",
+   "media_id": "gid://shopify/MediaImage/46209601077500",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/ChatGPT_Image_Apr_19_2025_at_05_53_09_PM_23d10afb-4c87-44d4-a081-b62b9d741212.png?v=1790559848",
+   "position": 11,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m12",
+   "media_id": "gid://shopify/MediaImage/47194407731452",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/dcd582c1-671f-4871-9a9c-5609c499e169.png?v=1796854011",
+   "position": 12,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m13",
+   "media_id": "gid://shopify/MediaImage/47194407764220",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/090010b7-7614-41e3-9f0a-a18ca2e789b9.png?v=1796854011",
+   "position": 13,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}

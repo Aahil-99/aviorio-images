@@ -1,0 +1,80 @@
+{
+ "product": "murano-style-glass-table-lamp-usb-powered-swirl-src",
+ "product_id": "gid://shopify/Product/9405212033276",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/39702698885372",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/52171ce7-3f32-4489-a83e-140cd7f5fdb6.jpg?v=1785082273",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/39702698918140",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/f7a75413-db15-4cce-9bd7-b7ffd78b47bd.jpg?v=1785082273",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/39702698950908",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4f50cdc5255f5fcb2ac76e110bab8336.jpg?v=1785082273",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/39702698983676",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/b893f5e9-e990-4868-a7d1-b073e3c72e78.jpg?v=1785082273",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/39702699016444",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/c4ff9afb7394cee6a53de5d7c2875949.jpg?v=1785082273",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/39702699049212",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/9a058e8411195f45f43e2cd9334c1a31.jpg?v=1785082273",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/39702699081980",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/b168dac2a21b0d6cd21ebf411880c614.jpg?v=1785082273",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/39702699114748",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4c0fba7ae153888514831cbc91935f0f.jpg?v=1785082273",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/39702699147516",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/5c4bcd0690143045ff82416d4b8b6625.jpg?v=1785082273",
+   "position": 9,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "product": "swing-arm-wall-sconce-black-src",
+ "product_id": "gid://shopify/Product/15397181620476",
+ "status": "ACTIVE",
+ "mode": "process",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209443234044",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079031.jpg?v=1790558810",
+   "position": 1,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209443397884",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079050.jpg?v=1790558811",
+   "position": 2,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209443430652",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079053.jpg?v=1790558810",
+   "position": 3,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209443266812",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079035.jpg?v=1790558810",
+   "position": 4,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/47144632549628",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/swing-arm-wall-sconce-brushed-gold.jpg?v=1796689625",
+   "position": 5,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/47144632582396",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/swing-arm-wall-sconce-antique-rust.jpg?v=1796689625",
+   "position": 6,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/47144632615164",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/swing-arm-wall-sconce-gloss-black.jpg?v=1796689625",
+   "position": 7,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209443365116",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079046.jpg?v=1790558810",
+   "position": 8,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m09",
+   "media_id": "gid://shopify/MediaImage/46209443299580",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079038.jpg?v=1790558809",
+   "position": 9,
+   "role": "src",
+   "action": "keep"
+  },
+  {
+   "key": "m10",
+   "media_id": "gid://shopify/MediaImage/46209443332348",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Alaine---Industrial-Wall-Lamp-Plug-In-BO-HA-1668079042.jpg?v=1790558809",
+   "position": 10,
+   "role": "src",
+   "action": "keep"
+  }
+ ]
+}

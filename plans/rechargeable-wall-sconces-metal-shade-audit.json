@@ -1,0 +1,48 @@
+{
+ "product": "rechargeable-wall-sconces-metal-shade",
+ "product_id": "gid://shopify/Product/15397184864508",
+ "status": "ACTIVE",
+ "mode": "audit",
+ "images": [
+  {
+   "key": "m01",
+   "media_id": "gid://shopify/MediaImage/46209486749948",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless1.webp?v=1790559098"
+  },
+  {
+   "key": "m02",
+   "media_id": "gid://shopify/MediaImage/46209486782716",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/Wireless_Wall_Sconces_99.png?v=1790559098"
+  },
+  {
+   "key": "m03",
+   "media_id": "gid://shopify/MediaImage/46209486815484",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless2.webp?v=1790559098"
+  },
+  {
+   "key": "m04",
+   "media_id": "gid://shopify/MediaImage/46209486848252",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless3.webp?v=1790559098"
+  },
+  {
+   "key": "m05",
+   "media_id": "gid://shopify/MediaImage/46209486881020",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless4.webp?v=1790559098"
+  },
+  {
+   "key": "m06",
+   "media_id": "gid://shopify/MediaImage/46209486913788",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/WirelessWallSconcesCordless5.webp?v=1790559099"
+  },
+  {
+   "key": "m07",
+   "media_id": "gid://shopify/MediaImage/46209486946556",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_Sconces_Black.png?v=1790559098"
+  },
+  {
+   "key": "m08",
+   "media_id": "gid://shopify/MediaImage/46209486979324",
+   "url": "https://cdn.shopify.com/s/files/1/0812/1568/4860/files/4_Sconces_Gold.png?v=1790559098"
+  }
+ ]
+}
