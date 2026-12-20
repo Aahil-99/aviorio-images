@@ -1,0 +1,62 @@
+{
+ "product": "rechargeable-wall-sconces-metal-shade-cjsrc",
+ "mode": "process",
+ "images": [
+  {
+   "key": "g01",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/11/16/01/5e0b94dc-90aa-4f92-bc65-ea30b08199c6.jpg",
+   "position": 1,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Gold1 2PCS (linked Brushed Gold)"
+  },
+  {
+   "key": "g02",
+   "url": "https://oss-cf.cjdropshipping.com/product/2026/11/19/06/210d96f8-539b-43ae-a323-bb4cdbc3745d.jpg",
+   "position": 2,
+   "role": "src",
+   "action": "keep",
+   "note": "variant Black1 2PCS (linked Matte Black)"
+  },
+  {
+   "key": "g03",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/30/09/56c1d1fb-4a05-4ca9-a69b-c0be607d0ee6.jpg",
+   "position": 3,
+   "role": "src",
+   "action": "keep",
+   "note": "description"
+  },
+  {
+   "key": "g04",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/30/09/b8debfa9-2c9d-42e3-82a7-eda9591e55cb.jpg",
+   "position": 4,
+   "role": "src",
+   "action": "keep",
+   "note": "description"
+  },
+  {
+   "key": "g05",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/30/09/3f36cc94-0408-4a31-acd9-f9d8f5c8c1d7.jpg",
+   "position": 5,
+   "role": "src",
+   "action": "keep",
+   "note": "description"
+  },
+  {
+   "key": "g06",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/31/02/b5fe7a71-485b-4cbe-bf98-aa43a9f3d89a.jpg",
+   "position": 6,
+   "role": "src",
+   "action": "keep",
+   "note": "description"
+  },
+  {
+   "key": "g07",
+   "url": "https://oss-cf.cjdropshipping.com/product/2025/05/31/02/f833f6cc-1929-4d44-a005-d53afe94539d.jpg",
+   "position": 7,
+   "role": "src",
+   "action": "keep",
+   "note": "description"
+  }
+ ]
+}
